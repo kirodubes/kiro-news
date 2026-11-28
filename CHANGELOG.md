@@ -11,6 +11,13 @@
   (`Edition-Hyprland-DMS#v261128--november-28-2026`), in all 14 languages. The Ko-fi link stays here: free Kiro
   users read this feed. The kirotux-news copy (buyers) drops Ko-fi.
 
+- **News item: KiroTux Niri DMS v26.11.28 is out** (`2026-11-28-kirotux-niri-dms-v26-11-28`): the same release text for
+  Niri DMS (Kirotux Niri Premium, niri 26.04), Ko-fi link plus "What's new in detail" to `Edition-Niri-DMS` on the wiki.
+
+- **Rebalanced the same evening** (Erik: "the focus on nvidia is too heavy", "there is much more"): both v26.11.28
+  items (Hyprland DMS, Niri DMS) are now titled "…is out: new themes, a Welcome tour and a better installer" and list
+  the premium app first, then the installer; NVIDIA is one bullet. All 14 languages.
+
 ### Technical Details
 - Same id and title as in kirotux-news; English plus 13 `i18n` languages. Existing v26.11.01 installs don't have
   kiro-hwd yet (it joined the KIROTUX ISO later), so `-Syu` alone wouldn't bring the fix: hence the `-S kiro-hwd` line.
