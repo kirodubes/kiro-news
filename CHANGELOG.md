@@ -7,6 +7,9 @@
   Ko-fi page): the fix for NVIDIA 620's black screen after login with two or more screens (NVIDIA bug 7126445), the
   installer's formats, bold "Encrypt system" and rescue changes, the November premium app, and what existing buyers
   run (`sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, reboot). Links to kiro-discussions #137 for the fix by hand.
+- Same day, after the 18:03 build: a third link, "What's new in detail", to the full notes on the KiroTux wiki
+  (`Edition-Hyprland-DMS#v261128--november-28-2026`), in all 14 languages. The Ko-fi link stays here: free Kiro
+  users read this feed. The kirotux-news copy (buyers) drops Ko-fi.
 
 ### Technical Details
 - Same id and title as in kirotux-news; English plus 13 `i18n` languages. Existing v26.11.01 installs don't have
