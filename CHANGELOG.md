@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.11.28
+
+### What Changed
+- **News item: KiroTux Hyprland DMS v26.11.28 is out** (`2026-11-28-kirotux-hyprland-dms-v26-11-28`, links to the
+  Ko-fi page): the fix for NVIDIA 620's black screen after login with two or more screens (NVIDIA bug 7126445), the
+  installer's formats, bold "Encrypt system" and rescue changes, the November premium app, and what existing buyers
+  run (`sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, reboot). Links to kiro-discussions #137 for the fix by hand.
+
+### Technical Details
+- Same id and title as in kirotux-news; English plus 13 `i18n` languages. Existing v26.11.01 installs don't have
+  kiro-hwd yet (it joined the KIROTUX ISO later), so `-Syu` alone wouldn't bring the fix: hence the `-S kiro-hwd` line.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.11.27
 
 ### What Changed
