@@ -7,13 +7,22 @@
   December ISO's respin, so the NVIDIA login fix (the login screen waits for the driver, live and installed) is in
   the download; everything from v26.12.01 is in it too; existing NVIDIA installs get the fix with `sudo pacman -Syu`
   (kiro-hwd 26.11-07's post_upgrade runs `drm-wait --once`).
+- **Notifications no longer start mako at a new user's first login.** The timer (`Persistent=true`) can fire before
+  the desktop shell (DMS, noctalia) has claimed the notification service; the first call then made D-Bus start mako,
+  which kept it for that whole session, so toasts came in mako's style and the shell's notification centre stayed
+  empty (riker: 5 of 9 fresh DMS logins). kiro-news now waits up to 60 s for the shell before sending.
 
 ### Technical Details
 - `i18n` block with all 13 languages, written by Claude (no Copilot pass). Checked: same tags as the English,
   `v26.12.02` in every title and summary, product names intact; `flow-checks/flow-kiro-news` passes.
+- `wait_notify_owner()` polls `org.freedesktop.DBus.NameHasOwner org.freedesktop.Notifications` once a second (it never
+  activates a daemon), called once per run from `notify_caps()`, before its `GetCapabilities` call, which would
+  activate one. Only runs when there is something to send. Times out after 60 s and carries on, so desktops whose
+  daemon is D-Bus activated (xfce4-notifyd) still get the toast, just later. Tested: returns at once with a daemon up;
+  on an empty bus it returns after the limit and nothing got started.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+- `usr/share/kiro-news/feed.json`, `usr/bin/kiro-news`, `CHANGELOG.md`
 
 ## 2026.11.28
 

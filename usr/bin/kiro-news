@@ -251,9 +251,24 @@ verify_signed() {
     return $rc
 }
 
+# Wait (up to 60 s) until something owns org.freedesktop.Notifications. At a new user's first login the timer
+# (Persistent=true) fires before the desktop shell (DMS, noctalia) has claimed the name; the first call to it then
+# makes D-Bus start mako, which keeps the name for the whole session (riker, 2026-12-01: 5 of 9 fresh logins).
+# NameHasOwner never starts a daemon. When nothing shows up, carry on: D-Bus then starts the desktop's own daemon.
+wait_notify_owner() {
+    local i
+    for ((i = 0; i < 60; i++)); do
+        [[ "$(gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus \
+            --method org.freedesktop.DBus.NameHasOwner org.freedesktop.Notifications 2>/dev/null)" == "(true,)" ]] \
+            && return 0
+        sleep 1
+    done
+}
+
 # The running notification daemon's capabilities, asked once per run; "none" when it can't be asked.
 NOTIFY_CAPS=""
 notify_caps() {
+    [[ -n "$NOTIFY_CAPS" ]] || wait_notify_owner
     [[ -n "$NOTIFY_CAPS" ]] || NOTIFY_CAPS="$(gdbus call --session --dest org.freedesktop.Notifications \
         --object-path /org/freedesktop/Notifications \
         --method org.freedesktop.Notifications.GetCapabilities 2>/dev/null || echo none)"
