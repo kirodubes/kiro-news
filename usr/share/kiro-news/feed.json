@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "id": "2026-12-01-kiro-v26-12-02",
+      "title": "Kiro v26.12.02: the NVIDIA login fix is now in the download",
+      "url": "https://kiroproject.be/releases.html#v26.12.02",
+      "date": "2026-12-01",
+      "summary": "<p>The December ISO has a respin: <strong>Kiro v26.12.02</strong>.</p><p><strong>On NVIDIA cards the login screen now waits for the driver,</strong> on the live ISO and after install, so it no longer comes up black now and then. Everything from v26.12.01 is in it too: Kiro in 13 languages, the CachyOS kernel with linux-lts as the backup, kiro-hwd, Surfn Kiro and a signed ISO.</p><p>Already running Kiro with an NVIDIA card? <strong>sudo pacman -Syu</strong> brings the same fix to your install.</p><p>Download and release notes: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>",
+      "i18n": {
+        "de": {
+          "title": "Kiro v26.12.02: die NVIDIA-Korrektur für den Anmeldebildschirm steckt jetzt im Download",
+          "summary": "<p>Die Dezember-ISO hat einen Neubau: <strong>Kiro v26.12.02</strong>.</p><p><strong>Auf NVIDIA-Karten wartet der Anmeldebildschirm jetzt auf den Treiber,</strong> auf der Live-ISO und nach der Installation, sodass er nicht mehr ab und zu schwarz bleibt. Alles aus v26.12.01 ist auch dabei: Kiro in 13 Sprachen, der CachyOS-Kernel mit linux-lts als Reserve, kiro-hwd, Surfn Kiro und eine signierte ISO.</p><p>Du nutzt Kiro schon mit einer NVIDIA-Karte? <strong>sudo pacman -Syu</strong> bringt dieselbe Korrektur auf deine Installation.</p><p>Download und Versionshinweise: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "es": {
+          "title": "Kiro v26.12.02: la corrección de NVIDIA para la pantalla de inicio de sesión ya está en la descarga",
+          "summary": "<p>La ISO de diciembre tiene una nueva compilación: <strong>Kiro v26.12.02</strong>.</p><p><strong>En tarjetas NVIDIA, la pantalla de inicio de sesión ahora espera al controlador,</strong> en la ISO live y tras la instalación, así que ya no se queda en negro de vez en cuando. También incluye todo lo de v26.12.01: Kiro en 13 idiomas, el kernel CachyOS con linux-lts como respaldo, kiro-hwd, Surfn Kiro y una ISO firmada.</p><p>¿Ya usas Kiro con una tarjeta NVIDIA? <strong>sudo pacman -Syu</strong> lleva la misma corrección a tu instalación.</p><p>Descarga y notas de la versión: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "fr": {
+          "title": "Kiro v26.12.02 : le correctif NVIDIA de l&rsquo;écran de connexion est maintenant dans le téléchargement",
+          "summary": "<p>L&rsquo;ISO de décembre a une nouvelle compilation : <strong>Kiro v26.12.02</strong>.</p><p><strong>Sur les cartes NVIDIA, l&rsquo;écran de connexion attend désormais le pilote,</strong> sur l&rsquo;ISO live et après l&rsquo;installation, il ne reste donc plus noir de temps en temps. Tout ce qu&rsquo;apportait v26.12.01 est là aussi : Kiro en 13 langues, le noyau CachyOS avec linux-lts en secours, kiro-hwd, Surfn Kiro et une ISO signée.</p><p>Vous utilisez déjà Kiro avec une carte NVIDIA ? <strong>sudo pacman -Syu</strong> apporte le même correctif à votre installation.</p><p>Téléchargement et notes de version : <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "hu": {
+          "title": "Kiro v26.12.02: az NVIDIA bejelentkezési javítás most már a letöltésben van",
+          "summary": "<p>A decemberi ISO újra elkészült: <strong>Kiro v26.12.02</strong>.</p><p><strong>NVIDIA-kártyákon a bejelentkezési képernyő most megvárja az illesztőprogramot,</strong> a live ISO-n és telepítés után is, így már nem marad néha fekete. Benne van minden a v26.12.01-ből is: Kiro 13 nyelven, a CachyOS-kernel linux-lts tartalékkal, kiro-hwd, Surfn Kiro és aláírt ISO.</p><p>Már Kirót használsz NVIDIA-kártyával? A <strong>sudo pacman -Syu</strong> a te telepítésedre is elhozza ugyanezt a javítást.</p><p>Letöltés és kiadási megjegyzések: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "it": {
+          "title": "Kiro v26.12.02: la correzione NVIDIA per la schermata di accesso ora è nel download",
+          "summary": "<p>La ISO di dicembre ha una nuova build: <strong>Kiro v26.12.02</strong>.</p><p><strong>Sulle schede NVIDIA la schermata di accesso ora attende il driver,</strong> sulla ISO live e dopo l&rsquo;installazione, così non resta più nera di tanto in tanto. C&rsquo;è anche tutto di v26.12.01: Kiro in 13 lingue, il kernel CachyOS con linux-lts come riserva, kiro-hwd, Surfn Kiro e una ISO firmata.</p><p>Usi già Kiro con una scheda NVIDIA? <strong>sudo pacman -Syu</strong> porta la stessa correzione alla tua installazione.</p><p>Download e note di rilascio: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "ja": {
+          "title": "Kiro v26.12.02：NVIDIA のログイン画面の修正がダウンロードに入りました",
+          "summary": "<p>12 月の ISO を再ビルドしました：<strong>Kiro v26.12.02</strong>。</p><p><strong>NVIDIA カードでは、ログイン画面がドライバーを待つようになりました。</strong> ライブ ISO でもインストール後も、ときどき真っ黒になることはもうありません。 v26.12.01 の内容もすべて入っています：13 言語対応の Kiro、linux-lts をバックアップにした CachyOS カーネル、kiro-hwd、Surfn Kiro、署名付き ISO。</p><p>すでに NVIDIA カードで Kiro を使っていますか？ <strong>sudo pacman -Syu</strong> で同じ修正があなたのインストールにも届きます。</p><p>ダウンロードとリリースノート： <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "nl": {
+          "title": "Kiro v26.12.02: de NVIDIA-fix voor het aanmeldscherm zit nu in de download",
+          "summary": "<p>De ISO van december heeft een nieuwe build: <strong>Kiro v26.12.02</strong>.</p><p><strong>Op NVIDIA-kaarten wacht het aanmeldscherm nu op de driver,</strong> op de live ISO en na de installatie, zodat het niet meer af en toe zwart blijft. Alles uit v26.12.01 zit er ook in: Kiro in 13 talen, de CachyOS-kernel met linux-lts als reserve, kiro-hwd, Surfn Kiro en een ondertekende ISO.</p><p>Gebruik je Kiro al met een NVIDIA-kaart? <strong>sudo pacman -Syu</strong> brengt dezelfde fix naar je installatie.</p><p>Download en releaseopmerkingen: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "pl": {
+          "title": "Kiro v26.12.02: poprawka ekranu logowania dla NVIDIA jest już w pobieraniu",
+          "summary": "<p>Grudniowe ISO doczekało się ponownej kompilacji: <strong>Kiro v26.12.02</strong>.</p><p><strong>Na kartach NVIDIA ekran logowania czeka teraz na sterownik,</strong> w sesji live i po instalacji, więc nie zostaje już czasem czarny. Jest w nim też wszystko z v26.12.01: Kiro w 13 językach, jądro CachyOS z linux-lts jako zapasowym, kiro-hwd, Surfn Kiro i podpisane ISO.</p><p>Używasz już Kiro z kartą NVIDIA? <strong>sudo pacman -Syu</strong> przyniesie tę samą poprawkę do twojej instalacji.</p><p>Pobieranie i informacje o wydaniu: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "pt_BR": {
+          "title": "Kiro v26.12.02: a correção da NVIDIA para a tela de login já está no download",
+          "summary": "<p>A ISO de dezembro ganhou uma nova compilação: <strong>Kiro v26.12.02</strong>.</p><p><strong>Em placas NVIDIA, a tela de login agora espera o driver,</strong> na ISO live e após a instalação, então ela não fica mais preta de vez em quando. Tudo da v26.12.01 também está nela: Kiro em 13 idiomas, o kernel CachyOS com linux-lts como reserva, kiro-hwd, Surfn Kiro e uma ISO assinada.</p><p>Já usa o Kiro com uma placa NVIDIA? <strong>sudo pacman -Syu</strong> leva a mesma correção à sua instalação.</p><p>Download e notas da versão: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "ro": {
+          "title": "Kiro v26.12.02: remedierea NVIDIA pentru ecranul de autentificare este acum în descărcare",
+          "summary": "<p>Imaginea ISO din decembrie a fost reconstruită: <strong>Kiro v26.12.02</strong>.</p><p><strong>Pe plăcile NVIDIA, ecranul de autentificare așteaptă acum driverul,</strong> pe ISO-ul live și după instalare, așa că nu mai rămâne negru din când în când. Conține și tot ce aducea v26.12.01: Kiro în 13 limbi, kernelul CachyOS cu linux-lts ca rezervă, kiro-hwd, Surfn Kiro și o imagine ISO semnată.</p><p>Folosești deja Kiro cu o placă NVIDIA? <strong>sudo pacman -Syu</strong> aduce aceeași remediere și în instalarea ta.</p><p>Descărcare și note de versiune: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "ru": {
+          "title": "Kiro v26.12.02: исправление экрана входа для NVIDIA теперь в загрузке",
+          "summary": "<p>У декабрьского ISO-образа новая сборка: <strong>Kiro v26.12.02</strong>.</p><p><strong>На картах NVIDIA экран входа теперь ждёт драйвер,</strong> в live-образе и после установки, поэтому он больше не остаётся иногда чёрным. Всё из v26.12.01 тоже на месте: Kiro на 13 языках, ядро CachyOS с linux-lts в качестве запасного, kiro-hwd, Surfn Kiro и подписанный образ.</p><p>Вы уже используете Kiro с картой NVIDIA? <strong>sudo pacman -Syu</strong> принесёт то же исправление в вашу установку.</p><p>Загрузка и примечания к выпуску: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "tr": {
+          "title": "Kiro v26.12.02: NVIDIA giriş ekranı düzeltmesi artık indirmede",
+          "summary": "<p>Aralık ISO&rsquo;su yeniden derlendi: <strong>Kiro v26.12.02</strong>.</p><p><strong>NVIDIA kartlarda giriş ekranı artık sürücüyü bekliyor,</strong> canlı ISO&rsquo;da ve kurulumdan sonra; böylece ara sıra siyah kalmıyor. v26.12.01&rsquo;deki her şey de içinde: 13 dilde Kiro, linux-lts yedekli CachyOS çekirdeği, kiro-hwd, Surfn Kiro ve imzalı ISO.</p><p>Kiro&rsquo;yu zaten bir NVIDIA kartla mı kullanıyorsunuz? <strong>sudo pacman -Syu</strong> aynı düzeltmeyi kurulumunuza getirir.</p><p>İndirme ve sürüm notları: <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        },
+        "zh_CN": {
+          "title": "Kiro v26.12.02：NVIDIA 登录界面修复现已包含在下载镜像中",
+          "summary": "<p>十二月的 ISO 已重新构建：<strong>Kiro v26.12.02</strong>。</p><p><strong>在 NVIDIA 显卡上，登录界面现在会等待驱动就绪，</strong> 无论是 Live ISO 还是安装后，都不会再偶尔黑屏。 v26.12.01 的全部内容也都在其中：支持 13 种语言的 Kiro、以 linux-lts 为备用的 CachyOS 内核、kiro-hwd、Surfn Kiro 以及签名的 ISO。</p><p>已经在 NVIDIA 显卡上使用 Kiro？<strong>sudo pacman -Syu</strong> 会把同样的修复带到你的系统。</p><p>下载和发布说明： <a href=\"https://kiroproject.be/releases.html#v26.12.02\">kiroproject.be</a></p>"
+        }
+      }
+    },
+    {
       "id": "2026-11-29-kirotux-hyprland-caelestia-v26-11-28",
       "title": "KiroTux Hyprland Caelestia v26.11.28 is out: new themes, a Welcome tour and a better installer",
       "url": "https://ko-fi.com/s/1246f80350",

@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.01
+
+### What Changed
+- **News item: Kiro v26.12.02** (`2026-12-01-kiro-v26-12-02`, links to the release card on kiroproject.be): the
+  December ISO's respin, so the NVIDIA login fix (the login screen waits for the driver, live and installed) is in
+  the download; everything from v26.12.01 is in it too; existing NVIDIA installs get the fix with `sudo pacman -Syu`
+  (kiro-hwd 26.11-07's post_upgrade runs `drm-wait --once`).
+
+### Technical Details
+- `i18n` block with all 13 languages, written by Claude (no Copilot pass). Checked: same tags as the English,
+  `v26.12.02` in every title and summary, product names intact; `flow-checks/flow-kiro-news` passes.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.11.28
 
 ### What Changed
