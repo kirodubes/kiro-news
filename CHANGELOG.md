@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026.12.11
+
+### What Changed
+- **No browser installed: a clear popup instead of raw HTML.** With every browser removed (the KiroTux XFCE installer
+  lets buyers do that), opening the news page gave `news.html` to whatever opens HTML files, so Mousepad showed the
+  page's source code. kiro-news now looks for a real web browser first; when there is none it shows the existing
+  "No web browser found / Install a web browser to open" notification (already translated).
+
+### Technical Details
+- `find_browser()`: the default browser (`xdg-settings get default-web-browser`, when xdg-utils is there), else the
+  first `.desktop` with `Categories=…WebBrowser` in the XDG data dirs whose program exists. Launchers that only pass
+  the page on are skipped (XFCE's "Web Browser" entry is `exo-open --launch WebBrowser`; also xdg-open, gio,
+  kde-open, kfmclient). `open_url()` starts it with `gio launch <desktop> <target>` (glib2, always present), falls
+  back to xdg-open, and shows the notification when there is no browser.
+- Tested on a KiroTux XFCE install with every browser removed (QEMU): popup, no Mousepad; on a system with Firefox
+  the page opens in Firefox.
+
+### Files Modified
+- `usr/bin/kiro-news`
+
 ## 2026.12.01
 
 ### What Changed
