@@ -9,6 +9,9 @@
   polybar app-menu icons, layered defaults for Hyprland Impasto + Niri DMS, hlwm per-screen monitors, Variety
   starting once on Caelestia/Impasto). Published after the production-only retest on picard and riker passed
   (2026-12-08: every promoted package GO).
+- **Wording fixes in that item, all 14 languages:** "icons in the app menu on the polybar bars" became "app
+  menu icons on the polybar desktops", and Hyprland Caelestia + Impasto got their own bullet instead of sharing
+  the Herbstluftwm one. The same text went into kiro-iso RELEASES.md as the v27.01.01 section.
 
 ### Technical Details
 - 13-language `i18n` block, drafted by Claude, reviewed by Copilot (gpt-6-luna). Accepted: de "polybar" lower
