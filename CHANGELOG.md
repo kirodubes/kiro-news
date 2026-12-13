@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026.12.13
+
+### What Changed
+- **News item for the promoted tiling desktops** (`2026-12-13-tiling-desktops-update`): the 24 production
+  packages that took over their `-nemesis` twin's code on 2026-12-08 (own "Kiro <WM>" login entries that create a
+  missing config folder, the ohmychadwm keys on every tiling desktop with AZERTY, volume/brightness/tray fixes,
+  polybar app-menu icons, layered defaults for Hyprland Impasto + Niri DMS, hlwm per-screen monitors, Variety
+  starting once on Caelestia/Impasto). Published after the production-only retest on picard and riker passed
+  (2026-12-08: every promoted package GO).
+
+### Technical Details
+- 13-language `i18n` block, drafted by Claude, reviewed by Copilot (gpt-6-luna). Accepted: de "polybar" lower
+  case, hu "amíg" → "ha … még soha nem". Kept: pt_BR "lado a lado" (the term Kiro's own apps use for tiling).
+- HTML tags checked identical to the English in every language; the item was inserted with a script that rewrites
+  the file with `indent=2`, so no existing line changed. Link: the Discussions board.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.12.11
 
 ### What Changed
