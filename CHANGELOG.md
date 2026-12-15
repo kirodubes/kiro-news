@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026.12.15
+
+### What Changed
+- **News item for the KiroTux XFCE launch** (`2026-12-15-kirotux-xfce-v26-12-15`, "KiroTux XFCE v26.12.15 is
+  out"), 13 languages: the eighth KiroTux edition, our Christmas present (more to follow), KiroTux XFCE Premium with
+  230 themes, Kiro made lean (untick apps in the installer, no internet needed) and the Limine boot loader. Links:
+  Ko-fi product, the website page, the launch video.
+
+### Technical Details
+- Same id and title as the KiroTux News copy (buyers get no Ko-fi link there); `check-news-releases.sh` passes
+  (it now also looks in the edition subfolders of ~/Projects/KiroTux). The "Customize…" button name in each
+  language comes from the installer's own `calamares-kiro_*.ts`; the donation line and link texts are copied from
+  the Caelestia launch item.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`
+
 ## 2026.12.13
 
 ### What Changed
