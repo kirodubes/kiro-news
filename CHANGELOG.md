@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026.12.16
+
+### What Changed
+- **News item for the KiroTux XFCE respin** (`2026-12-16-kirotux-xfce-v26-12-16`, "KiroTux XFCE v26.12.16 is
+  out"), 13 languages: a new XFCE ISO with the better installer. Already installed: no need to reinstall. For new
+  installs: swap to a file hibernates and wakes up (BIOS and UEFI, encrypted or not), "Swap (no Hibernate)" really
+  turns it off, fast GRUB unlock, 4K-aligned encryption, btrfs reinstalls work the second time, Limine keeps one
+  clean boot entry, every install step in your own language, the summary shows encryption and swap. Links: Ko-fi
+  product, the wiki's Edition-XFCE v26.12.16 release entry.
+
+### Technical Details
+- Same id and title as the KiroTux News copy (buyers get the Drive line there, no Ko-fi link). The swap option's
+  name in each language is Calamares' own translation; the donation line and link texts are copied from the
+  v26.12.15 and Caelestia items. Tags checked identical in all 14 languages. `check-news-releases.sh` reports WRONG
+  until `kirotux-xfce-v26.12.16-x86_64.iso` is in `~/Projects/KiroTux/XFCE/`.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`
+
 ## 2026.12.15
 
 ### What Changed
