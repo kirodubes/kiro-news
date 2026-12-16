@@ -3,6 +3,7 @@
 ## 2026.12.16
 
 ### What Changed
+- **News: KiroTux awesome v26.12.16 is out** (id `2026-12-16-kirotux-awesome-v26-12-16`, 13 languages): the first KiroTux edition on a tiling window manager.
 - **News item for the KiroTux XFCE respin** (`2026-12-16-kirotux-xfce-v26-12-16`, "KiroTux XFCE v26.12.16 is
   out"), 13 languages: a new XFCE ISO with the better installer. Already installed: no need to reinstall. For new
   installs: swap to a file hibernates and wakes up (BIOS and UEFI, encrypted or not), "Swap (no Hibernate)" really
