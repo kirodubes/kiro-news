@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.17
+
+### What Changed
+- **News: KiroTux Qtile v26.12.17 is out** (id `2026-12-17-kirotux-qtile-v26-12-17`, 13 languages): the eleventh KiroTux
+  edition and the third on an X11 tiling window manager, with seven layouts and one Python file. The same item is in
+  KiroTux News, there without the donation line and with the wiki release notes as its link.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.12.16
 
 ### What Changed
