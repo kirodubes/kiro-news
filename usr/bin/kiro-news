@@ -405,8 +405,20 @@ process_source() {
         return 0
     fi
 
+    # One item in two feeds (a release item in Kiro News and KiroTux News share one id): show it once. The
+    # sources.d feeds come first, so a KiroTux system shows the KiroTux copy (written for buyers, no Ko-fi link).
+    local shown="$CACHE_DIR/shown-json-ids"
+    if [[ "$type" == "json" ]] && grep -qxF -- "$guid" "$shown" 2>/dev/null; then
+        printf '%s\n' "$guid" > "$state_file"
+        log_info "[$id] already shown from another feed: $title"
+        return 0
+    fi
+
     notify_item "$name" "$title" "$link" "$id" "$guid"
     printf '%s\n' "$guid" > "$state_file"
+    if [[ "$type" == "json" ]]; then
+        { tail -n 199 "$shown" 2>/dev/null; printf '%s\n' "$guid"; } > "$shown.new" && mv -f "$shown.new" "$shown"
+    fi
     log_success "[$id] notified: $title"
 }
 

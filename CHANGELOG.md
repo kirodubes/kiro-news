@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026.12.18
+
+### What Changed
+- **A news item in two feeds pops up once.** A KiroTux release item sits in Kiro News and in KiroTux News with the
+  same id, so a KiroTux system showed two popups at once, and the Kiro News copy showed buyers its Ko-fi link
+  (KiroTux Leftwm test round, 2026-12-18; seen on the bspwm and qtile rounds too). Now the first feed shows it and
+  the other one only records it as seen. The `sources.d` feeds come first, so on KiroTux the KiroTux News copy (wiki
+  link) is the one shown; plain Kiro, with Kiro News only, is unchanged.
+
+### Technical Details
+- `process_source()`: JSON items that get a popup go into `~/.cache/kiro-news/shown-json-ids` (last 200 kept);
+  a JSON item whose id is already there writes its `last_seen` and returns without `notify_item`. RSS (Arch news)
+  is left out. Checked with a scratch `sources.conf` + `sources.d` and a logging `notify-send`: one popup (KiroTux),
+  `[kiro] already shown from another feed`; Kiro News alone still notifies.
+
+### Files Modified
+- `usr/bin/kiro-news`, `CHANGELOG.md`
+
 ## 2026.12.17
 
 ### What Changed
