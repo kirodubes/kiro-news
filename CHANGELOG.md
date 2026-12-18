@@ -3,6 +3,9 @@
 ## 2026.12.18
 
 ### What Changed
+- **News: KiroTux Ohmychadwm v26.12.18 is out** (`2026-12-18-kirotux-ohmychadwm-v26-12-18`, 13 languages): the
+  fourteenth KiroTux edition; link = its Ko-fi product. Same id and title as in KiroTux News, which links the wiki
+  release notes instead.
 - **A news item in two feeds pops up once.** A KiroTux release item sits in Kiro News and in KiroTux News with the
   same id, so a KiroTux system showed two popups at once, and the Kiro News copy showed buyers its Ko-fi link
   (KiroTux Leftwm test round, 2026-12-18; seen on the bspwm and qtile rounds too). Now the first feed shows it and
@@ -16,7 +19,7 @@
   `[kiro] already shown from another feed`; Kiro News alone still notifies.
 
 ### Files Modified
-- `usr/bin/kiro-news`, `CHANGELOG.md`
+- `usr/bin/kiro-news`, `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
 
 ## 2026.12.17
 
