@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.12.19
+
+### What Changed
+- **No news popups in a live ISO session.** The news timer ran for every user, the live ISO's `liveuser` included,
+  so a new item ("KiroTux Dusk v26.12.19 is out") popped up over the installer and stayed there during the whole
+  install (KiroTux Herbstluftwm test round, both VMs, 2026-12-19). News now shows on installed systems only.
+
+### Technical Details
+- `ConditionUser=!liveuser` in `kiro-news.service`: the timer still fires, the service is skipped for the live user.
+  Every Kiro and KiroTux live ISO names its user `liveuser`; installed systems never have one.
+
+### Files Modified
+- `usr/lib/systemd/user/kiro-news.service`
+
 ## 2026.12.18
 
 ### What Changed

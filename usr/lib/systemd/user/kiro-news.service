@@ -2,6 +2,8 @@
 Description=Kiro news desktop notifier (Arch + Kiro feeds)
 After=graphical-session.target
 Wants=network-online.target
+# Not in a live ISO session: a news popup sat over the installer (KiroTux hlwm test, 2026-12-19).
+ConditionUser=!liveuser
 
 [Service]
 Type=oneshot
