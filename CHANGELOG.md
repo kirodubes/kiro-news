@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.12.23
+
+### What Changed
+- **News item for the Kiro v26.12.23 ISO**, in English and 13 languages: safer installer, low-memory protection, sounds on
+  XFCE, own login entries, and what an existing install gets with an update.
+  It also says that all KiroTux ISOs are being rebuilt with the improved installer, and what that installer fixes.
+
+### Technical Details
+- The five bullets are the same texts as on the website's Releases page; title, first line and update paragraph drafted with
+  Copilot and checked. HTML tags are identical in every language.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`
+
 ## 2026.12.19
 
 ### What Changed
