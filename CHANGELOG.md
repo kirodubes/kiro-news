@@ -4,7 +4,7 @@
 
 ### What Changed
 - **Two news items**, in English and 13 languages: KiroTux Plasma v26.12.24 is out (the twentieth edition), and a new ISO for the
-  other 19 KiroTux editions (safer installer, own keyboard on Wayland, low memory).
+  other 19 KiroTux editions (safer installer, own keyboard on Wayland, low memory). Both link to the KiroTux shop on Ko-fi.
 - **A news notification plays a sound.** The "new message" sound of the user's own sound theme, and only when event sounds
   are on in the desktop's settings. News without a sound: put `sound=no` in `~/.config/kiro-news/config`.
 
