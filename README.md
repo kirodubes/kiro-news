@@ -33,6 +33,16 @@ or malformed source never aborts the others.
   in the browser. Toasts are ephemeral; this is the re-read view. Exposed in the
   XFCE menu under **Kiro** (next to the Kiro links) via the shipped `.desktop`.
 
+## Sound
+
+A news notification plays the "new message" sound of your sound theme, when event sounds are on in your desktop's
+settings. To get news without a sound:
+
+```
+mkdir -p ~/.config/kiro-news
+echo "sound=no" >> ~/.config/kiro-news/config
+```
+
 ## Files
 
 - `/usr/bin/kiro-news` — the client (`poll` + `show`)

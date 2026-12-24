@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.24
+
+### What Changed
+- **A news notification plays a sound.** The "new message" sound of the user's own sound theme, and only when event sounds
+  are on in the desktop's settings. News without a sound: put `sound=no` in `~/.config/kiro-news/config`.
+
+### Technical Details
+- `sound-name` hint `message-new-instant` on `notify-send`: the notification daemon plays it, one that has no sound support
+  ignores it. The switch is a user file because updates overwrite `/etc/kiro-news/sources.conf` (not in `backup=`).
+
+### Files Modified
+- `usr/bin/kiro-news`, `README.md`
+
 ## 2026.12.23
 
 ### What Changed

@@ -33,6 +33,8 @@ CONFIG_FILE="${KIRO_NEWS_CONFIG:-/etc/kiro-news/sources.conf}"
 SOURCES_DIR="${KIRO_NEWS_SOURCES_DIR:-$(dirname -- "$CONFIG_FILE")/sources.d}"
 PUBKEY="${KIRO_NEWS_PUBKEY:-/usr/share/kiro-news/kiro.pub}"
 CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/kiro-news"
+# The user's own settings; /etc/kiro-news is overwritten by updates. "sound=no" = news without a sound.
+USER_CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}/kiro-news/config"
 # Translations: the catalogs next to the script (/usr/share/locale once installed, the repo's copy from git).
 TEXTDOMAIN="kiro-news"
 TEXTDOMAINDIR="${SCRIPT_DIR}/../share/locale"
@@ -309,6 +311,10 @@ open_url() {
         "$(_t "No web browser found")" "$(_t "Install a web browser to open:")"$'\n'"${shown}"
 }
 
+# The notification daemon plays the sound, from the user's sound theme and only when event sounds are on there.
+SOUND_HINT=(--hint=string:sound-name:message-new-instant)
+grep -qsiE '^[[:space:]]*sound[[:space:]]*=[[:space:]]*(no|off|false|0)[[:space:]]*$' "$USER_CONFIG" && SOUND_HINT=()
+
 notify_item() {
     local name="$1" title="$2" link="$3" src="${4:-}" guid="${5:-}"
     command -v notify-send >/dev/null 2>&1 || { echo "${CYAN}${name}: ${title}${RESET}"; return 0; }
@@ -333,7 +339,7 @@ notify_item() {
         (
             local action
             action="$(timeout 600 notify-send --app-name="$name" --icon=dialog-information \
-                --urgency=normal --expire-time=60000 --action=default="$(_t "Open")" \
+                --urgency=normal --expire-time=60000 "${SOUND_HINT[@]}" --action=default="$(_t "Open")" \
                 "$name" "${body_title}"$'\n'"${body_link}" 2>/dev/null || true)"
             # A click opens the local news page at this item (its full text, in the user's language); the
             # website link only when the page can't be built or doesn't carry the item.
@@ -351,7 +357,7 @@ notify_item() {
         ) &
     else
         notify-send --app-name="$name" --icon=dialog-information \
-            --urgency=normal --expire-time=60000 "$name" "${body_title}${link:+$'\n'}${body_link}"
+            --urgency=normal --expire-time=60000 "${SOUND_HINT[@]}" "$name" "${body_title}${link:+$'\n'}${body_link}"
     fi
     echo "${CYAN}${name}: ${title}${RESET}"
     [[ -n "$link" ]] && echo "  ${link}"
