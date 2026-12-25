@@ -15,6 +15,7 @@
   tutorial website, Ohmychadwm on plain Arch, building your own ISO and the workspace labels. Five older items got their video.
 - **Fixed:** five KiroTux items of November linked to the Ko-fi page of another edition.
 - **A notification links to the item on the news page** instead of to the website.
+- **News item: KiroTux GNOME v26.12.25 is out**, with a picture and the install and tour video, in English and 13 languages.
 - **Three news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool and Gaming
   Tweak Tool Premium. With their real dates, so they don't notify as new.
 - **News item: every KiroTux edition now has 230 looks or more**, in English and 13 languages. The Hyprland, Niri and Wayfire editions went
