@@ -20,7 +20,7 @@ or malformed source never aborts the others.
 ## Publishing a Kiro message
 
 1. Edit `usr/share/kiro-news/feed.json` — add an item to the top of `items`
-   (`id`, `title`, `url`, `date`).
+   (`id`, `title`, `url`, `date`, `topic`, `summary`, and when there is one `image` and `video`).
 2. Rebuild + publish the package (`build.sh` bumps pkgrel → nemesis_repo).
 3. Users receive it on their next `pacman -Syu`; a pacman hook toasts the new item as soon as
    pacman is done (the hourly timer is the fallback).
@@ -29,8 +29,8 @@ or malformed source never aborts the others.
 
 - `kiro-news` (or `kiro-news poll`) — the timer entry point: poll each source,
   toast the newest unseen item.
-- `kiro-news show` — open a readable HTML page of recent items from every source
-  in the browser. Toasts are ephemeral; this is the re-read view. Exposed in the
+- `kiro-news show` — open the news page in the browser: recent items as cards with pictures, with filters per topic
+  and a language menu. Toasts are ephemeral; this is the re-read view. Exposed in the
   XFCE menu under **Kiro** (next to the Kiro links) via the shipped `.desktop`.
 
 ## Sound

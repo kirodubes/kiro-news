@@ -14,6 +14,21 @@ Key invariants:
 - A release item's version must match the released ISO's file name exactly. The local flow scripts check this
   before building and stop on a mismatch.
 
+One feed (since 2026-12-25; Erik: "just text does not sell at all"):
+- **Every item goes in this feed, KiroTux items too**, once. Then run `./make-kirotux-feed.py`: it writes the feed of the `kirotux-news`
+  package (the premium apps read it). Never edit that one by hand. `~/.bin/check-news-releases.sh` stops a flow when it is out of date.
+- `topic` (required): `kiro`, `kirotux`, `kiro-nixos`, `gaming` or `atelier`. It decides the filter. A new topic = also `page_filters` in
+  the client, the names and default pictures in `page/items.jq`, and the check script.
+- `big: true` on a KiroTux item = people without KiroTux get a notification too (a release, something a visitor would notice). They see the
+  other KiroTux items only on the page. Premium app updates and small fixes: no `big`.
+- `image`: a file in `usr/share/kiro-news/images/` (webp, 960x540, about 80 KB, no host names; a JPG copy in HQ `Kirotux/images/news/`).
+  Reuse one that fits; without the field the topic's default is used. The newest item is shown large (21:9), so give it a good one.
+  Keep the package under 4 MB: when a new picture comes, drop one that no recent item uses.
+- `video`: the YouTube link; gives the play button.
+- Two audiences, one item: `summary` is for everybody. A paragraph only for people without KiroTux (donation, "Get it on Ko-fi") gets
+  `class="k"`; `extra` holds what only KiroTux systems read (Drive folder, `pacman -U`), also inside `i18n`; `kirotux_url` is their link.
+- Look at the page after a change: run `usr/bin/kiro-news show` with `KIRO_NEWS_CONFIG` on a copy of `sources.conf` that names this repo's feed.
+
 Translations (since 2026-10-31):
 - **Every new Kiro feed item gets an `i18n` block** with all 13 languages (nl de es fr pt_BR ru hu it tr pl ja zh_CN
   ro): `"i18n": {"de": {"title": "…", "summary": "…"}, …}`. Copilot drafts or reviews it with `gpt-6-luna`
@@ -28,5 +43,5 @@ Translations (since 2026-10-31):
   directly, all 13 languages).
 - Arch Linux news (RSS) is upstream and stays English.
 - The news page (`kiro-news show`) carries every language at once and switches in the browser (globe menu,
-  since 2026-11-01): page texts use `_tall "…"` (not `_t`), feed items come from `parse_json_items_html`. A new
+  since 2026-11-01): page texts use `_tall "…"` (not `_t`), feed items come from `page/items.jq`. A new
   language = an entry in `NEWS_UI_LANGS` + `LANG_NAMES`, besides its `.po`.

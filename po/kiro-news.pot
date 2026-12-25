@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiro-news\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-01 06:25+0100\n"
+"POT-Creation-Date: 2026-12-25 06:49+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,30 +17,42 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: usr/bin/kiro-news:262
+#: usr/bin/kiro-news:212
+msgid "Read more"
+msgstr ""
+
+#: usr/bin/kiro-news:212
+msgid "Show less"
+msgstr ""
+
+#: usr/bin/kiro-news:213
+msgid "Open the web page"
+msgstr ""
+
+#: usr/bin/kiro-news:213
+msgid "Watch the video"
+msgstr ""
+
+#: usr/bin/kiro-news:296
 msgid "Install a web browser to open:"
 msgstr ""
 
-#: usr/bin/kiro-news:262
+#: usr/bin/kiro-news:296
 msgid "No web browser found"
 msgstr ""
 
-#: usr/bin/kiro-news:289
+#: usr/bin/kiro-news:327
 msgid "Open"
 msgstr ""
 
-#: usr/bin/kiro-news:410
-msgid "Kiro & Arch news"
-msgstr ""
-
-#: usr/bin/kiro-news:432
+#: usr/bin/kiro-news:439
 msgid "Unavailable right now."
 msgstr ""
 
-#: usr/bin/kiro-news:435
-msgid "Not available yet."
+#: usr/bin/kiro-news:457
+msgid "All"
 msgstr ""
 
-#: usr/bin/kiro-news:442
-msgid "No items."
+#: usr/bin/kiro-news:526
+msgid "Show older news"
 msgstr ""

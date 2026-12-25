@@ -38,6 +38,12 @@ USER_CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}/kiro-news/config"
 # Translations: the catalogs next to the script (/usr/share/locale once installed, the repo's copy from git).
 TEXTDOMAIN="kiro-news"
 TEXTDOMAINDIR="${SCRIPT_DIR}/../share/locale"
+# The news page's template, style, script and pictures, found the same way.
+SHARE_DIR="$(readlink -f -- "${SCRIPT_DIR}/../share/kiro-news")"
+# The package kirotux-news marks a KiroTux system with this file: its owner gets a notification for every KiroTux item
+# and reads how to update. Everybody else sees the same items on the page, but is notified only of the big ones.
+KIROTUX=false
+[[ -r "$SOURCES_DIR/kirotux.conf" ]] && KIROTUX=true
 
 # ── Colors (tput, silent fallback when not a TTY) ───────────────────
 if [[ -t 1 ]] && command -v tput >/dev/null 2>&1; then
@@ -169,18 +175,16 @@ parse_rss() {
     printf '%s\t%s\t%s\n' "$guid" "$title" "$link"
 }
 
-# Parse the newest item of a Kiro JSON feed. Emits "id<TAB>title<TAB>url".
+# Parse the newest item of a Kiro JSON feed this system should hear about. Emits "id<TAB>title<TAB>url".
 parse_json() {
-    local feed="$1" id title url
-    id="$(printf '%s'    "$feed" | jq -r '.items[0].id    // empty' 2>/dev/null || true)"
-    title="$(printf '%s' "$feed" | jq -r --argjson langs "$NEWS_LANGS_JSON" "${JQ_TR}"' .items[0] | tr("title") // empty' 2>/dev/null || true)"
-    url="$(printf '%s'   "$feed" | jq -r '.items[0].url   // empty' 2>/dev/null || true)"
-    [[ -z "$title" || -z "$id" ]] && return 1
-    printf '%s\t%s\t%s\n' "$id" "$title" "$url"
+    printf '%s' "$1" | jq -er --argjson langs "$NEWS_LANGS_JSON" --argjson kt "$KIROTUX" "${JQ_TR}"'
+        first(.items[] | select($kt or .topic != "kirotux" or .big == true))
+        | [.id // "", tr("title") // "", (if $kt then .kirotux_url else null end) // .url // ""]
+        | select(.[0] != "" and .[1] != "") | join("\t")' 2>/dev/null
 }
 
 # The news page's anchor for one item: source id + item id/guid, reduced to characters safe in an HTML id.
-# parse_json_items_html builds the same string in jq (gsub on the same set), so a click finds its item.
+# page/items.jq builds the same string in jq (gsub on the same set), so a click finds its item.
 anchor_id() {
     printf 'n-%s-%s' "$1" "$(printf '%s' "$2" | tr -c 'A-Za-z0-9_-' '-')"
 }
@@ -202,30 +206,11 @@ parse_rss_items() {
     done <<< "$items"
 }
 
-# Up to N newest JSON items as <li> HTML for the news page. Title and summary carry every language the item has
-# (English plus its "i18n" block) as data-l children of a .tr group, so the page's switch can change language
-# without rebuilding; only the starting language is visible. The summary may contain light inline HTML
-# (<strong>, <pre>): the feed ships in the package, so it's trusted content and not escaped.
-parse_json_items_html() {
-    local feed="$1" n="${2:-8}" src="${3:-}"
-    # shellcheck disable=SC2016  # jq variables, not shell ones
-    printf '%s' "$feed" | jq -r --argjson n "$n" --arg pick "$NEWS_PICK" --arg src "$src" '
-        def val($it; $l; $f): if $l == "en" then ($it[$f] // "") else ($it.i18n[$l][$f]? // "") end;
-        def langs($it; $f): ["en"] + (($it.i18n // {}) | keys | map(select(. != "en")))
-            | map(. as $l | select(val($it; $l; $f) != ""));
-        def shown($it; $f): if (langs($it; $f) | index($pick)) then $pick else "en" end;
-        def hid($l; $s): if $l == $s then "" else " hidden" end;
-        .items[:$n][] | select((.title // "") != "") | . as $it
-        | shown($it; "title") as $st | shown($it; "summary") as $ss | langs($it; "summary") as $sl
-        | (if (.id // "") != "" then " id=\"n-\($src)-\(.id | gsub("[^A-Za-z0-9_-]"; "-"))\"" else "" end) as $aid
-        | "<li\($aid)><a class=\"tr\" href=\"\((.url // "") | @html)\">"
-          + (langs($it; "title") | map(. as $l
-              | "<span data-l=\"\($l)\"\(hid($l; $st))>\(val($it; $l; "title") | @html)</span>") | join(""))
-          + "</a><span class=\"date\">\((.date // "") | @html)</span>"
-          + (if ($sl | length) > 0 then "<div class=\"tr\">" + ($sl | map(. as $l
-              | "<div class=\"summary\" data-l=\"\($l)\"\(hid($l; $ss))>\(val($it; $l; "summary"))</div>")
-              | join("")) + "</div>" else "" end)
-          + "</li>"' 2>/dev/null || true
+# The JSON feeds' items as the news page's cards. stdin: one {src, topic, name, items} object per feed.
+json_cards() {
+    jq -rs -f "$SHARE_DIR/page/items.jq" --arg pick "$NEWS_PICK" --argjson kt "$KIROTUX" \
+        --arg images "file://$SHARE_DIR/images" --arg read "$(_tall "Read more")" --arg less "$(_tall "Show less")" \
+        --arg watch "$(_tall "Watch the video")" --arg web "$(_tall "Open the web page")"
 }
 
 # Verify a signed feed body against the shipped public key. The detached
@@ -364,11 +349,12 @@ notify_item() {
 }
 
 # Print every sources.d/*.conf in name order, then sources.conf: a feed a package adds is the one most specific to
-# this system, so it comes first in the notifications and on the news page.
+# this system, so it comes first in the notifications. KiroTux's own feed is left out: its items are in Kiro's feed
+# since 26.12-28, and kirotux.conf only says what kind of system this is (its feed is for the premium apps).
 source_lines() {
     local f
     for f in "$SOURCES_DIR"/*.conf; do
-        [[ -r "$f" ]] && cat "$f"
+        [[ -r "$f" && "$f" != */kirotux.conf ]] && cat "$f"
     done
     cat "$CONFIG_FILE"
 }
@@ -381,6 +367,8 @@ process_source() {
     IFS='|' read -r id type url name verify first <<< "$1"
     [[ -z "$id" || -z "$type" || -z "$url" ]] && { log_warn "malformed source line: $1"; return 0; }
     name="${name:-$id}"; verify="${verify:-none}"
+    # A new KiroTux system gets its newest item at the first login.
+    [[ "$id" == kiro && "$KIROTUX" == true ]] && first=notify
 
     local body
     if ! body="$(fetch_body "$url")"; then
@@ -411,8 +399,7 @@ process_source() {
         return 0
     fi
 
-    # One item in two feeds (a release item in Kiro News and KiroTux News share one id): show it once. The
-    # sources.d feeds come first, so a KiroTux system shows the KiroTux copy (written for buyers, no Ko-fi link).
+    # Shown before from another feed: until 26.12-27 KiroTux News was a feed of its own, with the same ids.
     local shown="$CACHE_DIR/shown-json-ids"
     if [[ "$type" == "json" ]] && grep -qxF -- "$guid" "$shown" 2>/dev/null; then
         printf '%s\n' "$guid" > "$state_file"
@@ -444,134 +431,102 @@ cmd_poll() {
     wait
 }
 
-# Build a readable HTML page of recent items from every source in $CACHE_DIR/news.html. Toasts are ephemeral;
-# this is the re-read view. An optional anchor (anchor_id) marks the item the page scrolls to and highlights
-# (a toast click): written into the page, because a #fragment on a file:// link is lost by some openers.
+# The Arch news as a short text list: it is upstream, has no pictures and stays English.
+rss_list() {
+    local id="$1" name="$2" body="$3" title link date guid
+    printf '<section class="rss" data-topic="arch"><h2>%s</h2>' "$(printf '%s' "$name" | html_escape)"
+    if [[ -z "$body" ]]; then
+        printf '<p class="muted tr">%s</p></section>\n' "$(_tall "Unavailable right now.")"
+        return
+    fi
+    echo '<ul>'
+    while IFS=$'\t' read -r title link date guid; do
+        [[ -z "$title" ]] && continue
+        printf '<li id="%s"><a href="%s">%s</a><time datetime="%s">%s</time></li>\n' \
+            "$(anchor_id "$id" "$guid")" "$(printf '%s' "$link" | html_escape)" \
+            "$(printf '%s' "$title" | html_escape)" "$(printf '%s' "$date" | html_escape)" \
+            "$(printf '%s' "$date" | html_escape)"
+    done < <(parse_rss_items "$body" 8)
+    echo '</ul></section>'
+}
+
+# The filter buttons, only for what the page really has.
+page_filters() {
+    local body="$1" topic name
+    printf '<nav class="filters"><button type="button" class="tr" data-filter="all" aria-pressed="true">%s</button>' \
+        "$(_tall "All")"
+    while IFS='|' read -r topic name; do
+        [[ "$body" == *"data-topic=\"$topic\""* ]] || continue
+        printf '<button type="button" data-filter="%s" aria-pressed="false">%s</button>' "$topic" "$name"
+    done <<'TOPICS'
+kiro|Kiro
+kirotux|KiroTux
+kiro-nixos|Kiro-NixOS
+gaming|Gaming Tweak Tool
+atelier|Kiro Atelier
+arch|Arch Linux
+TOPICS
+    printf '</nav>\n'
+}
+
+# The language switch, like the website's globe menu; page/script.js does the switching.
+page_languages() {
+    local l
+    printf '<details class="lang"><summary aria-label="Language" title="Language">'
+    printf '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"'
+    printf ' stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/>'
+    printf '<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>'
+    l="${NEWS_PICK%%_*}"
+    printf '</svg><b>%s</b></summary><div class="menu">' "${l^^}"
+    for l in en "${NEWS_UI_LANGS[@]}"; do
+        printf '<a href="#" data-set="%s" lang="%s"%s>%s</a>' "$l" "${l//_/-}" \
+            "$([[ "$l" == "$NEWS_PICK" ]] && printf ' aria-current="true"')" "${LANG_NAMES[$l]}"
+    done
+    printf '</div></details>'
+}
+
+# Build the news page in $CACHE_DIR/news.html: the JSON feeds as cards with pictures, newest first, then the Arch
+# news. Toasts are ephemeral; this is the re-read view. An optional anchor (anchor_id) marks the item the page opens
+# and scrolls to (a toast click): written into the page, because some openers drop a #fragment on a file:// link.
 build_news_page() {
-    local focus="${1:-}" out tmp
+    local focus="${1:-}" out tmp line id type url name verify _first body feeds="" lists="" cards
     mkdir -p "$CACHE_DIR"
     [[ -r "$CONFIG_FILE" ]] || { log_error "no config at $CONFIG_FILE"; return 1; }
+    while IFS= read -r line; do
+        line="${line%%#*}"
+        line="$(printf '%s' "$line" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
+        [[ -z "$line" ]] && continue
+        IFS='|' read -r id type url name verify _first <<< "$line"
+        name="${name:-$id}"
+        body="$(fetch_body "$url")" || body=""
+        if [[ -n "$body" && "$verify" == "signed" ]]; then
+            verify_signed "$url" "$body" >/dev/null 2>&1 || body=""
+        fi
+        if [[ "$type" == rss ]]; then
+            lists+="$(rss_list "$id" "$name" "$body")"
+        elif [[ -n "$body" ]]; then
+            # Items carry their own topic; a feed another package adds (KiroTux Drive) has one for all.
+            feeds+="$(printf '%s' "$body" | jq -c --arg src "$id" --arg name "$name" \
+                '{src: $src, topic: $src, name: $name, items: .items}' 2>/dev/null || true)"$'\n'
+        fi
+    done < <(source_lines)
+    cards="$(printf '%s' "$feeds" | json_cards)" || { log_error "could not build the news page"; return 1; }
+
     out="$CACHE_DIR/news.html"
     # Written aside and moved in, so two clicks at once never leave a half page.
     tmp="$(mktemp "$CACHE_DIR/.news.XXXXXX")"
     {
         printf '<!DOCTYPE html><html lang="%s" data-lang="%s" data-focus="%s"><head><meta charset="utf-8">' \
             "${NEWS_PICK//_/-}" "$NEWS_PICK" "$focus"
-        printf '<title>Kiro News</title>\n'
-        cat <<'HTML'
-<style>
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-details.lang{position:relative;flex:none}
-details.lang summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
-padding:.35rem .55rem;border-radius:6px;color:#bac2de;font-size:.8rem;font-weight:700}
-details.lang summary::-webkit-details-marker{display:none}
-details.lang summary:hover,details.lang[open] summary{background:#313244;color:#cdd6f4}
-details.lang summary svg{width:1rem;height:1rem}
-.menu{position:absolute;right:0;z-index:5;margin-top:.4rem;background:#181825;border:1px solid #313244;
-border-radius:8px;padding:.4rem;min-width:11rem;box-shadow:0 8px 24px #0006}
-.menu a{display:block;padding:.35rem .7rem;border-radius:6px;white-space:nowrap;font-size:.9rem}
-.menu a:hover{background:#313244}.menu a[aria-current]{color:#a6e3a1;font-weight:700}
-body{font-family:system-ui,sans-serif;max-width:820px;margin:2rem auto;padding:0 1rem;
-background:#1e1e2e;color:#cdd6f4;line-height:1.5}
-h1{background:linear-gradient(90deg,#89b4fa,#a6e3a1);-webkit-background-clip:text;
--webkit-text-fill-color:transparent;font-size:2rem}
-h2{border-bottom:2px solid #45475a;padding-bottom:.3rem;margin-top:2rem;color:#89b4fa}
-ul.items{list-style:none;padding:0}
-ul.items>li{background:#181825;border:1px solid #313244;border-radius:8px;padding:1rem 1.2rem;margin:1rem 0}
-ul.items>li.focus{border:2px solid #a6e3a1}
-a{color:#cdd6f4;text-decoration:none}a:hover{color:#a6e3a1}
-li>a{font-weight:700;font-size:1.08em}
-.date{display:block;color:#9399b2;font-size:.82em;margin-top:.2rem}.muted{color:#9399b2}
-.summary{color:#bac2de;margin-top:.8rem}
-.summary p{margin:0 0 .8rem}
-.summary ul{list-style:disc;padding-left:1.4rem;margin:0 0 .8rem}
-.summary li{margin:.3rem 0}
-.summary a{color:#89b4fa;text-decoration:underline}.summary a:hover{color:#a6e3a1}
-</style></head><body>
-HTML
-        printf '<header><h1 class="tr">%s</h1>\n' "$(_tall "Kiro & Arch news")"
-        # The language switch, like the website's globe menu; the script at the end does the switching.
-        printf '<details class="lang"><summary aria-label="Language" title="Language">'
-        printf '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"'
-        printf ' stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/>'
-        printf '<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>'
-        printf '</svg><b>%s</b></summary><div class="menu">' "$(l="${NEWS_PICK%%_*}"; printf '%s' "${l^^}")"
-        local l
-        for l in en "${NEWS_UI_LANGS[@]}"; do
-            printf '<a href="#" data-set="%s" lang="%s"%s>%s</a>' "$l" "${l//_/-}" \
-                "$([[ "$l" == "$NEWS_PICK" ]] && printf ' aria-current="true"')" "${LANG_NAMES[$l]}"
-        done
-        printf '</div></details></header>\n'
-        local line id type url name verify _first body items title link date guid
-        while IFS= read -r line; do
-            line="${line%%#*}"
-            line="$(printf '%s' "$line" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
-            [[ -z "$line" ]] && continue
-            IFS='|' read -r id type url name verify _first <<< "$line"
-            name="${name:-$id}"; verify="${verify:-none}"
-            # A per-user feed that was never written (e.g. KiroTux Drive not set up) is not news; leave it out.
-            [[ "$url" == "~/"* && ! -r "${url/#\~/$HOME}" ]] && continue
-            echo "<h2>$(printf '%s' "$name" | html_escape)</h2>"
-            if ! body="$(fetch_body "$url")"; then
-                printf '<p class="muted tr">%s</p>\n' "$(_tall "Unavailable right now.")"; continue
-            fi
-            if [[ "$verify" == "signed" ]]; then
-                verify_signed "$url" "$body" >/dev/null 2>&1 || { printf '<p class="muted tr">%s</p>\n' "$(_tall "Not available yet.")"; continue; }
-            fi
-            case "$type" in
-                rss)  items="$(parse_rss_items  "$body" 8)" ;;
-                json) items="$(parse_json_items_html "$body" 8 "$id")" ;;
-                *)    items="" ;;
-            esac
-            [[ -z "$items" ]] && { printf '<p class="muted tr">%s</p>\n' "$(_tall "No items.")"; continue; }
-            echo '<ul class="items">'
-            if [[ "$type" == json ]]; then
-                printf '%s\n' "$items"
-            else
-                # RSS (Arch news) is upstream and stays English.
-                while IFS=$'\t' read -r title link date guid; do
-                    [[ -z "$title" ]] && continue
-                    printf '<li id="%s"><a href="%s">%s</a><span class="date">%s</span></li>\n' \
-                        "$(anchor_id "$id" "$guid")" \
-                        "$(printf '%s' "$link"  | html_escape)" \
-                        "$(printf '%s' "$title" | html_escape)" \
-                        "$(printf '%s' "$date"  | html_escape)"
-                done <<< "$items"
-            fi
-            echo "</ul>"
-        done < <(source_lines)
-        # The switch: in each .tr group show the chosen language's child, else the English one. The choice is kept
-        # in localStorage (the page is always the same file); try/catch because a browser may block it on file://.
-        cat <<'HTML'
-<script>
-(function(){
-var d=document.documentElement,m=document.querySelector('details.lang'),key='kiro-news-lang',l=d.dataset.lang;
-function apply(l){
-  d.lang=l.replace('_','-');
-  document.querySelectorAll('.tr').forEach(function(g){
-    var c=g.querySelectorAll(':scope>[data-l]'),has=false;
-    c.forEach(function(e){if(e.dataset.l===l)has=true;});
-    c.forEach(function(e){e.hidden=e.dataset.l!==(has?l:'en');});
-  });
-  m.querySelector('summary b').textContent=l.split('_')[0].toUpperCase();
-  m.querySelectorAll('a[data-set]').forEach(function(a){
-    if(a.dataset.set===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
-  });
-}
-try{l=localStorage.getItem(key)||l;}catch(e){}
-if(m.querySelector('a[data-set="'+l+'"]'))apply(l);
-m.addEventListener('click',function(e){
-  var a=e.target.closest('a[data-set]');if(!a)return;
-  e.preventDefault();apply(a.dataset.set);m.open=false;
-  try{localStorage.setItem(key,a.dataset.set);}catch(x){}
-});
-document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false;});
-var f=d.dataset.focus&&document.getElementById(d.dataset.focus);
-if(f){f.classList.add('focus');f.scrollIntoView({block:'start'});}
-})();
-</script>
-</body></html>
-HTML
+        printf '<meta name="viewport" content="width=device-width"><title>Kiro News</title>\n<style>\n'
+        cat "$SHARE_DIR/page/style.css"
+        printf '</style></head><body><div class="wrap">\n<header><h1>Kiro News</h1>%s</header>\n' "$(page_languages)"
+        page_filters "$cards$lists"
+        printf '<main><div class="grid">\n%s\n</div>\n' "$cards"
+        printf '<button type="button" class="btn older tr" hidden>%s</button>\n' "$(_tall "Show older news")"
+        printf '%s</main></div>\n<script>\n' "$lists"
+        cat "$SHARE_DIR/page/script.js"
+        printf '</script></body></html>\n'
     } > "$tmp"
     chmod 644 "$tmp"
     mv -f "$tmp" "$out"
