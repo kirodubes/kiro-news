@@ -311,23 +311,39 @@ SOUND_HINT=(--hint=string:sound-name:message-new-instant)
 grep -qsiE '^[[:space:]]*sound[[:space:]]*=[[:space:]]*(no|off|false|0)[[:space:]]*$' "$USER_CONFIG" && SOUND_HINT=()
 
 notify_item() {
-    local name="$1" title="$2" link="$3" src="${4:-}" guid="${5:-}"
+    local name="$1" title="$2" link="$3" src="${4:-}" guid="${5:-}" type="${6:-}"
     command -v notify-send >/dev/null 2>&1 || { echo "${CYAN}${name}: ${title}${RESET}"; return 0; }
 
     # Fallbacks for every X11/Wayland daemon: the body is markup only where the daemon renders markup (elsewhere
     # tags would show as text), the link is an <a> only where body-hyperlinks is offered (xfce4-notifyd), and
     # clicking the toast opens the link through the "default" action. A daemon that can't be asked gets plain
     # text plus the action, which is the safe combination.
-    local caps body_title body_link
+    local caps body_title body_link anchor page=""
     caps="$(notify_caps)"
+    anchor="$(anchor_id "$src" "$guid")"
+    # The link goes to the item on the local news page, where its full text is. Built now, because the daemon opens the
+    # link by itself. Arch items keep their own link: the page has only their headline.
+    if [[ "$type" == json ]] && build_news_page "$anchor" >/dev/null 2>&1 \
+        && grep -qF "id=\"${anchor}\"" "$CACHE_DIR/news.html"; then
+        page="file://${CACHE_DIR}/news.html#${anchor}"
+    fi
     body_title="$title"; body_link="$link"
     if [[ "$caps" == *"'body-markup'"* ]]; then
         body_title="$(printf '%s' "$title" | html_escape)"
         body_link="$(printf '%s' "$link" | html_escape)"
-        [[ -n "$link" && "$caps" == *"'body-hyperlinks'"* ]] && body_link="<a href=\"${body_link}\">${body_link}</a>"
+        if [[ -n "$link$page" && "$caps" == *"'body-hyperlinks'"* ]]; then
+            if [[ -n "$page" ]]; then
+                body_link="<a href=\"$(printf '%s' "$page" | html_escape)\">$(_t "Read more" | html_escape)</a>"
+            else
+                body_link="<a href=\"${body_link}\">${body_link}</a>"
+            fi
+            page=""
+        fi
     fi
+    # A path is no use as plain text: there the click or the "Open" button opens the page.
+    [[ -n "$page" && ( "$caps" == *"'actions'"* || "$caps" == none ) ]] && body_link=""
 
-    if [[ -n "$link" && ( "$caps" == *"'actions'"* || "$caps" == none ) ]]; then
+    if [[ ( -n "$link" || "$type" == json ) && ( "$caps" == *"'actions'"* || "$caps" == none ) ]]; then
         # Only the "default" action: some daemons (DMS) bind it to clicking the toast, others draw it as
         # a button — a second "open" action showed up there as a duplicate "Open" button. Backgrounded because
         # --action waits for the toast to close; cmd_poll waits for these so the oneshot service keeps them alive.
@@ -335,16 +351,14 @@ notify_item() {
             local action
             action="$(timeout 600 notify-send --app-name="$name" --icon=dialog-information \
                 --urgency=normal --expire-time=60000 "${SOUND_HINT[@]}" --action=default="$(_t "Open")" \
-                "$name" "${body_title}"$'\n'"${body_link}" 2>/dev/null || true)"
+                "$name" "${body_title}${body_link:+$'\n'}${body_link}" 2>/dev/null || true)"
             # A click opens the local news page at this item (its full text, in the user's language); the
             # website link only when the page can't be built or doesn't carry the item.
             if [[ -n "$action" ]]; then
-                local anchor
-                anchor="$(anchor_id "$src" "$guid")"
                 if [[ -n "$src" ]] && build_news_page "$anchor" >/dev/null 2>&1 \
                     && grep -qF "id=\"${anchor}\"" "$CACHE_DIR/news.html"; then
                     open_url "$CACHE_DIR/news.html"
-                else
+                elif [[ -n "$link" ]]; then
                     open_url "$link"
                 fi
             fi
@@ -352,7 +366,7 @@ notify_item() {
         ) &
     else
         notify-send --app-name="$name" --icon=dialog-information \
-            --urgency=normal --expire-time=60000 "${SOUND_HINT[@]}" "$name" "${body_title}${link:+$'\n'}${body_link}"
+            --urgency=normal --expire-time=60000 "${SOUND_HINT[@]}" "$name" "${body_title}${body_link:+$'\n'}${body_link}"
     fi
     echo "${CYAN}${name}: ${title}${RESET}"
     [[ -n "$link" ]] && echo "  ${link}"
@@ -417,7 +431,7 @@ process_source() {
         return 0
     fi
 
-    notify_item "$name" "$title" "$link" "$id" "$guid"
+    notify_item "$name" "$title" "$link" "$id" "$guid" "$type"
     printf '%s\n' "$guid" > "$state_file"
     if [[ "$type" == "json" ]]; then
         { tail -n 199 "$shown" 2>/dev/null; printf '%s\n' "$guid"; } > "$shown.new" && mv -f "$shown.new" "$shown"

@@ -9,6 +9,7 @@
 - **One feed for everybody.** KiroTux News is now part of Kiro News, so everyone sees what is new in KiroTux. On a system without KiroTux
   only the big KiroTux items give a notification; KiroTux systems get all of them, and also read how to update.
 - **Fixed: "Open" in a news notification showed no page.** The browser was started and stopped again right away.
+- **A notification links to the item on the news page** instead of to the website.
 - **Four news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool, Gaming Tweak
   Tool Premium and the Kiro Atelier wallpaper packs 3 and 4. With their real dates, so they don't notify as new.
 - **News item: every KiroTux edition now has 230 looks or more**, in English and 13 languages. The Hyprland, Niri and Wayfire editions went

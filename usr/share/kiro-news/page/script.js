@@ -48,7 +48,8 @@ var lang=load('lang')||d.dataset.lang;
 language(menu.querySelector('a[data-set="'+lang+'"]')?lang:d.dataset.lang);
 cards.forEach(function(c){open(c,false);});
 
-var focus=d.dataset.focus&&document.getElementById(d.dataset.focus),kept=load('filter');
+// a notification's link names the item after the #; a click on the toast writes it into the page
+var focus=document.getElementById(location.hash.slice(1)||d.dataset.focus||'-'),kept=load('filter');
 if(!focus&&buttons.some(function(b){return b.dataset.filter===kept;}))topic=kept;
 if(focus&&focus.matches('.card')){limit=Math.max(limit,cards.indexOf(focus)+1);open(focus,true);}
 show();
