@@ -338,7 +338,8 @@
           "title": "Kiro v26.12.23 发布：更安全的安装程序和 XFCE 音效",
           "summary": "<p>一月版 ISO 提前发布：<strong>Kiro v26.12.23</strong>。</p><ul><li><strong>更安全的安装程序：</strong>快速更改交换空间或文件系统时，它不会再自行关闭。手动分区时如果文件系统不合适，或 Windows 启用了快速启动，它会提醒你。</li><li><strong>内存不足时，</strong>Kiro 会结束占用内存最多的程序，你的桌面继续正常运行。</li><li><strong>XFCE 声音：</strong>登录时、按音量键时以及部分通知会发出声音。可在“设置 &gt; 外观”中关闭。</li><li><strong>专属登录条目：</strong>登录界面会显示 Kiro Xfce、Kiro Awesome、Kiro Sway 等。</li><li><strong>所有平铺桌面使用相同的快捷键，</strong>AZERTY 键盘也不例外。按 Super + Ctrl + S 即可查看。</li></ul><p>已经在用 Kiro？不用下载新的 ISO。运行 <strong>sudo pacman -Syu</strong> 即可获得低内存保护和登录界面的会话选项。安装程序修复和 XFCE 音效则随全新安装提供。</p><p><strong>接下来：为所有 KiroTux 版本发布搭载改进版安装程序的新 ISO。</strong>我们正在逐个重新制作，KiroTux XFCE 版已经完成。安装程序现在不会在分区页面自行关闭，手动分区时会对错误的文件系统发出警告，法语和西班牙语安装程序中的“返回”按钮文字也已修正。</p><p>下载和发布说明： <a href=\"https://kiroproject.be/releases.html#v26.12.23\">kiroproject.be</a></p>"
         }
-      }
+      },
+      "video": "https://youtu.be/X_FSXen55Zk"
     },
     {
       "id": "2026-12-23-kirotux-x11-volume-icon",
@@ -600,6 +601,70 @@
       },
       "kofi": "https://ko-fi.com/s/5b3d7b0d3e",
       "price": "10"
+    },
+    {
+      "id": "2026-12-21-ohmychadwm-tutorial",
+      "title": "Learn Ohmychadwm step by step: a free tutorial website",
+      "url": "https://kirodubes.github.io/ohmychadwm/index.html",
+      "date": "2026-12-21",
+      "topic": "kiro",
+      "image": "ohmychadwm-tutorial.webp",
+      "video": "https://youtu.be/ah2WipNFpHQ",
+      "summary": "<p>Curious about tiling windows, but not sure where to start? Ohmychadwm now has its own free tutorial website, from the first install to making the desktop your own.</p><ul><li><strong>Lessons in order,</strong> to follow at your own pace.</li><li><strong>Easy to read:</strong> light or dark, your own colours, large text and high contrast.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Start the tutorial</a></p>",
+      "i18n": {
+        "nl": {
+          "title": "Leer Ohmychadwm stap voor stap: een gratis tutorialwebsite",
+          "summary": "<p>Benieuwd naar vensters naast elkaar, maar weet je niet waar je moet beginnen? Ohmychadwm heeft nu een eigen gratis tutorialwebsite, van de eerste installatie tot het helemaal naar je hand zetten van je desktop.</p><ul><li><strong>Lessen in de juiste volgorde,</strong> zodat je ze in je eigen tempo kunt volgen.</li><li><strong>Prettig leesbaar:</strong> licht of donker, je eigen kleuren, grote tekst en hoog contrast.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Start de tutorial</a></p>"
+        },
+        "de": {
+          "title": "Ohmychadwm Schritt für Schritt lernen: eine kostenlose Tutorial-Website",
+          "summary": "<p>Du interessierst dich für gekachelte Fenster, weißt aber nicht, wo du anfangen sollst? Ohmychadwm hat jetzt eine eigene kostenlose Tutorial-Website, von der ersten Installation bis zur individuellen Gestaltung deines Desktops.</p><ul><li><strong>Lektionen in der richtigen Reihenfolge,</strong> die du in deinem eigenen Tempo durcharbeiten kannst.</li><li><strong>Leicht zu lesen:</strong> hell oder dunkel, mit deinen eigenen Farben, großer Schrift und hohem Kontrast.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Tutorial starten</a></p>"
+        },
+        "es": {
+          "title": "Aprende Ohmychadwm paso a paso: un sitio web de tutoriales gratis",
+          "summary": "<p>¿Te interesa organizar las ventanas en mosaico, pero no sabes por dónde empezar? Ohmychadwm ya tiene su propio sitio web gratuito de tutoriales, desde la primera instalación hasta personalizar el escritorio a tu gusto.</p><ul><li><strong>Lecciones en orden,</strong> para que avances a tu ritmo.</li><li><strong>Fácil de leer:</strong> modo claro u oscuro, tus propios colores, texto grande y alto contraste.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Empieza el tutorial</a></p>"
+        },
+        "fr": {
+          "title": "Apprenez Ohmychadwm étape par étape : un site de tutoriels gratuit",
+          "summary": "<p>Curieux de découvrir les fenêtres en mosaïque, mais vous ne savez pas par où commencer ? Ohmychadwm a maintenant son propre site de tutoriels gratuit, de la première installation à la personnalisation de votre bureau.</p><ul><li><strong>Des leçons dans l’ordre,</strong> à suivre à votre rythme.</li><li><strong>Facile à lire :</strong> mode clair ou sombre, couleurs personnalisées, texte agrandi et contraste élevé.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Commencer le tutoriel</a></p>"
+        },
+        "pt_BR": {
+          "title": "Aprenda Ohmychadwm passo a passo: um site de tutoriais gratuito",
+          "summary": "<p>Tem curiosidade sobre janelas lado a lado, mas não sabe por onde começar? Agora o Ohmychadwm tem seu próprio site gratuito de tutoriais, desde a primeira instalação até deixar o desktop com a sua cara.</p><ul><li><strong>Lições em ordem,</strong> para acompanhar no seu ritmo.</li><li><strong>Fácil de ler:</strong> tema claro ou escuro, suas próprias cores, texto grande e alto contraste.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Comece o tutorial</a></p>"
+        },
+        "ru": {
+          "title": "Изучайте Ohmychadwm шаг за шагом: бесплатный сайт с уроками",
+          "summary": "<p>Интересуетесь тайлинговыми окнами, но не знаете, с чего начать? Теперь у Ohmychadwm есть собственный бесплатный сайт с уроками: от первой установки до настройки рабочего стола под себя.</p><ul><li><strong>Уроки по порядку,</strong> проходите их в своём темпе.</li><li><strong>Удобно читать:</strong> светлая или тёмная тема, свои цвета, крупный шрифт и высокая контрастность.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Начать обучение</a></p>"
+        },
+        "hu": {
+          "title": "Ismerd meg lépésről lépésre az Ohmychadwm használatát: ingyenes oktatóweboldal",
+          "summary": "<p>Kíváncsi vagy a csempézett ablakkezelésre, de nem tudod, hol kezdd? Az Ohmychadwm most saját, ingyenes oktatóweboldalt kapott, amely az első telepítéstől az asztalod személyre szabásáig vezet végig.</p><ul><li><strong>Sorba rendezett leckék,</strong> amelyeket a saját tempódban követhetsz.</li><li><strong>Könnyen olvasható:</strong> világos vagy sötét téma, saját színek, nagy betűk és erős kontraszt.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Kezdd el az oktatóanyagot</a></p>"
+        },
+        "it": {
+          "title": "Impara Ohmychadwm passo dopo passo: un sito di tutorial gratuito",
+          "summary": "<p>Ti incuriosiscono le finestre affiancate, ma non sai da dove cominciare? Ohmychadwm ora ha un suo sito di tutorial gratuito, dalla prima installazione a come personalizzare il desktop.</p><ul><li><strong>Lezioni in ordine,</strong> da seguire con i tuoi tempi.</li><li><strong>Facile da leggere:</strong> chiaro o scuro, i tuoi colori, testo grande e contrasto elevato.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Inizia il tutorial</a></p>"
+        },
+        "tr": {
+          "title": "Ohmychadwm'i adım adım öğrenin: ücretsiz bir eğitim sitesi",
+          "summary": "<p>Pencereleri döşemeli kullanmayı merak ediyor ama nereden başlayacağınızı bilmiyor musunuz? Ohmychadwm'in artık ilk kurulumdan masaüstünü kendinize göre düzenlemeye kadar her şeyi anlatan ücretsiz bir eğitim sitesi var.</p><ul><li><strong>Sırasıyla dersler,</strong> kendi hızınızda ilerleyin.</li><li><strong>Okuması kolay:</strong> açık veya koyu tema, kendi renkleriniz, büyük yazılar ve yüksek kontrast.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Eğitime başlayın</a></p>"
+        },
+        "pl": {
+          "title": "Poznaj Ohmychadwm krok po kroku: bezpłatna strona z poradnikiem",
+          "summary": "<p>Chcesz wypróbować kafelkowanie okien, ale nie wiesz, od czego zacząć? Ohmychadwm ma teraz własną, bezpłatną stronę z poradnikiem, który prowadzi od pierwszej instalacji po dostosowanie pulpitu do własnych potrzeb.</p><ul><li><strong>Instrukcje w odpowiedniej kolejności,</strong> aby przechodzić przez nie we własnym tempie.</li><li><strong>Wygodne czytanie:</strong> jasny lub ciemny motyw, własne kolory, duży tekst i wysoki kontrast.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Rozpocznij poradnik</a></p>"
+        },
+        "ja": {
+          "title": "Ohmychadwmを一から学べる、無料のチュートリアルサイト",
+          "summary": "<p>タイル型ウィンドウに興味はあるけれど、何から始めればいいかわからない。そんな方に向けて、Ohmychadwmの無料チュートリアルサイトができました。最初のインストールから、自分好みのデスクトップに仕上げる方法まで紹介します。</p><ul><li><strong>順番に学べるレッスン：</strong>自分のペースで進められます。</li><li><strong>読みやすさに配慮：</strong>ライト・ダーク表示、好みの色、大きな文字、高コントラストに対応しています。</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">チュートリアルを見る</a></p>"
+        },
+        "zh_CN": {
+          "title": "一步步学会使用 Ohmychadwm：免费的教程网站",
+          "summary": "<p>想试试平铺式窗口管理，却不知道从哪里开始？Ohmychadwm 现在有了自己的免费教程网站，从首次安装到打造专属桌面，一步步带你入门。</p><ul><li><strong>课程循序渐进，</strong>可以按照自己的节奏学习。</li><li><strong>阅读轻松：</strong>可选浅色或深色主题、自定义颜色、大号文字和高对比度。</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">开始学习教程</a></p>"
+        },
+        "ro": {
+          "title": "Învață Ohmychadwm pas cu pas: un site gratuit cu tutoriale",
+          "summary": "<p>Te atrag ferestrele aranjate automat, dar nu știi de unde să începi? Ohmychadwm are acum propriul site gratuit cu tutoriale, de la prima instalare până la personalizarea desktopului.</p><ul><li><strong>Lecții în ordine,</strong> pe care le parcurgi în ritmul tău.</li><li><strong>Ușor de citit:</strong> temă luminoasă sau întunecată, culori alese de tine, text mare și contrast ridicat.</li></ul><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Începe tutorialul</a></p>"
+        }
+      }
     },
     {
       "id": "2026-12-20-kirotux-cinnamon-v26-12-20",
@@ -962,6 +1027,72 @@
       },
       "kofi": "https://ko-fi.com/s/37b52d39f1",
       "price": "10"
+    },
+    {
+      "id": "2026-12-19-kirotux-workspace-labels",
+      "title": "KiroTux: numbers, icons or Japanese numerals for your workspaces",
+      "url": "https://github.com/kirodubes/kiro-discussions/wiki/Premium-Settings-App",
+      "date": "2026-12-19",
+      "topic": "kirotux",
+      "image": "workspace-labels.webp",
+      "video": "https://youtu.be/L8sTMu_tess",
+      "kofi": "https://ko-fi.com/erikdubois/shop",
+      "price": "10",
+      "summary": "<p>A viewer wanted numbers instead of dots in the bar. Now you choose: dots, numbers, Roman numerals, letters, shapes, icons, words or Japanese numerals. Pick a style, press Apply, and the bar changes.</p><p>You find it on the <strong>Workspace labels</strong> page of the premium settings app, in the KiroTux editions with Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile and Xmonad.</p>",
+      "i18n": {
+        "nl": {
+          "title": "KiroTux: cijfers, pictogrammen of Japanse cijfers voor je werkruimten",
+          "summary": "<p>Een kijker wilde cijfers in plaats van stippen in de balk. Nu kun je kiezen: stippen, cijfers, Romeinse cijfers, letters, vormen, pictogrammen, woorden of Japanse cijfers. Kies een stijl, klik op Toepassen en de balk verandert.</p><p>Je vindt dit op de pagina <strong>Werkbladnamen</strong> van de premium-instellingenapp, in de KiroTux-edities met Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile en Xmonad.</p>"
+        },
+        "de": {
+          "title": "KiroTux: Zahlen, Symbole oder japanische Ziffern für deine Arbeitsflächen",
+          "summary": "<p>Ein Zuschauer wollte statt Punkten Zahlen in der Leiste sehen. Jetzt kannst du wählen: Punkte, Zahlen, römische Ziffern, Buchstaben, Formen, Symbole, Wörter oder japanische Ziffern. Wähle einen Stil und klicke auf „Anwenden“, dann ändert sich die Leiste.</p><p>Du findest die Einstellung auf der Seite <strong>Arbeitsflächen-Namen</strong> der Premium-Einstellungs-App, in den KiroTux-Ausgaben mit Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile und Xmonad.</p>"
+        },
+        "es": {
+          "title": "KiroTux: números, iconos o cifras japonesas para tus espacios de trabajo",
+          "summary": "<p>Una persona nos pidió números en lugar de puntos en la barra. Ahora puedes elegir: puntos, números, números romanos, letras, formas, iconos, palabras o cifras japonesas. Elige un estilo, pulsa Aplicar y la barra cambiará.</p><p>Lo encontrarás en la página <strong>Nombres de los espacios de trabajo</strong> de la aplicación premium de configuración, en las ediciones de KiroTux con Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile y Xmonad.</p>"
+        },
+        "fr": {
+          "title": "KiroTux : chiffres, icônes ou chiffres japonais pour vos espaces de travail",
+          "summary": "<p>Une personne qui nous suit voulait des chiffres plutôt que des points dans la barre. Vous avez maintenant le choix : points, chiffres, chiffres romains, lettres, formes, icônes, mots ou chiffres japonais. Choisissez un style, cliquez sur Appliquer et la barre change.</p><p>Vous trouverez cette option sur la page <strong>Noms des espaces de travail</strong> de l’application de réglages premium, dans les éditions KiroTux avec Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile et Xmonad.</p>"
+        },
+        "pt_BR": {
+          "title": "KiroTux: números, ícones ou numerais japoneses para seus espaços de trabalho",
+          "summary": "<p>Uma pessoa que acompanha o projeto queria números em vez de pontos na barra. Agora você escolhe: pontos, números, algarismos romanos, letras, formas, ícones, palavras ou numerais japoneses. Escolha um estilo, pressione Aplicar e a barra muda.</p><p>Você encontra essa opção na página <strong>Nomes das áreas de trabalho</strong> do app premium de configurações, nas edições do KiroTux com Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile e Xmonad.</p>"
+        },
+        "ru": {
+          "title": "KiroTux: цифры, значки или японские цифры для рабочих столов",
+          "summary": "<p>Один из зрителей попросил заменить точки на панели цифрами. Теперь можно выбрать точки, цифры, римские цифры, буквы, фигуры, значки, слова или японские цифры. Выберите стиль, нажмите «Применить», и панель обновится.</p><p>Эта настройка находится на странице <strong>Названия рабочих столов</strong> в премиум-приложении настроек KiroTux с Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile и Xmonad.</p>"
+        },
+        "hu": {
+          "title": "KiroTux: számok, ikonok vagy japán számjegyek a munkaterületeidhez",
+          "summary": "<p>Egy néző számokat szeretett volna pöttyök helyett a sávon. Most már választhatsz: pöttyök, számok, római számok, betűk, alakzatok, ikonok, szavak vagy japán számjegyek. Válassz egy stílust, nyomd meg az Alkalmaz gombot, és a sáv megváltozik.</p><p>A prémium beállítóalkalmazás <strong>Munkaterületek nevei</strong> oldalán találod meg a KiroTux Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile és Xmonad kiadásaiban.</p>"
+        },
+        "it": {
+          "title": "KiroTux: numeri, icone o numeri giapponesi per gli spazi di lavoro",
+          "summary": "<p>Un utente voleva i numeri al posto dei puntini nella barra. Ora puoi scegliere: puntini, numeri, numeri romani, lettere, forme, icone, parole o numeri giapponesi. Scegli uno stile, premi Applica e la barra cambia.</p><p>La trovi nella pagina <strong>Nomi delle aree di lavoro</strong> dell'app premium delle impostazioni, nelle edizioni KiroTux con Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile e Xmonad.</p>"
+        },
+        "tr": {
+          "title": "KiroTux: çalışma alanlarınız için sayılar, simgeler veya Japon rakamları",
+          "summary": "<p>Bir kullanıcı çubukta noktalar yerine sayılar görmek istedi. Artık seçebilirsiniz: noktalar, sayılar, Roma rakamları, harfler, şekiller, simgeler, sözcükler veya Japon rakamları. Bir stil seçin, Uygula'ya basın; çubuk değişsin.</p><p>Bunu, Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile ve Xmonad içeren KiroTux sürümlerindeki premium ayarlar uygulamasının <strong>Çalışma alanı adları</strong> sayfasında bulabilirsiniz.</p>"
+        },
+        "pl": {
+          "title": "KiroTux: liczby, ikony lub japońskie cyfry dla obszarów roboczych",
+          "summary": "<p>Jeden z użytkowników chciał mieć na pasku liczby zamiast kropek. Teraz możesz wybrać kropki, liczby, cyfry rzymskie, litery, kształty, ikony, słowa lub japońskie cyfry. Wybierz styl i kliknij Zastosuj, a pasek się zmieni.</p><p>Ustawienie znajdziesz na stronie <strong>Nazwy obszarów roboczych</strong> w aplikacji ustawień premium w edycjach KiroTux z Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile i Xmonad.</p>"
+        },
+        "ja": {
+          "title": "KiroTux：ワークスペースのラベルに数字、アイコン、漢数字を使えます",
+          "summary": "<p>バーの点を数字に変えたいというご要望がありました。今では、点、数字、ローマ数字、文字、図形、アイコン、単語、漢数字から選べます。スタイルを選んで「適用」を押すと、バーに反映されます。</p><p>Awesome、Bspwm、Chadwm、Dusk、Herbstluftwm、Leftwm、Qtile、Xmonadを搭載したKiroTuxエディションのプレミアム設定アプリで、<strong>ワークスペースのラベル</strong>ページから設定できます。</p>"
+        },
+        "zh_CN": {
+          "title": "KiroTux：工作区标签可选数字、图标或日文数字",
+          "summary": "<p>有位用户希望状态栏显示数字，而不是圆点。现在你可以选择圆点、数字、罗马数字、字母、形状、图标、文字或日文数字。选好样式后点击“应用”，状态栏就会随之改变。</p><p>你可以在高级设置应用的<strong>工作区标签</strong>页面找到这项设置，适用于搭载 Awesome、Bspwm、Chadwm、Dusk、Herbstluftwm、Leftwm、Qtile 和 Xmonad 的 KiroTux 版本。</p>"
+        },
+        "ro": {
+          "title": "KiroTux: numere, pictograme sau cifre japoneze pentru spațiile de lucru",
+          "summary": "<p>Un utilizator voia numere în loc de puncte în bară. Acum poți alege: puncte, numere, cifre romane, litere, forme, pictograme, cuvinte sau cifre japoneze. Alege un stil, apasă Aplică și bara se schimbă.</p><p>Găsești opțiunea pe pagina <strong>Numele spațiilor de lucru</strong> din aplicația premium de setări, în edițiile KiroTux cu Awesome, Bspwm, Chadwm, Dusk, Herbstluftwm, Leftwm, Qtile și Xmonad.</p>"
+        }
+      }
     },
     {
       "id": "2026-12-18-kirotux-chadwm-v26-12-18",
@@ -1748,7 +1879,8 @@
         }
       },
       "kofi": "https://ko-fi.com/s/fa65c1dbc5",
-      "price": "10"
+      "price": "10",
+      "video": "https://youtu.be/k6kQwT1IFLA"
     },
     {
       "id": "2026-12-15-kirotux-xfce-v26-12-15",
@@ -1893,7 +2025,8 @@
           "title": "你的平铺桌面和 Xfce 迎来大更新：专属登录项，所有桌面使用相同按键",
           "summary": "<p>如果你用 ArchLinux Tweak Tool 安装了平铺桌面或 Xfce，<strong>sudo pacman -Syu</strong> 会为你带来它们迄今最大的一次更新。感谢你在我们用真机测试期间的耐心等待。</p><ul><li><strong>专属登录项：</strong>登录界面现在会显示 <strong>Kiro Awesome</strong>、<strong>Kiro Sway</strong>、<strong>Kiro Xfce</strong> 等。如果你还没有配置文件夹，Kiro 会在你首次登录时创建。旧的登录项已隐藏，但仍然可用。</li><li><strong>每个平铺桌面使用相同按键：</strong>ohmychadwm 的按键现在在所有平铺桌面上都能用，AZERTY 键盘也一样。按 <strong>Super + Ctrl + S</strong> 查看快捷键一览。</li><li><strong>音量、亮度和系统托盘的修复</strong>，以及使用 polybar 的桌面上应用菜单中的图标。</li><li><strong>Hyprland Impasto 和 Niri DMS</strong> 现在会随更新获得 Kiro 对默认配置的改动，前提是你从未自己编辑过它。</li><li><strong>Herbstluftwm：</strong>每个屏幕一个显示器，各自拥有自己的标签。</li><li><strong>Hyprland Caelestia 和 Impasto：</strong>Variety 只启动一次。</li></ul><p>已经有配置文件夹了？它仍然归你所有：更新永远不会改动你的主文件夹。</p>"
         }
-      }
+      },
+      "video": "https://youtu.be/z9KyYBgPc_I"
     },
     {
       "id": "2026-12-13-kirotux-editions-update",
@@ -1955,6 +2088,70 @@
         "zh_CN": {
           "title": "KiroTux 各版本：首次登录即配置好桌面，修复随更新而来",
           "summary": "<p>感谢你支持 KiroTux。你的版本有更新可用：请运行 <strong>sudo pacman -Syu</strong>。</p><ul><li>如果某个用户帐户还没有配置文件夹，你所用版本的登录项现在会在首次登录时创建它，这样新用户马上就能获得完整的 Kiro 桌面。</li><li><strong>Hyprland Impasto 和 Niri DMS：</strong>只要你从未自己编辑过默认配置，Kiro 对它的改进现在会随更新送达。</li><li><strong>Hyprland DMS、Noctalia 和 Caelestia：</strong><strong>Super + Shift + D</strong> 打开应用启动器，和 ohmychadwm 一样。</li><li><strong>Niri DMS 和 Niri Noctalia：</strong>工作区按键在 AZERTY 键盘上也能用。</li><li><strong>Hyprland Caelestia 和 Impasto：</strong>Variety 只启动一次。</li><li><strong>Wayfire：</strong>Print Screen 键可以截图。</li></ul><p>按 <strong>Super + Ctrl + S</strong> 查看快捷键一览。</p>"
+        }
+      }
+    },
+    {
+      "id": "2026-12-03-ohmychadwm-on-plain-arch",
+      "title": "Ohmychadwm now installs cleanly on plain Arch Linux",
+      "url": "https://kirodubes.github.io/ohmychadwm/index.html",
+      "date": "2026-12-03",
+      "topic": "kiro",
+      "image": "kiro-ohmychadwm.webp",
+      "video": "https://youtu.be/ivh9B85zfsA",
+      "summary": "<p>You don't need the Kiro ISO to use Ohmychadwm. Somebody told us it gave problems on a fresh Arch install, so we tested it on one made with Archinstall and fixed what was missing. The tweak tool can now ask for your password there too.</p><p>The tutorial shows the installation step by step.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Start the tutorial</a></p>",
+      "i18n": {
+        "nl": {
+          "title": "Ohmychadwm installeert nu probleemloos op een kale Arch Linux-installatie",
+          "summary": "<p>Je hebt de Kiro ISO niet nodig om Ohmychadwm te gebruiken. Iemand liet ons weten dat het problemen gaf bij een verse Arch-installatie, dus hebben we het getest op een installatie met Archinstall en aangevuld wat ontbrak. De tweaktool kan je daar nu ook om je wachtwoord vragen.</p><p>In de tutorial zie je de installatie stap voor stap.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Start de tutorial</a></p>"
+        },
+        "de": {
+          "title": "Ohmychadwm lässt sich jetzt problemlos auf einem unveränderten Arch Linux installieren",
+          "summary": "<p>Du brauchst keine Kiro-ISO, um Ohmychadwm zu nutzen. Jemand hat uns berichtet, dass es bei einer frischen Arch-Installation Probleme gab. Also haben wir es auf einer mit Archinstall erstellten Installation getestet und die fehlenden Komponenten ergänzt. Das Tweak Tool kann dort jetzt auch nach deinem Passwort fragen.</p><p>Das Tutorial zeigt die Installation Schritt für Schritt.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Tutorial starten</a></p>"
+        },
+        "es": {
+          "title": "Ahora Ohmychadwm se instala sin problemas en Arch Linux recién instalado",
+          "summary": "<p>No necesitas la ISO de Kiro para usar Ohmychadwm. Alguien nos comentó que daba problemas en una instalación nueva de Arch, así que lo probamos en una creada con Archinstall y arreglamos lo que faltaba. La herramienta de ajustes también puede pedirte la contraseña.</p><p>El tutorial muestra la instalación paso a paso.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Empieza el tutorial</a></p>"
+        },
+        "fr": {
+          "title": "Ohmychadwm s’installe désormais sans problème sur Arch Linux standard",
+          "summary": "<p>Vous n’avez pas besoin de l’ISO Kiro pour utiliser Ohmychadwm. On nous a signalé des problèmes lors d’une nouvelle installation d’Arch, alors nous l’avons testé sur une installation créée avec Archinstall et avons ajouté ce qui manquait. L’outil de réglages peut maintenant aussi vous demander votre mot de passe.</p><p>Le tutoriel présente l’installation étape par étape.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Commencer le tutoriel</a></p>"
+        },
+        "pt_BR": {
+          "title": "Agora o Ohmychadwm instala sem problemas no Arch Linux puro",
+          "summary": "<p>Você não precisa da ISO do Kiro para usar o Ohmychadwm. Alguém nos contou que havia problemas em uma instalação nova do Arch, então testamos em uma feita com o Archinstall e corrigimos o que faltava. Agora a ferramenta de ajustes também pode pedir sua senha por lá.</p><p>O tutorial mostra a instalação passo a passo.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Comece o tutorial</a></p>"
+        },
+        "ru": {
+          "title": "Теперь Ohmychadwm без проблем устанавливается на обычный Arch Linux",
+          "summary": "<p>Чтобы пользоваться Ohmychadwm, образ Kiro не нужен. Нам сообщили, что при чистой установке Arch возникали проблемы, поэтому мы проверили установку, выполненную с помощью Archinstall, и добавили недостающее. Теперь инструмент настройки может запросить пароль и в этой системе.</p><p>В уроке установка показана шаг за шагом.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Начать обучение</a></p>"
+        },
+        "hu": {
+          "title": "Az Ohmychadwm most már gond nélkül telepíthető egy alap Arch Linuxra",
+          "summary": "<p>Az Ohmychadwm használatához nincs szükséged a Kiro ISO-ra. Valaki jelezte, hogy problémákba ütközött egy frissen telepített Arch rendszeren, ezért teszteltük egy Archinstallal készült telepítésen, és pótoltuk, ami hiányzott. A beállítóeszköz most már ott is elkérheti a jelszavadat.</p><p>Az oktatóanyag lépésről lépésre bemutatja a telepítést.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Kezdd el az oktatóanyagot</a></p>"
+        },
+        "it": {
+          "title": "Ohmychadwm ora si installa senza problemi su Arch Linux",
+          "summary": "<p>Non ti serve la ISO di Kiro per usare Ohmychadwm. Ci hanno segnalato problemi con una nuova installazione di Arch, così l'abbiamo provato su una creata con Archinstall e abbiamo aggiunto ciò che mancava. Ora anche lì lo strumento di personalizzazione può chiederti la password.</p><p>Il tutorial mostra l'installazione passo dopo passo.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Inizia il tutorial</a></p>"
+        },
+        "tr": {
+          "title": "Ohmychadwm artık yalın Arch Linux'a sorunsuzca kuruluyor",
+          "summary": "<p>Ohmychadwm'i kullanmak için Kiro ISO'ya ihtiyacınız yok. Temiz bir Arch kurulumunda sorun çıkardığını söyleyen biri oldu, biz de Archinstall ile kurulum yapıp test ettik ve eksikleri giderdik. Ayar aracı artık burada da parolanızı isteyebilir.</p><p>Eğitimde kurulum adım adım anlatılıyor.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Eğitime başlayın</a></p>"
+        },
+        "pl": {
+          "title": "Ohmychadwm instaluje się teraz bez problemów na czystym Arch Linux",
+          "summary": "<p>Do korzystania z Ohmychadwm nie potrzebujesz obrazu ISO Kiro. Ktoś dał nam znać, że instalacja na świeżym Archu sprawiała problemy, więc przetestowaliśmy ją w systemie zainstalowanym za pomocą Archinstall i uzupełniliśmy brakujące elementy. Narzędzie do dostosowywania może teraz także poprosić o hasło.</p><p>Poradnik pokazuje instalację krok po kroku.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Rozpocznij poradnik</a></p>"
+        },
+        "ja": {
+          "title": "Ohmychadwmが素のArch Linuxにも問題なくインストールできるようになりました",
+          "summary": "<p>Ohmychadwmを使うのにKiro ISOは必要ありません。Archinstallで新規インストールした環境で問題が起きると聞いたため、実際にテストして不足していたものを修正しました。これで、設定ツールからパスワードを求めることもできます。</p><p>チュートリアルでは、インストール手順を一つずつ紹介しています。</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">チュートリアルを見る</a></p>"
+        },
+        "zh_CN": {
+          "title": "Ohmychadwm 现在可以在原版 Arch Linux 上顺利安装",
+          "summary": "<p>使用 Ohmychadwm 不需要 Kiro ISO。有人告诉我们，在全新安装的 Arch 上使用它会遇到问题，所以我们用 Archinstall 安装了一个系统进行测试，并修复了缺少的部分。现在，调整工具也可以在该系统上请求密码了。</p><p>教程会一步步介绍安装过程。</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">开始学习教程</a></p>"
+        },
+        "ro": {
+          "title": "Ohmychadwm se instalează acum fără probleme pe Arch Linux simplu",
+          "summary": "<p>Nu ai nevoie de Kiro ISO ca să folosești Ohmychadwm. Cineva ne-a spus că apăreau probleme la o instalare proaspătă de Arch, așa că am testat pe un sistem instalat cu Archinstall și am reparat ce lipsea. Acum, instrumentul de setări îți poate cere și acolo parola.</p><p>Tutorialul prezintă instalarea pas cu pas.</p><p><a href=\"https://kirodubes.github.io/ohmychadwm/index.html\">Începe tutorialul</a></p>"
         }
       }
     },
@@ -2095,6 +2292,71 @@
           "title": "KiroTux v26.12.01 已面向全部七个版本发布：登录界面会等待 NVIDIA，并可按屏幕显示状态栏",
           "summary": "<p><strong>KiroTux v26.12.01</strong> 已面向全部七个版本就绪。</p><ul><li><strong>NVIDIA：</strong>无论在 Live ISO 上还是安装之后，登录界面都会等待显卡驱动就绪，不会再偶尔一直黑屏。</li><li><strong>高级应用</strong>（<strong>Ctrl + Alt + H</strong>）：选择在哪些屏幕上显示状态栏（在 DMS 上还包括程序坞和通知），拖动带编号的方块来排列屏幕，欢迎页面也从你的屏幕设置开始。</li><li>最新软件：Arch 的最新更新。</li></ul><p>已经安装了？运行 <strong>sudo pacman -Syu</strong> 并重启，即可获得 NVIDIA 修复。</p><p><a href=\"https://github.com/kirodubes/kiro-discussions/wiki/Release-Notes\">详细的新内容</a></p>",
           "extra": "<p>新的 ISO 和最新的高级应用在你捐赠时收到的 Drive 文件夹里。只需设置一次 <strong>KiroTux Drive</strong>，它就会出现在主文件夹的 <strong>GoogleDrive</strong> 下。</p>"
+        }
+      },
+      "video": "https://youtu.be/lBYuQ_DimfU"
+    },
+    {
+      "id": "2026-11-30-build-your-own-iso",
+      "title": "Build your own Kiro ISO: your desktop, your kernel, only your apps",
+      "url": "https://youtu.be/7SmwRdQqht8",
+      "date": "2026-11-30",
+      "topic": "kiro",
+      "image": "kiro-iso-builder.webp",
+      "video": "https://youtu.be/7SmwRdQqht8",
+      "summary": "<p>With the free Kiro ISO Builder you make an ISO with the one desktop you want. The video builds one with only MATE, from start to finish.</p><ul><li><strong>Choose the graphics driver and the kernel</strong> from a list.</li><li><strong>Leave out the apps you never use,</strong> and see how big the ISO gets before you build it.</li></ul><p>Install it with <strong>sudo pacman -S kiro-iso-builder</strong>, then start it from the menu.</p>",
+      "i18n": {
+        "nl": {
+          "title": "Bouw je eigen Kiro ISO: jouw desktop, jouw kernel, alleen jouw apps",
+          "summary": "<p>Met de gratis Kiro ISO Builder maak je een ISO met de desktop die jij wilt. In de video wordt er van begin tot eind een gemaakt met alleen MATE.</p><ul><li><strong>Kies de grafische driver en de kernel</strong> uit een lijst.</li><li><strong>Laat apps die je nooit gebruikt weg</strong> en bekijk hoe groot de ISO wordt voordat je hem bouwt.</li></ul><p>Installeer met <strong>sudo pacman -S kiro-iso-builder</strong> en start de tool daarna vanuit het menu.</p>"
+        },
+        "de": {
+          "title": "Erstelle deine eigene Kiro-ISO: dein Desktop, dein Kernel, nur deine Apps",
+          "summary": "<p>Mit dem kostenlosen Kiro ISO Builder erstellst du eine ISO mit genau der Desktop-Umgebung, die du möchtest. Im Video wird von Anfang bis Ende eine ISO nur mit MATE erstellt.</p><ul><li><strong>Wähle Grafiktreiber und Kernel</strong> aus einer Liste aus.</li><li><strong>Lass Apps weg, die du nie verwendest,</strong> und sieh vor dem Erstellen, wie groß die ISO wird.</li></ul><p>Installiere das Tool mit <strong>sudo pacman -S kiro-iso-builder</strong> und starte es dann über das Menü.</p>"
+        },
+        "es": {
+          "title": "Crea tu propia ISO de Kiro: tu escritorio, tu kernel, solo tus aplicaciones",
+          "summary": "<p>Con Kiro ISO Builder, que es gratis, puedes crear una ISO con el único escritorio que quieras. En el vídeo se crea una con solo MATE, de principio a fin.</p><ul><li><strong>Elige el controlador gráfico y el kernel</strong> de una lista.</li><li><strong>Omite las aplicaciones que nunca usas</strong> y comprueba cuánto ocupará la ISO antes de crearla.</li></ul><p>Instálalo con <strong>sudo pacman -S kiro-iso-builder</strong> y luego ábrelo desde el menú.</p>"
+        },
+        "fr": {
+          "title": "Créez votre propre ISO Kiro : votre bureau, votre noyau, uniquement vos applications",
+          "summary": "<p>Avec Kiro ISO Builder, gratuit, vous créez une ISO avec le seul environnement de bureau que vous souhaitez. La vidéo en crée une avec uniquement MATE, du début à la fin.</p><ul><li><strong>Choisissez le pilote graphique et le noyau</strong> dans une liste.</li><li><strong>Retirez les applications que vous n’utilisez jamais</strong> et voyez la taille de l’ISO avant de la créer.</li></ul><p>Installez-le avec <strong>sudo pacman -S kiro-iso-builder</strong>, puis lancez-le depuis le menu.</p>"
+        },
+        "pt_BR": {
+          "title": "Crie sua própria ISO do Kiro: seu desktop, seu kernel, só os seus aplicativos",
+          "summary": "<p>Com o Kiro ISO Builder gratuito, você cria uma ISO com o desktop que quiser. O vídeo mostra como criar uma com apenas o MATE, do começo ao fim.</p><ul><li><strong>Escolha o driver gráfico e o kernel</strong> em uma lista.</li><li><strong>Deixe de fora os aplicativos que nunca usa</strong> e veja o tamanho da ISO antes de criá-la.</li></ul><p>Instale com <strong>sudo pacman -S kiro-iso-builder</strong> e depois abra pelo menu.</p>"
+        },
+        "ru": {
+          "title": "Соберите свой образ Kiro ISO: свой рабочий стол, ядро и только нужные приложения",
+          "summary": "<p>С помощью бесплатного Kiro ISO Builder можно создать ISO с единственным выбранным рабочим столом. В видео показана сборка от начала до конца, только с MATE.</p><ul><li><strong>Выберите графический драйвер и ядро</strong> из списка.</li><li><strong>Исключите приложения, которыми никогда не пользуетесь,</strong> и до сборки проверьте размер ISO.</li></ul><p>Установите инструмент командой <strong>sudo pacman -S kiro-iso-builder</strong>, а затем запустите его из меню.</p>"
+        },
+        "hu": {
+          "title": "Készíts saját Kiro ISO-t: a saját asztali környezeteddel, kernelddel és alkalmazásaiddal",
+          "summary": "<p>Az ingyenes Kiro ISO Builderrel olyan ISO-t készíthetsz, amelyben csak az általad választott asztali környezet van. A videó elejétől a végéig bemutatja egy kizárólag MATE-et tartalmazó ISO elkészítését.</p><ul><li><strong>Válassz grafikus illesztőprogramot és kernelt</strong> a listából.</li><li><strong>Hagyd ki a soha nem használt alkalmazásokat,</strong> és még az elkészítés előtt nézd meg az ISO méretét.</li></ul><p>Telepítsd a <strong>sudo pacman -S kiro-iso-builder</strong> paranccsal, majd indítsd el a menüből.</p>"
+        },
+        "it": {
+          "title": "Crea la tua ISO di Kiro: il tuo desktop, il tuo kernel, solo le tue app",
+          "summary": "<p>Con il Kiro ISO Builder gratuito crei una ISO con il desktop che vuoi. Il video ne crea una con solo MATE, dall'inizio alla fine.</p><ul><li><strong>Scegli il driver grafico e il kernel</strong> da un elenco.</li><li><strong>Escludi le app che non usi mai</strong> e controlla quanto sarà grande la ISO prima di crearla.</li></ul><p>Installalo con <strong>sudo pacman -S kiro-iso-builder</strong>, poi avvialo dal menu.</p>"
+        },
+        "tr": {
+          "title": "Kendi Kiro ISO'nuzu oluşturun: masaüstünüz, çekirdeğiniz, yalnızca uygulamalarınız",
+          "summary": "<p>Ücretsiz Kiro ISO Builder ile istediğiniz tek masaüstünü içeren bir ISO oluşturabilirsiniz. Videoda baştan sona yalnızca MATE içeren bir ISO oluşturuluyor.</p><ul><li><strong>Grafik sürücüsünü ve çekirdeği seçin</strong> listeden.</li><li><strong>Hiç kullanmadığınız uygulamaları çıkarın,</strong> oluşturmadan önce ISO'nun ne kadar yer kaplayacağını görün.</li></ul><p><strong>sudo pacman -S kiro-iso-builder</strong> ile kurun, ardından menüden başlatın.</p>"
+        },
+        "pl": {
+          "title": "Zbuduj własny obraz ISO Kiro: wybrany pulpit, jądro i tylko potrzebne aplikacje",
+          "summary": "<p>Dzięki bezpłatnemu Kiro ISO Builder możesz utworzyć obraz ISO z jednym wybranym pulpitem. Film pokazuje cały proces tworzenia obrazu z samym MATE.</p><ul><li><strong>Wybierz sterownik graficzny i jądro</strong> z listy.</li><li><strong>Pomiń nieużywane aplikacje</strong> i sprawdź, jaki rozmiar będzie miał obraz ISO, zanim go utworzysz.</li></ul><p>Zainstaluj narzędzie poleceniem <strong>sudo pacman -S kiro-iso-builder</strong>, a następnie uruchom je z menu.</p>"
+        },
+        "ja": {
+          "title": "自分だけのKiro ISOを作成：デスクトップもカーネルもアプリも自由に選べます",
+          "summary": "<p>無料のKiro ISO Builderを使えば、使いたいデスクトップ環境を1つだけ含むISOを作成できます。動画では、MATEだけを含むISOを最初から最後まで作成します。</p><ul><li><strong>グラフィックスドライバーとカーネルを選択</strong>できます。</li><li><strong>使わないアプリを省き、</strong>作成前にISOのサイズを確認できます。</li></ul><p><strong>sudo pacman -S kiro-iso-builder</strong>でインストールし、メニューから起動してください。</p>"
+        },
+        "zh_CN": {
+          "title": "制作自己的 Kiro ISO：自选桌面、内核，只装需要的应用",
+          "summary": "<p>使用免费的 Kiro ISO Builder，你可以制作只包含所需桌面环境的 ISO。视频中从头到尾演示了如何制作仅包含 MATE 的 ISO。</p><ul><li><strong>从列表中选择显卡驱动和内核。</strong></li><li><strong>删去从不使用的应用，</strong>并在开始制作前查看 ISO 的大小。</li></ul><p>运行 <strong>sudo pacman -S kiro-iso-builder</strong> 安装，然后从菜单中启动。</p>"
+        },
+        "ro": {
+          "title": "Construiește-ți propriul ISO Kiro: desktopul tău, nucleul tău, doar aplicațiile tale",
+          "summary": "<p>Cu Kiro ISO Builder, gratuit, creezi un ISO cu singurul mediu desktop pe care îl vrei. Videoclipul arată cum se construiește unul doar cu MATE, de la început până la sfârșit.</p><ul><li><strong>Alege driverul grafic și nucleul</strong> dintr-o listă.</li><li><strong>Renunță la aplicațiile pe care nu le folosești niciodată</strong> și vezi cât de mare va fi ISO-ul înainte să-l construiești.</li></ul><p>Instalează-l cu <strong>sudo pacman -S kiro-iso-builder</strong>, apoi pornește-l din meniu.</p>"
         }
       }
     },
@@ -2803,7 +3065,8 @@
           "title": "Kiro v26.12.01 a apărut: Kiro în 13 limbi și kernelul CachyOS revine",
           "summary": "<p>ISO-ul din decembrie este gata: <strong>Kiro v26.12.01</strong>.</p><p><strong>Kiro vorbește limba ta.</strong> Prezentarea de diapozitive a instalatorului, ecranul de autentificare, meniul de alimentare, fiecare instrument Kiro și scripturile <code>kiro-*</code> sunt disponibile în 13 limbi. Fiecare instrument folosește limba sistemului și are un meniu de limbă în dreapta sus.</p><ul><li><strong>O verificare înainte de fiecare compilare AUR:</strong> verificarea AUR din Kiro (<code>kiro-aur-check</code>, care folosește scanerul <code>cachyos-pi-scan</code> din CachyOS) afișează în paru și yay liniile din PKGBUILD care merită revizuite și cere confirmarea înainte de a compila un pachet periculos. Este activată implicit la instalările noi; o poți activa sau dezactiva din pagina Pacman a <strong>Arch Linux Tweak Tool</strong>.</li><li><strong>Kernelul CachyOS revine,</strong> cu <strong>linux-lts</strong> ca opțiune de rezervă.</li><li><strong>Selectorul propriu de drivere NVIDIA al Kiro,</strong> <strong>kiro-hwd</strong>, instalează driverul potrivit pentru placa ta și oferă instrumente de comutare pentru laptopurile hibride.</li><li><strong>Surfn Kiro</strong> este noua temă de pictograme, iar <strong>Ohmychadwm Tweak Tool</strong> primește pagini Teme cu 18 aspecte, Tastatură, Plasarea aplicațiilor și Actualizare și noutăți.</li><li><strong>Arch Linux Tweak Tool:</strong> Pachete de limbă, o filă Jurnal, Reparare și Istoric, precum și Raportează o problemă.</li><li><strong>Un ISO semnat:</strong> o semnătură GPG și o sumă de verificare SHA256 lângă fiecare ISO.</li></ul><p>Folosești deja Kiro? Instrumentele, traducerile și remedierile ajung la tine cu <strong>sudo pacman -Syu</strong>. Perechea de kerneluri, noua temă de pictograme implicită și modificările instalatorului sunt incluse la o instalare nouă.</p><p>Descărcare și note de lansare: <a href=\"https://kiroproject.be/releases.html#v26.12.01\">kiroproject.be</a></p>"
         }
-      }
+      },
+      "video": "https://youtu.be/KwsXJdCeKiM"
     },
     {
       "id": "2026-11-26-aur-check-paru-yay",

@@ -11,7 +11,8 @@
 - **Fixed: "Open" in a news notification showed no page.** The browser was started and stopped again right away.
 - **Fixed: the Arch news often said "Unavailable right now".** The app keeps a copy of it, which also shows without internet.
 - **Prices:** every item about a Ko-fi product has a "Get it on Ko-fi, from €10" button (€15 for Impasto, €1.99 for a wallpaper pack).
-- **New items:** one for each Kiro Atelier wallpaper pack (1 to 4), and the Kiro-NixOS install video.
+- **New items:** one for each Kiro Atelier wallpaper pack (1 to 4), and for videos that had none: installing Kiro-NixOS, the Ohmychadwm
+  tutorial website, Ohmychadwm on plain Arch, building your own ISO and the workspace labels. Five older items got their video.
 - **Fixed:** five KiroTux items of November linked to the Ko-fi page of another edition.
 - **A notification links to the item on the news page** instead of to the website.
 - **Three news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool and Gaming
