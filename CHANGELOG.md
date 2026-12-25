@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.25
+
+### What Changed
+- **News item: every KiroTux edition now has 230 looks or more**, in English and 13 languages. The Hyprland, Niri and Wayfire editions went
+  from 12 to 242 looks. With links to the new video, the KiroTux page and the shop.
+
+### Technical Details
+- KiroTux News has its own item about the same change, written for people who already have the premium app. This one is for everybody else,
+  so it has its own id and text.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.12.24
 
 ### What Changed

@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "id": "2026-12-25-kirotux-230-looks-or-more",
+      "title": "KiroTux: every edition now has 230 looks or more, one click each",
+      "url": "https://kiroproject.be/kirotux.html",
+      "date": "2026-12-25",
+      "summary": "<p>The KiroTux editions with Hyprland, Niri and Wayfire went from 12 to <strong>242 ready-made looks</strong>: 62 for every day and 180 for the seasons. The other 13 editions have 230.</p><p>One click on a look changes your whole desktop: the painting, light or dark, icons, cursor, font and windows. The looks are in the premium settings app that comes with each KiroTux edition.</p><p>See it in the new video: installing KiroTux Hyprland Impasto, then a tour of the desktop, its widgets and the looks.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Watch the video</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">More about KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">All KiroTux editions on Ko-fi</a></p>",
+      "i18n": {
+        "nl": {
+          "title": "KiroTux: elke editie heeft nu 230 looks of meer, elk met één klik",
+          "summary": "<p>De KiroTux-edities met Hyprland, Niri en Wayfire gingen van 12 naar <strong>242 kant-en-klare looks</strong>: 62 voor elke dag en 180 voor de seizoenen. De andere 13 edities hebben er 230.</p><p>Met één klik op een look verander je je hele desktop: de achtergrondafbeelding, licht of donker, pictogrammen, cursor, lettertype en vensters. De looks vind je in de premium-instellingenapp die bij elke KiroTux-editie wordt meegeleverd.</p><p>Bekijk het in de nieuwe video: KiroTux Hyprland Impasto installeren, gevolgd door een rondleiding door de desktop, de widgets en de looks.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Bekijk de video</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Meer over KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Alle KiroTux-edities op Ko-fi</a></p>"
+        },
+        "de": {
+          "title": "KiroTux: Jede Edition hat jetzt mindestens 230 Looks, jeder mit einem Klick",
+          "summary": "<p>Die KiroTux-Editionen mit Hyprland, Niri und Wayfire bieten jetzt statt 12 ganze <strong>242 vorgefertigte Looks</strong>: 62 für jeden Tag und 180 für die Jahreszeiten. Die anderen 13 Editionen haben 230 Looks.</p><p>Ein Klick auf einen Look verändert deinen ganzen Desktop: das Hintergrundbild, hell oder dunkel, Icons, Mauszeiger, Schriftarten und Fenster. Die Looks findest du in der Premium-Einstellungs-App, die bei jeder KiroTux-Edition dabei ist.</p><p>Sieh es dir im neuen Video an: Installation von KiroTux Hyprland Impasto, danach ein Rundgang durch den Desktop, seine Widgets und die Looks.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Das Video ansehen</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Mehr über KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Alle KiroTux-Editionen auf Ko-fi</a></p>"
+        },
+        "es": {
+          "title": "KiroTux: todas las ediciones ya tienen 230 aspectos o más, un clic para cada uno",
+          "summary": "<p>Las ediciones de KiroTux con Hyprland, Niri y Wayfire pasaron de 12 a <strong>242 aspectos listos para usar</strong>: 62 para el día a día y 180 de temporada. Las otras 13 ediciones tienen 230.</p><p>Un clic en un aspecto cambia todo tu escritorio: el fondo de pantalla, el modo claro u oscuro, los iconos, el cursor, la fuente y las ventanas. Los aspectos están en la aplicación premium de configuración que viene con cada edición de KiroTux.</p><p>Míralo en el nuevo video: primero, la instalación de KiroTux Hyprland Impasto; después, un recorrido por el escritorio, sus widgets y los aspectos.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Ver el vídeo</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Más sobre KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Todas las ediciones de KiroTux en Ko-fi</a></p>"
+        },
+        "fr": {
+          "title": "KiroTux : chaque édition propose désormais 230 looks ou plus, en un clic",
+          "summary": "<p>Les éditions KiroTux avec Hyprland, Niri et Wayfire sont passées de 12 à <strong>242 looks prêts à l’emploi</strong> : 62 pour tous les jours et 180 pour les saisons. Les 13 autres éditions en proposent 230.</p><p>Un clic sur un look transforme tout votre bureau : fond d’écran, mode clair ou sombre, icônes, curseur, police et fenêtres. Les looks se trouvent dans l’application de réglages premium incluse dans chaque édition de KiroTux.</p><p>Découvrez-le dans la nouvelle vidéo : installation de KiroTux Hyprland Impasto, puis visite du bureau, de ses widgets et des looks.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Regarder la vidéo</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">En savoir plus sur KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Toutes les éditions de KiroTux sur Ko-fi</a></p>"
+        },
+        "pt_BR": {
+          "title": "KiroTux: todas as edições agora têm 230 visuais ou mais, um clique para cada um",
+          "summary": "<p>As edições do KiroTux com Hyprland, Niri e Wayfire passaram de 12 para <strong>242 visuais prontos</strong>: 62 para o dia a dia e 180 para as estações. As outras 13 edições têm 230.</p><p>Um clique em um visual muda todo o seu desktop: a imagem de fundo, o tema claro ou escuro, os ícones, o cursor, a fonte e as janelas. Os visuais ficam no app premium de configurações que vem com cada edição do KiroTux.</p><p>Confira no novo vídeo: a instalação do KiroTux Hyprland Impasto, seguida de um passeio pelo desktop, seus widgets e os visuais.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Assista ao vídeo</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Mais sobre o KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Todas as edições do KiroTux no Ko-fi</a></p>"
+        },
+        "ru": {
+          "title": "KiroTux: теперь в каждой редакции 230 обликов или больше, каждый в один клик",
+          "summary": "<p>В редакциях KiroTux с Hyprland, Niri и Wayfire число готовых обликов выросло с 12 до <strong>242</strong>: 62 на каждый день и 180 сезонных. В остальных 13 редакциях их 230.</p><p>Один клик по облику меняет весь вид рабочего стола: обои, светлую или тёмную тему, значки, курсор, шрифт и окна. Облики доступны в премиум-приложении с настройками, которое входит в каждую редакцию KiroTux.</p><p>Посмотрите новое видео: установка KiroTux Hyprland Impasto, а затем обзор рабочего стола, его виджетов и обликов.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Смотреть видео</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Подробнее о KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Все редакции KiroTux на Ko-fi</a></p>"
+        },
+        "hu": {
+          "title": "KiroTux: minden kiadásban már legalább 230 kinézet, mindegyik egy kattintásra",
+          "summary": "<p>A Hyprlandet, Nirit és Wayfire-t tartalmazó KiroTux-kiadásokban 12-ről <strong>242 előre elkészített kinézetre</strong> nőtt a választék: 62 mindennapi és 180 évszakos kinézet. A másik 13 kiadásban 230 kinézet található.</p><p>Egyetlen kattintás egy kinézetre, és átalakul az egész asztalod: a festmény, a világos vagy sötét megjelenés, az ikonok, a kurzor, a betűtípus és az ablakok. A kinézeteket a minden KiroTux-kiadáshoz mellékelt prémium beállítóalkalmazásban találod.</p><p>Nézd meg az új videóban: a KiroTux Hyprland Impasto telepítését, majd az asztal, a widgetek és a kinézetek bemutatóját.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Nézd meg a videót</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Bővebben a KiroTuxról</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Az összes KiroTux-kiadás a Ko-fin</a></p>"
+        },
+        "it": {
+          "title": "KiroTux: ogni edizione ora ha 230 aspetti o più, un clic per ciascuno",
+          "summary": "<p>Le edizioni di KiroTux con Hyprland, Niri e Wayfire sono passate da 12 a <strong>242 aspetti predefiniti</strong>: 62 per tutti i giorni e 180 per le stagioni. Le altre 13 edizioni ne hanno 230.</p><p>Un clic su un aspetto cambia tutto il desktop: il dipinto, i colori chiari o scuri, le icone, il cursore, il carattere e le finestre. Gli aspetti si trovano nell'app premium delle impostazioni inclusa in ogni edizione di KiroTux.</p><p>Guarda il nuovo video: installazione di KiroTux Hyprland Impasto, poi un tour del desktop, dei suoi widget e degli aspetti.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Guarda il video</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Di più su KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Tutte le edizioni di KiroTux su Ko-fi</a></p>"
+        },
+        "tr": {
+          "title": "KiroTux: her sürümde artık 230 veya daha fazla görünüm, her biri tek tıkla",
+          "summary": "<p>Hyprland, Niri ve Wayfire içeren KiroTux sürümlerindeki hazır görünüm sayısı 12'den <strong>242</strong>'ye çıktı: her gün için 62, mevsimler için 180 görünüm. Diğer 13 sürümde ise 230 görünüm var.</p><p>Bir görünüme tek tıklamayla masaüstünüzün tamamı değişiyor: duvar kâğıdı, açık veya koyu tema, simgeler, imleç, yazı tipi ve pencereler. Görünümler, her KiroTux sürümüyle birlikte gelen premium ayarlar uygulamasında.</p><p>Yeni videoda izleyin: KiroTux Hyprland Impasto'nun kurulumu, ardından masaüstüne, widget'larına ve görünümlere bir bakış.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Videoyu izleyin</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">KiroTux hakkında daha fazlası</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Ko-fi'de tüm KiroTux sürümleri</a></p>"
+        },
+        "pl": {
+          "title": "KiroTux: każda edycja ma teraz co najmniej 230 wyglądów, każdy na jedno kliknięcie",
+          "summary": "<p>Edycje KiroTux z Hyprland, Niri i Wayfire oferują teraz <strong>242 gotowe wyglądy</strong> zamiast 12: 62 na co dzień i 180 na różne pory roku. Pozostałe 13 edycji mają ich 230.</p><p>Jedno kliknięcie wyglądu zmienia cały pulpit: obraz, jasny lub ciemny motyw, ikony, kursor, czcionkę i okna. Wyglądy znajdziesz w aplikacji ustawień premium dołączonej do każdej edycji KiroTux.</p><p>Zobacz w nowym filmie: instalację KiroTux Hyprland Impasto, a potem prezentację pulpitu, jego widżetów i wyglądów.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Obejrzyj film</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Więcej o KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Wszystkie edycje KiroTux na Ko-fi</a></p>"
+        },
+        "ja": {
+          "title": "KiroTux：すべてのエディションで230種類以上の見た目をワンクリックで",
+          "summary": "<p>Hyprland、Niri、Wayfireを搭載したKiroTuxの各エディションでは、すぐに使える見た目が12種類から<strong>242</strong>種類に増えました。毎日使えるものが62種類、季節限定のものが180種類です。そのほかの13エディションには230種類あります。</p><p>見た目をワンクリックで選ぶと、壁紙、明るさ・暗さ、アイコン、カーソル、フォント、ウィンドウなど、デスクトップ全体が変わります。見た目は、各KiroTuxエディションに付属するプレミアム設定アプリから選べます。</p><p>新しい動画をご覧ください。KiroTux Hyprland Impastoのインストールから、デスクトップやウィジェット、見た目の紹介までご覧いただけます。</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">動画を見る</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">KiroTux について</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Ko-fi で KiroTux の全エディションを見る</a></p>"
+        },
+        "zh_CN": {
+          "title": "KiroTux：每个版本现在都有 230 款或更多外观，每款一键切换",
+          "summary": "<p>搭载 Hyprland、Niri 和 Wayfire 的 KiroTux 版本，现成外观从 12 款增加到了 <strong>242 款</strong>：62 款适合日常使用，180 款应季。其他 13 个版本各有 230 款外观。</p><p>点击一款外观，整个桌面就会随之改变：壁纸、浅色或深色、图标、光标、字体和窗口。每个 KiroTux 版本都附带高级设置应用，外观就在其中。</p><p>在新视频中看看效果：安装 KiroTux Hyprland Impasto，然后带你逛逛桌面、小组件和各种外观。</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">观看视频</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">了解 KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Ko-fi 上的所有 KiroTux 版本</a></p>"
+        },
+        "ro": {
+          "title": "KiroTux: fiecare ediție are acum cel puțin 230 de aspecte, câte un clic pentru fiecare",
+          "summary": "<p>Edițiile KiroTux cu Hyprland, Niri și Wayfire au trecut de la 12 la <strong>242 de aspecte gata pregătite</strong>: 62 pentru fiecare zi și 180 pentru anotimpuri. Celelalte 13 ediții au câte 230.</p><p>Un clic pe un aspect îți schimbă tot desktopul: imaginea de fundal, tema luminoasă sau întunecată, pictogramele, cursorul, fontul și ferestrele. Aspectele se găsesc în aplicația premium de setări inclusă în fiecare ediție KiroTux.</p><p>Vezi noul videoclip: instalarea KiroTux Hyprland Impasto, apoi un tur al desktopului, al widgeturilor și al aspectelor.</p><p><a href=\"https://youtu.be/YiFVlZ5E1xI\">Urmărește videoclipul</a> &middot; <a href=\"https://kiroproject.be/kirotux.html\">Mai multe despre KiroTux</a> &middot; <a href=\"https://ko-fi.com/erikdubois/shop\">Toate edițiile KiroTux pe Ko-fi</a></p>"
+        }
+      }
+    },
+    {
       "id": "2026-12-24-kirotux-plasma-v26-12-24",
       "title": "KiroTux Plasma v26.12.24 is out",
       "url": "https://github.com/kirodubes/kiro-discussions/wiki/Edition-Plasma#v261224--december-24-2026",
