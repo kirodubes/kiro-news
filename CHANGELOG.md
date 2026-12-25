@@ -4,7 +4,7 @@
 
 ### What Changed
 - **A new news page**, with a picture on every card. The newest item is large, the others stand in two columns, and "Read more" opens the
-  full text in place. Items with a video have a play button.
+  full text in place. Items with a video have a play button on the picture; the video opens in a new tab.
 - **Filters at the top**: All, Kiro, KiroTux, Kiro-NixOS, Gaming Tweak Tool, Kiro Atelier and Arch Linux. The page remembers the choice.
 - **One feed for everybody.** KiroTux News is now part of Kiro News, so everyone sees what is new in KiroTux. On a system without KiroTux
   only the big KiroTux items give a notification; KiroTux systems get all of them, and also read how to update.

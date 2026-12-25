@@ -44,7 +44,7 @@ def image($it): $it.image // ({"kirotux": "looks", "kiro-nixos": "kiro-nixos", "
 | "<img src=\"\($images)/\(image($it) | @html)\" alt=\"\" loading=\"lazy\" width=\"960\" height=\"540\" onerror=\"this.parentNode.hidden=true\">" as $img
 | "<article class=\"card\" data-topic=\"\(if .topic == "gdrive" then "kirotux" else .topic end | @html)\"\(if (.id // "") != ""
       then " id=\"n-\(.src)-\(.id | gsub("[^A-Za-z0-9_-]"; "-"))\"" else "" end)>"
-  + (if .video then "<a class=\"pic\" href=\"\(.video | @html)\" tabindex=\"-1\" aria-hidden=\"true\">" + $img + "<span class=\"play\"></span></a>"
+  + (if .video then "<a class=\"pic\" target=\"_blank\" rel=\"noopener\" href=\"\(.video | @html)\" tabindex=\"-1\" aria-hidden=\"true\">" + $img + "<span class=\"play\"></span></a>"
       else "<div class=\"pic\">" + $img + "</div>" end)
   + "<div class=\"body\"><p class=\"meta\"><b>\({"kiro": "Kiro", "kirotux": "KiroTux", "kiro-nixos": "Kiro-NixOS",
       "gaming": "Gaming Tweak Tool", "atelier": "Kiro Atelier", "gdrive": "KiroTux Drive"}[.topic] // .name | @html)</b>"
@@ -56,6 +56,6 @@ def image($it): $it.image // ({"kirotux": "looks", "kiro-nixos": "kiro-nixos", "
   + (if .url != "" and .url != .video and (text($it; "en") | contains($it.url) | not)
       then "<p class=\"web\"><a class=\"tr\" href=\"\(.url | @html)\">\($web)</a></p>" else "" end)
   + "</div><p class=\"buttons\">"
-  + (if .video then "<a class=\"btn main tr\" href=\"\(.video | @html)\">\($watch)</a>" else "" end)
+  + (if .video then "<a class=\"btn main tr\" target=\"_blank\" rel=\"noopener\" href=\"\(.video | @html)\">\($watch)</a>" else "" end)
   + "<button type=\"button\" class=\"btn more\" aria-expanded=\"false\"><span class=\"tr on\">\($read)</span><span class=\"tr off\">\($less)</span></button>"
   + "</p></div></article>"
