@@ -4,10 +4,11 @@
 
 ### What Changed
 - **A new news page**, with a picture on every card. The newest item is large, the others stand in two columns, and "Read more" opens the
-  full text in place. Items with a video have a play button on the picture; the video opens in a new tab.
+  full text in place. Items with a video have a play button on the picture. Every link opens in a new tab.
 - **Filters at the top**: All, Kiro, KiroTux, Kiro-NixOS, Gaming Tweak Tool, Kiro Atelier and Arch Linux. The page remembers the choice.
 - **One feed for everybody.** KiroTux News is now part of Kiro News, so everyone sees what is new in KiroTux. On a system without KiroTux
   only the big KiroTux items give a notification; KiroTux systems get all of them, and also read how to update.
+- **Fixed: "Open" in a news notification showed no page.** The browser was started and stopped again right away.
 - **Four news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool, Gaming Tweak
   Tool Premium and the Kiro Atelier wallpaper packs 3 and 4. With their real dates, so they don't notify as new.
 - **News item: every KiroTux edition now has 230 looks or more**, in English and 13 languages. The Hyprland, Niri and Wayfire editions went
@@ -20,6 +21,8 @@
   `make-kirotux-feed.py`, for the premium apps that read it and for older versions of kiro-news.
 - The page's HTML, CSS and script moved out of the bash script to `usr/share/kiro-news/page/`. The pictures ship in the package (42, 1.9 MB),
   so the page needs no network. A browser that may not read them shows the cards without pictures.
+- The timer's service is a oneshot: when the script ended, systemd stopped the browser it had just started. It now gets a scope of its own
+  (`systemd-run --user --scope`).
 - KiroTux News has its own item about the same change, written for people who already have the premium app. This one is for everybody else,
   so it has its own id and text.
 
