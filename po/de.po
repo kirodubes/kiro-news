@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiro-news\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 06:38+0100\n"
+"POT-Creation-Date: 2026-12-25 07:30+0100\n"
 "PO-Revision-Date: 2026-10-31 17:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: German\n"
@@ -17,42 +17,46 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/bin/kiro-news:212
+#: usr/bin/kiro-news:225 usr/bin/kiro-news:350
 msgid "Read more"
 msgstr "Mehr lesen"
 
-#: usr/bin/kiro-news:212
+#: usr/bin/kiro-news:225
 msgid "Show less"
 msgstr "Weniger anzeigen"
 
-#: usr/bin/kiro-news:213
+#: usr/bin/kiro-news:226
 msgid "Open the web page"
 msgstr "Webseite öffnen"
 
-#: usr/bin/kiro-news:213
+#: usr/bin/kiro-news:226
 msgid "Watch the video"
 msgstr "Video ansehen"
 
-#: usr/bin/kiro-news:296
+#: usr/bin/kiro-news:227
+msgid "Get it on Ko-fi, from €10"
+msgstr "Auf Ko-fi holen, ab 10 €"
+
+#: usr/bin/kiro-news:320
 msgid "Install a web browser to open:"
 msgstr "Installiere einen Webbrowser, um dies zu öffnen:"
 
-#: usr/bin/kiro-news:296
+#: usr/bin/kiro-news:320
 msgid "No web browser found"
 msgstr "Kein Webbrowser gefunden"
 
-#: usr/bin/kiro-news:327
+#: usr/bin/kiro-news:367
 msgid "Open"
 msgstr "Öffnen"
 
-#: usr/bin/kiro-news:439
+#: usr/bin/kiro-news:477
 msgid "Unavailable right now."
 msgstr "Gerade nicht verfügbar."
 
-#: usr/bin/kiro-news:457
+#: usr/bin/kiro-news:495
 msgid "All"
 msgstr "Alle"
 
-#: usr/bin/kiro-news:526
+#: usr/bin/kiro-news:564
 msgid "Show older news"
 msgstr "Ältere Nachrichten anzeigen"

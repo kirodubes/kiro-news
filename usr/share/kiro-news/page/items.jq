@@ -1,6 +1,6 @@
 # The news page's cards. Input: one array of {src, topic, name, items} per JSON feed. Output: HTML.
 # Arguments: $pick = starting language, $kt = this is a KiroTux system, $images = folder with the pictures,
-# $read, $less, $watch, $web = button texts in every language (HTML from kiro-news' _tall).
+# $read, $less, $watch, $web, $kofi = button texts in every language (HTML from kiro-news' _tall).
 # Title and summary carry every language as data-l children of a .tr group; the page's script switches them.
 # The feeds ship in packages, so a summary is trusted HTML and not escaped.
 
@@ -24,6 +24,11 @@ def text($it; $l):
           then ($parts[:-1] | join("<p>")) + $e + "<p>" + $parts[-1]
           else $t + $e end
       end;
+
+# The Ko-fi button is translated once, with 10 as the amount; another price takes its place ("1,99" outside en, ja, zh).
+def kofi($price): if $price == "10" then $kofi
+    else $kofi | gsub("data-l=\"(?<l>[^\"]+)\"(?<h>[^>]*)>(?<a>[^<]*?)10"; "data-l=\"\(.l)\"\(.h)>\(.a)"
+        + (if .l | IN("en", "ja", "zh_CN") then $price else $price | sub("\\."; ",") end)) end;
 
 def image($it): $it.image // ({"kirotux": "looks", "kiro-nixos": "kiro-nixos", "gaming": "gaming",
     "atelier": "kiro-atelier", "gdrive": "kirotux-drive"}[$it.topic] // "kiro") + ".webp";
@@ -57,5 +62,8 @@ def image($it): $it.image // ({"kirotux": "looks", "kiro-nixos": "kiro-nixos", "
       then "<p class=\"web\"><a class=\"tr\" href=\"\(.url | @html)\">\($web)</a></p>" else "" end)
   + "</div><p class=\"buttons\">"
   + (if .video then "<a class=\"btn main tr\" href=\"\(.video | @html)\">\($watch)</a>" else "" end)
+  # someone who has KiroTux gets its new versions already
+  + (if .kofi and (($kt and .topic == "kirotux") | not)
+      then "<a class=\"btn kofi tr\" href=\"\(.kofi | @html)\">\(kofi(.price))</a>" else "" end)
   + "<button type=\"button\" class=\"btn more\" aria-expanded=\"false\"><span class=\"tr on\">\($read)</span><span class=\"tr off\">\($less)</span></button>"
   + "</p></div></article>"

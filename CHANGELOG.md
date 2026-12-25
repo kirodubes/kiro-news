@@ -10,9 +10,12 @@
   only the big KiroTux items give a notification; KiroTux systems get all of them, and also read how to update.
 - **Fixed: "Open" in a news notification showed no page.** The browser was started and stopped again right away.
 - **Fixed: the Arch news often said "Unavailable right now".** The app keeps a copy of it, which also shows without internet.
+- **Prices:** every item about a Ko-fi product has a "Get it on Ko-fi, from €10" button (€15 for Impasto, €1.99 for a wallpaper pack).
+- **New items:** one for each Kiro Atelier wallpaper pack (1 to 4), and the Kiro-NixOS install video.
+- **Fixed:** five KiroTux items of November linked to the Ko-fi page of another edition.
 - **A notification links to the item on the news page** instead of to the website.
-- **Four news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool, Gaming Tweak
-  Tool Premium and the Kiro Atelier wallpaper packs 3 and 4. With their real dates, so they don't notify as new.
+- **Three news items for things that were never announced here**, in English and 13 languages: Kiro-NixOS, Gaming Tweak Tool and Gaming
+  Tweak Tool Premium. With their real dates, so they don't notify as new.
 - **News item: every KiroTux edition now has 230 looks or more**, in English and 13 languages. The Hyprland, Niri and Wayfire editions went
   from 12 to 242 looks. With links to the new video, the KiroTux page and the shop.
 

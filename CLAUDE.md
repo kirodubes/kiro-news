@@ -25,6 +25,10 @@ One feed (since 2026-12-25; Erik: "just text does not sell at all"):
   Reuse one that fits; without the field the topic's default is used. The newest item is shown large (21:9), so give it a good one.
   Keep the package under 4 MB: when a new picture comes, drop one that no recent item uses.
 - `video`: the YouTube link; gives the play button.
+- `kofi` + `price` (since 2026-12-25): every item about a Ko-fi product has both; the page shows "Get it on Ko-fi, from €10". The amount is
+  a string without the euro sign ("10", "1.99") and comes from HQ `Kirotux/PRICES.md`. An item about several editions links the shop.
+  KiroTux systems don't see the button on KiroTux items.
+- A video that shows something new gets its own item; `/kirotux-news-digest` starts with a search for videos without one.
 - Two audiences, one item: `summary` is for everybody. A paragraph only for people without KiroTux (donation, "Get it on Ko-fi") gets
   `class="k"`; `extra` holds what only KiroTux systems read (Drive folder, `pacman -U`), also inside `i18n`; `kirotux_url` is their link.
 - Look at the page after a change: run `usr/bin/kiro-news show` with `KIRO_NEWS_CONFIG` on a copy of `sources.conf` that names this repo's feed.

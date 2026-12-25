@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiro-news\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 06:38+0100\n"
+"POT-Creation-Date: 2026-12-25 07:30+0100\n"
 "PO-Revision-Date: 2026-10-31 17:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Spanish\n"
@@ -17,42 +17,46 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/bin/kiro-news:212
+#: usr/bin/kiro-news:225 usr/bin/kiro-news:350
 msgid "Read more"
 msgstr "Leer más"
 
-#: usr/bin/kiro-news:212
+#: usr/bin/kiro-news:225
 msgid "Show less"
 msgstr "Mostrar menos"
 
-#: usr/bin/kiro-news:213
+#: usr/bin/kiro-news:226
 msgid "Open the web page"
 msgstr "Abrir la página web"
 
-#: usr/bin/kiro-news:213
+#: usr/bin/kiro-news:226
 msgid "Watch the video"
 msgstr "Ver el vídeo"
 
-#: usr/bin/kiro-news:296
+#: usr/bin/kiro-news:227
+msgid "Get it on Ko-fi, from €10"
+msgstr "Consíguelo en Ko-fi, desde 10 €"
+
+#: usr/bin/kiro-news:320
 msgid "Install a web browser to open:"
 msgstr "Instala un navegador web para abrir:"
 
-#: usr/bin/kiro-news:296
+#: usr/bin/kiro-news:320
 msgid "No web browser found"
 msgstr "No se encontró ningún navegador web"
 
-#: usr/bin/kiro-news:327
+#: usr/bin/kiro-news:367
 msgid "Open"
 msgstr "Abrir"
 
-#: usr/bin/kiro-news:439
+#: usr/bin/kiro-news:477
 msgid "Unavailable right now."
 msgstr "No disponible en este momento."
 
-#: usr/bin/kiro-news:457
+#: usr/bin/kiro-news:495
 msgid "All"
 msgstr "Todas"
 
-#: usr/bin/kiro-news:526
+#: usr/bin/kiro-news:564
 msgid "Show older news"
 msgstr "Mostrar noticias anteriores"
