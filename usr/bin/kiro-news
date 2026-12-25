@@ -148,9 +148,11 @@ _tall() {
 # Kiro's own feed ships inside this package at /usr/share/kiro-news/feed.json
 # and is updated by updating the package, so it's always present and trusted
 # (package authenticity is the trust boundary; no network, no separate signing).
-# Anything else is fetched over HTTPS. Returns non-zero if unavailable.
+# Anything else is fetched over HTTPS, at most once per 10 minutes: archlinux.org refuses a second request within
+# a short time (429), and one notification needs the feed up to three times (poll, page, click). When the site can't
+# be reached the last copy is used, whatever its age. Returns non-zero if unavailable.
 fetch_body() {
-    local url="$1" path
+    local url="$1" path copy
     if [[ "$url" == /* || "$url" == file://* || "$url" == "~/"* ]]; then
         path="${url#file://}"
         # A leading ~ points at a per-user feed, such as kiro-gdrive's new-files feed in ~/.cache.
@@ -158,7 +160,18 @@ fetch_body() {
         [[ -r "$path" ]] || return 1
         cat "$path"
     else
-        curl -fsSL --max-time 20 "$url" 2>/dev/null || return 1
+        copy="$CACHE_DIR/feed-$(printf '%s' "$url" | cksum | cut -d' ' -f1)"
+        if [[ -z "$(find "$copy" -mmin -10 2>/dev/null)" ]]; then
+            mkdir -p "$CACHE_DIR"
+            path="$(mktemp "$CACHE_DIR/.feed.XXXXXX")"
+            if curl -fsSL --max-time 20 "$url" -o "$path" 2>/dev/null; then
+                mv -f "$path" "$copy"
+            else
+                rm -f "$path"
+            fi
+        fi
+        [[ -s "$copy" ]] || return 1
+        cat "$copy"
     fi
 }
 
