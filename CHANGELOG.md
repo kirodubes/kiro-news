@@ -3,6 +3,7 @@
 ## 2026.12.26
 
 ### What Changed
+- **News item:** Kiro v27.01.01 is out, with a picture of the new installer. In 13 languages.
 - **News item:** KiroTux MATE v26.12.25 is out, with its picture and the video, in 13 languages.
 - **News item:** the black screen that xorg-server 26.1.0 gives on some laptops with two graphics chips, what to do about it, and a link to
   the X.Org bug report. In 13 languages.
@@ -11,7 +12,7 @@
 - `big: true`, so systems without KiroTux get the notification too. The KiroTux feed was made again from this one.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/mate.webp`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/{mate,kiro-installer}.webp`
 
 ## 2026.12.25
 
