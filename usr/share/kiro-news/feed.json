@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "2026-12-26-kirotux-22-isos-v27-01-01",
+      "title": "New ISOs for all 22 KiroTux editions: v27.01.01",
+      "url": "https://kiroproject.be/kirotux.html",
+      "date": "2026-12-26",
+      "topic": "kirotux",
+      "image": "kirotux-22.webp",
+      "big": true,
+      "kofi": "https://ko-fi.com/erikdubois/shop",
+      "price": "10",
+      "summary": "<p>Why now? An X.Org bug gave some laptops a black screen. The new ISOs are safe from it.</p><p>All 22 editions also get <strong>the new installer with Discover</strong>: it shows you in pictures what is on board, before or during the install.</p><p>Already installed? You don't need a new ISO. Update as usual: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">One desktop per ISO, each with its own premium settings app. Your donation helps keep Kiro free.</p><p><a href=\"https://kiroproject.be/kirotux.html\">All 22 KiroTux editions</a></p>",
+      "i18n": {
+        "nl": {
+          "title": "Nieuwe ISO's voor alle 22 KiroTux-edities: v27.01.01",
+          "summary": "<p>Waarom nu? Een bug in X.Org zorgde bij sommige laptops voor een zwart scherm. De nieuwe ISO's hebben daar geen last van.</p><p>Alle 22 edities krijgen ook <strong>het nieuwe installatieprogramma met Discover</strong>: dat laat je met afbeeldingen zien wat erbij zit, vóór of tijdens de installatie.</p><p>Al geïnstalleerd? Je hebt geen nieuwe ISO nodig. Werk bij zoals altijd: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Eén desktopomgeving per ISO, elk met een eigen premium-app voor instellingen. Je donatie helpt Kiro gratis te houden.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Alle 22 KiroTux-edities</a></p>"
+        },
+        "de": {
+          "title": "Neue ISOs für alle 22 KiroTux-Editionen: v27.01.01",
+          "summary": "<p>Warum gerade jetzt? Ein Fehler in X.Org sorgte bei einigen Laptops für einen schwarzen Bildschirm. Die neuen ISOs sind davon nicht betroffen.</p><p>Alle 22 Editionen bekommen außerdem <strong>den neuen Installer mit Discover</strong>: Er zeigt dir in Bildern, was enthalten ist, bevor oder während du installierst.</p><p>Schon installiert? Du brauchst keine neue ISO. Aktualisiere wie gewohnt: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Ein Desktop pro ISO, jeweils mit einer eigenen Premium-Einstellungs-App. Deine Spende hilft dabei, Kiro kostenlos zu halten.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Alle 22 KiroTux-Editionen</a></p>"
+        },
+        "es": {
+          "title": "Nuevas imágenes ISO para las 22 ediciones de KiroTux: v27.01.01",
+          "summary": "<p>¿Por qué ahora? Un error de X.Org dejaba algunas laptops con la pantalla negra. Las nuevas imágenes ISO ya no tienen ese problema.</p><p>Las 22 ediciones también incluyen <strong>el nuevo instalador con Discover</strong>: antes o durante la instalación, te muestra con imágenes lo que incluye.</p><p>¿Ya lo tienes instalado? No necesitas una nueva imagen ISO. Actualiza como siempre: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Un escritorio por imagen ISO, cada uno con su propia aplicación premium de configuración. Tu donación ayuda a que Kiro siga siendo gratis.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Las 22 ediciones de KiroTux</a></p>"
+        },
+        "fr": {
+          "title": "Nouvelles images ISO pour les 22 éditions de KiroTux : v27.01.01",
+          "summary": "<p>Pourquoi maintenant ? Un bogue de X.Org affichait un écran noir sur certains ordinateurs portables. Les nouvelles images ISO ne sont pas concernées.</p><p>Les 22 éditions bénéficient aussi du <strong>nouvel installateur avec Discover</strong> : il vous montre en images ce qui est inclus, avant ou pendant l’installation.</p><p>Déjà installé ? Vous n’avez pas besoin d’une nouvelle image ISO. Mettez à jour comme d’habitude : <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Un environnement de bureau par image ISO, chacun avec sa propre application de paramètres premium. Votre don aide à maintenir Kiro gratuit.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Les 22 éditions de KiroTux</a></p>"
+        },
+        "pt_BR": {
+          "title": "Novas ISOs para todas as 22 edições do KiroTux: v27.01.01",
+          "summary": "<p>Por que agora? Um bug no X.Org deixava a tela de alguns notebooks preta. As novas ISOs não têm esse problema.</p><p>As 22 edições também recebem <strong>o novo instalador com o Discover</strong>: ele mostra em imagens o que está incluído, antes ou durante a instalação.</p><p>Já instalou? Você não precisa de uma nova ISO. Atualize como de costume: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Um ambiente de desktop por ISO, cada um com seu próprio aplicativo premium de configurações. Sua doação ajuda a manter o Kiro gratuito.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Todas as 22 edições do KiroTux</a></p>"
+        },
+        "ru": {
+          "title": "Новые ISO для всех 22 редакций KiroTux: v27.01.01",
+          "summary": "<p>Почему сейчас? Из-за ошибки в X.Org на некоторых ноутбуках появлялся чёрный экран. Новые ISO защищены от этой ошибки.</p><p>Во всех 22 редакциях также появился <strong>новый установщик с Discover</strong>: до начала или во время установки он наглядно показывает, что включено в систему.</p><p>Уже установили систему? Новое ISO не нужно. Обновитесь как обычно: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">В каждом ISO только одна среда рабочего стола и своё премиум-приложение с настройками. Ваши пожертвования помогают Kiro оставаться бесплатным.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Все 22 редакции KiroTux</a></p>"
+        },
+        "hu": {
+          "title": "Új ISO-k mind a 22 KiroTux-kiadáshoz: v27.01.01",
+          "summary": "<p>Miért pont most? Egy X.Org-hiba miatt néhány laptop képernyője elsötétült. Az új ISO-kat már nem érinti ez a hiba.</p><p>Mind a 22 kiadás megkapja <strong>az új telepítőt Discoverrel</strong>: képeken mutatja meg, mi van benne, még a telepítés előtt vagy közben.</p><p>Már telepítetted? Nincs szükséged új ISO-ra. Frissíts a szokásos módon: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">ISO-nként egy asztali környezetet kapsz, mindegyikhez saját prémium beállítóalkalmazással. Az adományod segít, hogy a Kiro továbbra is ingyenes maradjon.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Mind a 22 KiroTux-kiadás</a></p>"
+        },
+        "it": {
+          "title": "Nuove ISO per tutte le 22 edizioni di KiroTux: v27.01.01",
+          "summary": "<p>Perché proprio ora? Un bug di X.Org causava una schermata nera su alcuni portatili. Le nuove ISO non ne sono affette.</p><p>Tutte le 22 edizioni includono anche <strong>il nuovo installer con Discover</strong>: prima o durante l’installazione, ti mostra con immagini cosa è incluso.</p><p>Già installato? Non ti serve una nuova ISO. Aggiorna come al solito: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Un desktop per ogni ISO, ognuno con la sua app premium per le impostazioni. Le tue donazioni aiutano a mantenere Kiro gratuito.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Tutte le 22 edizioni di KiroTux</a></p>"
+        },
+        "tr": {
+          "title": "Tüm 22 KiroTux sürümü için yeni ISO'lar: v27.01.01",
+          "summary": "<p>Neden şimdi? X.Org'daki bir hata bazı dizüstü bilgisayarlarda siyah ekrana neden oldu. Yeni ISO'lar bu hatadan etkilenmiyor.</p><p>22 sürümün tamamında ayrıca <strong>Discover içeren yeni kurulum aracı</strong> var: kurulumdan önce veya kurulum sırasında nelerin dahil olduğunu resimlerle gösteriyor.</p><p>Zaten kurulu mu? Yeni bir ISO'ya ihtiyacınız yok. Her zamanki gibi güncelleyin: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Her ISO'da tek bir masaüstü ortamı ve her birine özel premium ayarlar uygulaması bulunur. Bağışınız Kiro'nun ücretsiz kalmasına yardımcı olur.</p><p><a href=\"https://kiroproject.be/kirotux.html\">22 KiroTux sürümünün tamamı</a></p>"
+        },
+        "pl": {
+          "title": "Nowe obrazy ISO dla wszystkich 22 edycji KiroTux: v27.01.01",
+          "summary": "<p>Dlaczego teraz? Błąd w X.Org powodował czarny ekran na niektórych laptopach. Nowe obrazy ISO są już na niego odporne.</p><p>Wszystkie 22 edycje dostają też <strong>nowy instalator z Discover</strong>: przed instalacją lub w jej trakcie pokazuje na obrazkach, co znajdziesz w zestawie.</p><p>Masz już system? Nie potrzebujesz nowego obrazu ISO. Aktualizuj jak zwykle: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Jeden pulpit na każdy obraz ISO, a do tego własna aplikacja premium do ustawień. Twoja darowizna pomaga utrzymać Kiro bez opłat.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Wszystkie 22 edycje KiroTux</a></p>"
+        },
+        "ja": {
+          "title": "KiroTuxの全22エディションに新しいISOが登場：v27.01.01",
+          "summary": "<p>なぜ今なのでしょうか？X.Orgの不具合により、一部のノートPCで画面が真っ黒になることがありました。新しいISOではこの問題は発生しません。</p><p>全22エディションに<strong>Discover付きの新しいインストーラー</strong>も搭載。インストール前やインストール中に、含まれているものを画像で確認できます。</p><p>すでにインストール済みですか？新しいISOは必要ありません。いつもどおり<strong>sudo pacman -Syu</strong>で更新してください。</p><p class=\"k\">各ISOにはデスクトップ環境が1つ含まれ、それぞれに専用のプレミアム設定アプリが付属します。寄付によって、Kiroを無料で使い続けられます。</p><p><a href=\"https://kiroproject.be/kirotux.html\">KiroTuxの全22エディション</a></p>"
+        },
+        "zh_CN": {
+          "title": "KiroTux 全部 22 个版本推出新 ISO：v27.01.01",
+          "summary": "<p>为什么现在发布？X.Org 的一个错误会让部分笔记本电脑黑屏。新 ISO 已修复这个问题。</p><p>全部 22 个版本也都换上了<strong>搭载 Discover 的新安装程序</strong>：安装前或安装过程中，它会用图片向你展示包含哪些内容。</p><p>已经安装好了？不需要新 ISO。照常更新即可：<strong>sudo pacman -Syu</strong>。</p><p class=\"k\">每个 ISO 都配有一个桌面环境和专属的高级设置应用。你的捐赠能帮助 Kiro 继续免费提供。</p><p><a href=\"https://kiroproject.be/kirotux.html\">KiroTux 全部 22 个版本</a></p>"
+        },
+        "ro": {
+          "title": "Noi imagini ISO pentru toate cele 22 de ediții KiroTux: v27.01.01",
+          "summary": "<p>De ce acum? O eroare din X.Org lăsa ecranul negru pe unele laptopuri. Noile imagini ISO nu sunt afectate.</p><p>Toate cele 22 de ediții includ și <strong>noul program de instalare cu Discover</strong>: îți arată în imagini ce este inclus, înainte sau în timpul instalării.</p><p>Ai instalat deja? Nu ai nevoie de o imagine ISO nouă. Actualizează ca de obicei: <strong>sudo pacman -Syu</strong>.</p><p class=\"k\">Un mediu desktop per imagine ISO, fiecare cu propria aplicație premium de configurare. Donația ta ajută la menținerea Kiro gratuit.</p><p><a href=\"https://kiroproject.be/kirotux.html\">Toate cele 22 de ediții KiroTux</a></p>"
+        }
+      }
+    },
+    {
       "id": "2026-12-26-kiro-v27-01-01",
       "title": "Kiro v27.01.01 is out: no more black screen on laptops with two graphics chips",
       "url": "https://kiroproject.be/releases.html#v27.01.01",
