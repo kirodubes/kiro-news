@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.26
+
+### What Changed
+- **News item:** KiroTux MATE v26.12.25 is out, with its picture and the video, in 13 languages.
+
+### Technical Details
+- `big: true`, so systems without KiroTux get the notification too. The KiroTux feed was made again from this one.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/mate.webp`
+
 ## 2026.12.25
 
 ### What Changed
