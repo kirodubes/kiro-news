@@ -4,6 +4,8 @@
 
 ### What Changed
 - **News item:** KiroTux MATE v26.12.25 is out, with its picture and the video, in 13 languages.
+- **News item:** the black screen that xorg-server 26.1.0 gives on some laptops with two graphics chips, what to do about it, and a link to
+  the X.Org bug report. In 13 languages.
 
 ### Technical Details
 - `big: true`, so systems without KiroTux get the notification too. The KiroTux feed was made again from this one.
