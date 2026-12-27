@@ -4,6 +4,7 @@
 
 ### What Changed
 - **News item:** Virtual Machine Tweak Tool Premium, 110 systems to try without touching your own, with the video KIRO 259 and the Ko-fi button. In 13 languages.
+  Added later that day: on Kiro and KiroTux the free app comes with the next update (`kiro-system-files` 26.12-31 depends on it).
 - **News item:** the Welcome page of the KiroTux premium apps now helps with the first steps, a web browser, the keys to know and help,
   in all 22 editions. With a picture, in 13 languages.
 - **News item:** Kiro Chroot, for a computer that doesn't start any more, with the video and the link to the wiki page. In 13 languages.
