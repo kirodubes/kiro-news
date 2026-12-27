@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.27
+
+### What Changed
+- **News item:** Kiro Chroot, for a computer that doesn't start any more, with the video and the link to the wiki page. In 13 languages.
+- **News item:** the Kiro Wiki is here, in 14 languages. The links open the wiki in the reader's own language.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/{kiro-chroot,kiro-wiki}.webp`
+
 ## 2026.12.26
 
 ### What Changed
