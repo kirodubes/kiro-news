@@ -3,13 +3,14 @@
 ## 2026.12.27
 
 ### What Changed
+- **News item:** Virtual Machine Tweak Tool Premium, 110 systems to try without touching your own, with the video KIRO 259 and the Ko-fi button. In 13 languages.
 - **News item:** the Welcome page of the KiroTux premium apps now helps with the first steps, a web browser, the keys to know and help,
   in all 22 editions. With a picture, in 13 languages.
 - **News item:** Kiro Chroot, for a computer that doesn't start any more, with the video and the link to the wiki page. In 13 languages.
 - **News item:** the Kiro Wiki is here, in 14 languages. The links open the wiki in the reader's own language.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/{kiro-chroot,kiro-wiki,premium-welcome}.webp`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/{kiro-chroot,kiro-wiki,premium-welcome,virtual-machines}.webp`
 
 ## 2026.12.26
 
