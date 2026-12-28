@@ -3,6 +3,8 @@
 ## 2026.12.28
 
 ### What Changed
+- **News item:** the KiroTux Premium apps of tonight ("Back to my previous look" also brings the login screen back, a deleted look keeps its
+  wallpaper, the dock and Velocitty follow the look, no false "No internet"), in 13 languages.
 - **News item "Windows and Kiro in one boot menu"** (Erik), with the four commands, the advice "one computer, one system" and a link to the dual-boot wiki page in the reader's language. New picture `windows-menu.webp`.
 - **News item: KiroTux Hyprland Impasto v27.01.02**, in 13 languages, with its own Ko-fi link (€15).
 - **News item:** new ISOs of KiroTux Hyprland DMS and Niri DMS, v27.01.02: the desktop is ready right after the first login, and current users have nothing to do. With the
