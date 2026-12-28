@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.28
+
+### What Changed
+- **News item:** on KiroTux Hyprland DMS, new shortcuts and fixes now come with a normal update, and own changes stay in `custom.lua`. With a new picture from riker, in 13 languages.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/hyprland-dms-shortcuts.webp`
+
 ## 2026.12.27
 
 ### What Changed
