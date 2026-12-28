@@ -5,6 +5,7 @@
 ### What Changed
 - **News item:** new ISOs of KiroTux Hyprland DMS and Niri DMS, v27.01.02: the desktop is ready right after the first login, and current users have nothing to do. With the
   existing Hyprland DMS picture, in 13 languages, `big` because it is a release.
+  Later that day in calmer words (Erik): the USB stick is "a repair kit too", not "if your computer ever stops starting".
 - **News item:** on the KiroTux Hyprland, Niri and Wayfire editions, new shortcuts and fixes now come with a normal update,
   and own changes stay. It invites people to try the new shortcut and says what the Virtual Machine Tweak Tool does. With a new picture from riker,
   in 13 languages. Later that day: a link to the wiki page "Your own settings on Wayland", goes out with the next build.
