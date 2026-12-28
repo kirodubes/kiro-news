@@ -3,6 +3,7 @@
 ## 2026.12.28
 
 ### What Changed
+- **News item: KiroTux Hyprland Impasto v27.01.02**, in 13 languages, with its own Ko-fi link (€15).
 - **News item:** new ISOs of KiroTux Hyprland DMS and Niri DMS, v27.01.02: the desktop is ready right after the first login, and current users have nothing to do. With the
   existing Hyprland DMS picture, in 13 languages, `big` because it is a release.
   Later that day in calmer words (Erik): the USB stick is "a repair kit too", not "if your computer ever stops starting".
