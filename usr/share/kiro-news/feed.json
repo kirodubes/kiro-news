@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "id": "2026-12-28-gaming-pages-up-to-date",
+      "title": "Gaming Tweak Tool: every page is up to date after an install",
+      "url": "https://kiroproject.be/gaming-tweak-tool.html",
+      "date": "2026-12-28",
+      "topic": "gaming",
+      "image": "gaming-premium.webp",
+      "kofi": "https://ko-fi.com/s/e7acaa7bfb",
+      "price": "10",
+      "summary": "<p><strong>Install something, and the page shows it at once.</strong> In the Gaming Tweak Tool the installation log now closes by itself when all went well. If something goes wrong it stays open, so you can read why.</p><p><strong>In the Premium app too:</strong> Launch options and Benchmarks see a new game, or MangoHud, as soon as you open the page. You don't have to restart the app any more.</p>",
+      "i18n": {
+        "nl": {
+          "title": "Gaming Tweak Tool: na een installatie is elke pagina bijgewerkt",
+          "summary": "<p><strong>Installeer iets en de pagina laat het meteen zien.</strong> In Gaming Tweak Tool sluit het installatielogboek nu vanzelf als alles goed is gegaan. Gaat er iets mis, dan blijft het open zodat je kunt lezen waarom.</p><p><strong>Ook in de Premium-app:</strong> Startopties en Benchmarks zien een nieuwe game of MangoHud zodra je de pagina opent. Je hoeft de app niet meer opnieuw te starten.</p>"
+        },
+        "de": {
+          "title": "Gaming Tweak Tool: Nach einer Installation ist jede Seite aktuell",
+          "summary": "<p><strong>Installiere etwas, und die Seite zeigt es sofort an.</strong> Im Gaming Tweak Tool schließt sich das Installationsprotokoll jetzt von selbst, wenn alles geklappt hat. Wenn etwas schiefgeht, bleibt es geöffnet, damit du lesen kannst, warum.</p><p><strong>Auch in der Premium-App:</strong> Startoptionen und Benchmarks sehen ein neues Spiel oder MangoHud, sobald du die Seite öffnest. Du musst die App nicht mehr neu starten.</p>"
+        },
+        "es": {
+          "title": "Gaming Tweak Tool: todas las páginas están al día después de instalar algo",
+          "summary": "<p><strong>Instala algo y la página lo muestra al momento.</strong> En Gaming Tweak Tool, el registro de instalación ahora se cierra solo si todo va bien. Si algo sale mal, se queda abierto para que puedas leer el motivo.</p><p><strong>También en la aplicación Premium:</strong> Opciones de lanzamiento y Pruebas de rendimiento detectan un juego nuevo o MangoHud en cuanto abres la página. Ya no hace falta reiniciar la aplicación.</p>"
+        },
+        "fr": {
+          "title": "Gaming Tweak Tool : chaque page est à jour après une installation",
+          "summary": "<p><strong>Installez quelque chose, et la page l’affiche aussitôt.</strong> Dans Gaming Tweak Tool, le journal d’installation se ferme tout seul quand tout se passe bien. En cas de problème, il reste ouvert pour que vous puissiez lire pourquoi.</p><p><strong>Dans l’application Premium aussi :</strong> les pages Options de lancement et Benchmarks détectent un nouveau jeu ou MangoHud dès que vous les ouvrez. Plus besoin de redémarrer l’application.</p>"
+        },
+        "pt_BR": {
+          "title": "Gaming Tweak Tool: todas as páginas atualizadas após uma instalação",
+          "summary": "<p><strong>Instale algo e a página mostra na hora.</strong> No Gaming Tweak Tool, o registro da instalação agora fecha sozinho quando tudo dá certo. Se algo der errado, ele continua aberto para você ler o motivo.</p><p><strong>No app Premium também:</strong> Opções de inicialização e Benchmarks mostram um jogo novo, ou o MangoHud, assim que você abre a página. Você não precisa mais reiniciar o app.</p>"
+        },
+        "ru": {
+          "title": "Gaming Tweak Tool: после установки страницы обновляются",
+          "summary": "<p><strong>Установили что-то — и сразу видите это на странице.</strong> В Gaming Tweak Tool окно с журналом установки теперь закрывается само, если всё прошло хорошо. Если что-то пошло не так, оно останется открытым, чтобы вы могли прочитать причину.</p><p><strong>В приложении Premium тоже:</strong> страницы «Параметры запуска» и «Бенчмарки» сразу показывают новую игру или MangoHud, как только вы их открываете. Больше не нужно перезапускать приложение.</p>"
+        },
+        "hu": {
+          "title": "Gaming Tweak Tool: telepítés után minden oldal naprakész",
+          "summary": "<p><strong>Telepíts valamit, és az oldal rögtön megmutatja.</strong> A Gaming Tweak Toolban a telepítési napló mostantól magától bezárul, ha minden rendben ment. Ha valami hiba történik, nyitva marad, így elolvashatod, miért.</p><p><strong>A Premium alkalmazásban is:</strong> Az Indítási beállítások és a Teljesítménytesztek azonnal látják az új játékot vagy a MangoHudot, amint megnyitod az oldalt. Többé nem kell újraindítanod az alkalmazást.</p>"
+        },
+        "it": {
+          "title": "Gaming Tweak Tool: tutte le pagine sono aggiornate dopo un'installazione",
+          "summary": "<p><strong>Installa qualcosa e la pagina lo mostra subito.</strong> In Gaming Tweak Tool, il registro dell'installazione ora si chiude da solo quando è andato tutto bene. Se qualcosa va storto, resta aperto così puoi leggere il motivo.</p><p><strong>Anche nell'app Premium:</strong> Opzioni di avvio e Benchmark mostrano un nuovo gioco o MangoHud appena apri la pagina. Non devi più riavviare l'app.</p>"
+        },
+        "tr": {
+          "title": "Gaming Tweak Tool: yükleme sonrası her sayfa güncel",
+          "summary": "<p><strong>Bir şey yükleyin, sayfada hemen görünsün.</strong> Gaming Tweak Tool'da her şey yolunda gittiyse kurulum günlüğü artık kendiliğinden kapanıyor. Bir sorun olursa nedenini okuyabilmeniz için açık kalıyor.</p><p><strong>Premium uygulamada da:</strong> Başlatma seçenekleri ve Karşılaştırma testleri sayfaları, sayfayı açar açmaz yeni bir oyunu veya MangoHud'u görüyor. Artık uygulamayı yeniden başlatmanız gerekmiyor.</p>"
+        },
+        "pl": {
+          "title": "Gaming Tweak Tool: po instalacji każda strona jest aktualna",
+          "summary": "<p><strong>Zainstaluj coś, a strona od razu to pokaże.</strong> W Gaming Tweak Tool dziennik instalacji zamyka się sam, gdy wszystko pójdzie dobrze. Jeśli coś pójdzie nie tak, zostaje otwarty, więc możesz przeczytać, dlaczego.</p><p><strong>W aplikacji Premium też:</strong> Opcje uruchamiania i Testy wydajności od razu pokazują nową grę lub MangoHud po otwarciu strony. Nie musisz już ponownie uruchamiać aplikacji.</p>"
+        },
+        "ja": {
+          "title": "Gaming Tweak Tool：インストール後、どのページも最新の情報を表示",
+          "summary": "<p><strong>インストールすると、ページにすぐ表示されます。</strong>Gaming Tweak Toolでは、インストールが正常に終わると、インストールログが自動で閉じるようになりました。問題が起きた場合はログが開いたままになるので、原因を確認できます。</p><p><strong>Premiumアプリでも同じです：</strong>起動オプションとベンチマークのページを開くと、新しいゲームやMangoHudがすぐに表示されます。アプリを再起動する必要はありません。</p>"
+        },
+        "zh_CN": {
+          "title": "Gaming Tweak Tool：安装后每个页面都会更新",
+          "summary": "<p><strong>安装完成后，页面会立即显示。</strong>在 Gaming Tweak Tool 中，安装成功后，安装日志现在会自动关闭。如果安装出错，日志会保持打开，你可以查看原因。</p><p><strong>Premium 应用也一样：</strong>打开启动选项或基准测试页面后，就能看到新游戏或 MangoHud。不用再重启应用。</p>"
+        },
+        "ro": {
+          "title": "Gaming Tweak Tool: fiecare pagină este actualizată după o instalare",
+          "summary": "<p><strong>Instalezi ceva și pagina îl afișează imediat.</strong> În Gaming Tweak Tool, jurnalul de instalare se închide acum singur când totul merge bine. Dacă ceva nu merge bine, rămâne deschis, ca să poți citi de ce.</p><p><strong>Și în aplicația Premium:</strong> Opțiuni de lansare și Teste de performanță văd un joc nou sau MangoHud imediat ce deschizi pagina. Nu mai trebuie să repornești aplicația.</p>"
+        }
+      }
+    },
+    {
       "id": "2026-12-28-kirotux-premium-going-back",
       "title": "KiroTux Premium apps: going back brings everything back",
       "url": "https://kiroproject.be/kirotux.html",

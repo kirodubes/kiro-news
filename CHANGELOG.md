@@ -3,6 +3,7 @@
 ## 2026.12.28
 
 ### What Changed
+- **News item:** Gaming Tweak Tool, every page is up to date after an install (free 26.12-42, Premium 26.12-65), in 13 languages.
 - **News item:** the KiroTux Premium apps of tonight ("Back to my previous look" also brings the login screen back, a deleted look keeps its
   wallpaper, the dock and Velocitty follow the look, no false "No internet"), in 13 languages.
 - **News item "Windows and Kiro in one boot menu"** (Erik), with the four commands, the advice "one computer, one system" and a link to the dual-boot wiki page in the reader's language. New picture `windows-menu.webp`.
