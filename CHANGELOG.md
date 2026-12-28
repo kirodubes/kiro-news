@@ -9,6 +9,7 @@
 - **News item:** on the KiroTux Hyprland, Niri and Wayfire editions, new shortcuts and fixes now come with a normal update,
   and own changes stay. It invites people to try the new shortcut and says what the Virtual Machine Tweak Tool does. With a new picture from riker,
   in 13 languages. Later that day: a link to the wiki page "Your own settings on Wayland", goes out with the next build.
+- **News item:** new Bash and Zsh aliases now come with a normal update, after copying one small file once. With the two commands, in 13 languages.
 
 ### Files Modified
 - `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/hyprland-dms-shortcuts.webp`
