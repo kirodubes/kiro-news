@@ -6,7 +6,8 @@
 - **Two news items:** the new emulators Cemu and Azahar in the Gaming Tweak Tool, and the clearer password questions, Leftwm bars and tray icon of the
   TWM premium app (26.12-77). In 13 languages, written without Copilot (monthly quota used up).
 - **News item "Kiro next to Windows 11: tested, and your Windows stays yours"** (Erik): four installations next to a real Windows 11, what stayed the same, what is not tested
-  yet, and a link to the dual-boot wiki page. In 13 languages, new picture `windows-tested.webp`.
+  yet, and a link to the dual-boot wiki page. In 13 languages, new picture `windows-tested.webp`. Later that day: BitLocker and an encrypted Kiro are tested too, with what Windows asks and the
+  advice to update Kiro first.
 - **News item:** KiroTux XFCE Premium, a dock on every screen you choose (26.12-84), in 13 languages.
 
 ### Files Modified
