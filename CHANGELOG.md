@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.29
+
+### What Changed
+- **News item:** KiroTux XFCE Premium, a dock on every screen you choose (26.12-84), in 13 languages.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `CHANGELOG.md`
+
 ## 2026.12.28
 
 ### What Changed
