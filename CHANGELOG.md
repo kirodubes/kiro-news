@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "69 light looks on KiroTux Cinnamon, and the bar matches every one"** (Erik, written with `/kiro-promote`): the new versions of the Cinnamon, XFCE, MATE and
+  tiling premium apps. In 13 languages, written without Copilot, new picture `light-look-bar.webp` (a light look with the tray enlarged), video KIROTUX 053.
 - **News item "Your messages stay private on the lock screen"** (Erik, written with `/kiro-promote`): archlinux-logout 26.12-11, for the eleven X11 desktops. In 13 languages, written without
   Copilot (monthly quota used up), new picture `private-lock-screen.webp`: the real lock screen, a little brighter.
 - **News item "Kiro-NixOS: 103 icon themes, and Arc in 56 colours"** (Erik), in 13 languages, written without Copilot (monthly quota used up), new picture `kiro-nixos-themes.webp`. It also says that Kiro and
@@ -20,7 +22,7 @@
   Later that day: the guide is translated, so the item no longer says it is in English, and each language links to its own page.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/private-lock-screen.webp`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/light-look-bar.webp`, `usr/share/kiro-news/images/private-lock-screen.webp`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
   `usr/share/kiro-news/images/laptop-battery.webp`, `CHANGELOG.md`
 
 ## 2026.12.29
