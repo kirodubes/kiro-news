@@ -3,6 +3,7 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "KiroTux tiling editions: 230 looks, one click each" (29 December):** one point added, on i3 you can now scroll to every theme, and the version it needs is 26.12-78. In 13 languages, written without Copilot.
 - **News item "KiroTux Ohmychadwm v27.01.02: your laptop shows its battery, and auto-lock works"** (Erik), for everybody (`big`), in 13 languages, written without Copilot (monthly
   quota used up). New picture `laptop-battery.webp`: a real desktop on a drawn laptop, with the battery icon enlarged.
 - **News item "Your Windows uses BitLocker? Kiro fits next to it"** (Erik, written with `/kiro-promote`): tested with systemd-boot, GRUB and Limine, how to avoid typing the recovery key, and a link to the wiki.
