@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "KiroTux Ohmychadwm v27.01.03: every icon and font in place from the first start"** (Erik, written with `/kiro-promote`), marked `big`: the new ISO, which replaces
+  v27.01.02 of the same morning. In 13 languages, written without Copilot. New picture `ohmychadwm-palms.webp`, taken on the new ISO itself, and the launch video KIROTUX 039.
 - **News item "Your wallpaper, ten moods: one click recolours your desktop"** (Erik, title 1, written with `/kiro-promote`): the colour styles of the Hyprland and Niri premium apps, ten on Noctalia
   and nine on Caelestia. New picture `palette-styles.webp`, a real Caelestia desktop. In 13 languages, written without Copilot.
 - **News item "In the next ISO: the installer looks out for your Windows"** (Erik, title 1): the disk list names Windows, and the installer asks before it is erased. It says clearly that today's ISOs
