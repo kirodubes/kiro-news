@@ -9,6 +9,7 @@
   who has. The 35 seconds are from our own test. In 13 languages, written without Copilot, new picture `claude-windows.webp`.
 - **News item "Claude Setup: Claude Desktop, Excel, Word and PDF in one go"** (Erik): the new window in Kiro Assistant, with a link to the wiki page "Claude on Kiro".
   In 13 languages, written without Copilot (monthly quota used up), new picture `claude-setup.webp`.
+  Later that day: the guide is translated, so the item no longer says it is in English, and each language links to its own page.
 
 ### Files Modified
 - `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`, `CHANGELOG.md`
