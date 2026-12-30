@@ -20,10 +20,11 @@
 - **News item "Claude Setup: Claude Desktop, Excel, Word and PDF in one go"** (Erik): the new window in Kiro Assistant, with a link to the wiki page "Claude on Kiro".
   In 13 languages, written without Copilot (monthly quota used up), new picture `claude-setup.webp`.
   Later that day: the guide is translated, so the item no longer says it is in English, and each language links to its own page.
+- **Rule in CLAUDE.md** (Erik): every item gets its own picture, and a video when a public one fits.
 
 ### Files Modified
 - `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/light-look-bar.webp`, `usr/share/kiro-news/images/private-lock-screen.webp`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
-  `usr/share/kiro-news/images/laptop-battery.webp`, `CHANGELOG.md`
+  `usr/share/kiro-news/images/laptop-battery.webp`, `CLAUDE.md`, `CHANGELOG.md`
 
 ## 2026.12.29
 

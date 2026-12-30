@@ -21,6 +21,8 @@ One feed (since 2026-12-25; Erik: "just text does not sell at all"):
   the client, the names and default pictures in `page/items.jq`, and the check script.
 - `big: true` on a KiroTux item = people without KiroTux get a notification too (a release, something a visitor would notice). They see the
   other KiroTux items only on the page. Premium app updates and small fixes: no `big`.
+- **Every item gets its own fitting picture, and a video whenever we have a public one that fits** (Erik, 2026-12-30). Look before publishing: the `video` fields
+  already in the feed and the video lists in HQ `Youtube/`; check that the video is still public.
 - `image`: a file in `usr/share/kiro-news/images/` (webp, 960x540, about 80 KB, no host names; a JPG copy in HQ `Kirotux/images/news/`).
   Reuse one that fits; without the field the topic's default is used. The newest item is shown large (21:9), so give it a good one.
   Keep the package under 4 MB: when a new picture comes, drop one that no recent item uses.
