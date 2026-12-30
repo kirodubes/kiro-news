@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.30
+
+### What Changed
+- **News item "Claude Setup: Claude Desktop, Excel, Word and PDF in one go"** (Erik): the new window in Kiro Assistant, with a link to the wiki page "Claude on Kiro".
+  In 13 languages, written without Copilot (monthly quota used up), new picture `claude-setup.webp`.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `CHANGELOG.md`
+
 ## 2026.12.29
 
 ### What Changed

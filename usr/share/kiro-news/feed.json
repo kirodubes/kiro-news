@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "2026-12-30-claude-setup",
+      "title": "Claude Setup: Claude Desktop, Excel, Word and PDF in one go",
+      "url": "https://kiroproject.be/wiki/claude-on-kiro.html",
+      "date": "2026-12-30",
+      "topic": "kiro",
+      "image": "claude-setup.webp",
+      "summary": "<p><strong>One window adds Claude Desktop to Kiro, and gives Claude Code what it needs for Excel, Word, PowerPoint and PDF files.</strong> You tick what you want.</p><ul><li>Update Kiro and open <strong>Claude Setup</strong> from the menu.</li><li>You see every command it runs, and at the end a list that says what is OK.</li><li>Changed your mind? <strong>Remove…</strong> takes away only what Claude Setup installed.</li></ul><p>You need an account on claude.ai. Claude Desktop works with a free account; Claude Code needs a paid plan.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Every step with pictures</a>, also if you want to do it by hand. Not in your menu? Install it with <code>sudo pacman -S kiro-assistant</code>.</p>",
+      "i18n": {
+        "nl": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word en pdf in één keer",
+          "summary": "<p><strong>Eén venster zet Claude Desktop op Kiro en geeft Claude Code wat het nodig heeft voor Excel-, Word-, PowerPoint- en pdf-bestanden.</strong> Je vinkt aan wat je wilt.</p><ul><li>Werk Kiro bij en open <strong>Claude Setup</strong> vanuit het menu.</li><li>Je ziet elke opdracht die het uitvoert, en op het einde een lijst die zegt wat OK is.</li><li>Van gedachten veranderd? <strong>Remove…</strong> haalt alleen weg wat Claude Setup heeft geïnstalleerd.</li></ul><p>Je hebt een account op claude.ai nodig. Claude Desktop werkt met een gratis account; voor Claude Code heb je een betaald abonnement nodig.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Elke stap met afbeeldingen</a> (in het Engels), ook als je het liever zelf doet. Staat het niet in je menu? Installeer het met <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "de": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word und PDF in einem Schritt",
+          "summary": "<p><strong>Ein Fenster bringt Claude Desktop auf Kiro und gibt Claude Code, was es für Excel-, Word-, PowerPoint- und PDF-Dateien braucht.</strong> Du kreuzt an, was du möchtest.</p><ul><li>Aktualisiere Kiro und öffne <strong>Claude Setup</strong> über das Menü.</li><li>Du siehst jeden Befehl, der ausgeführt wird, und am Ende eine Liste, die zeigt, was OK ist.</li><li>Doch anders überlegt? <strong>Remove…</strong> entfernt nur, was Claude Setup installiert hat.</li></ul><p>Du brauchst ein Konto auf claude.ai. Claude Desktop funktioniert mit einem kostenlosen Konto; für Claude Code brauchst du ein kostenpflichtiges Abo.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Jeder Schritt mit Bildern</a> (auf Englisch), auch wenn du es lieber von Hand machst. Nicht in deinem Menü? Installiere es mit <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "es": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word y PDF de una sola vez",
+          "summary": "<p><strong>Una ventana añade Claude Desktop a Kiro y le da a Claude Code lo que necesita para archivos de Excel, Word, PowerPoint y PDF.</strong> Tú marcas lo que quieres.</p><ul><li>Actualiza Kiro y abre <strong>Claude Setup</strong> desde el menú.</li><li>Ves cada comando que ejecuta y, al final, una lista que indica qué está OK.</li><li>¿Has cambiado de idea? <strong>Remove…</strong> quita solo lo que instaló Claude Setup.</li></ul><p>Necesitas una cuenta en claude.ai. Claude Desktop funciona con una cuenta gratuita; Claude Code necesita un plan de pago.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Todos los pasos con imágenes</a> (en inglés), también si prefieres hacerlo a mano. ¿No está en tu menú? Instálalo con <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "fr": {
+          "title": "Claude Setup : Claude Desktop, Excel, Word et PDF en une seule fois",
+          "summary": "<p><strong>Une seule fenêtre ajoute Claude Desktop à Kiro et donne à Claude Code ce qu'il lui faut pour les fichiers Excel, Word, PowerPoint et PDF.</strong> Vous cochez ce que vous voulez.</p><ul><li>Mettez Kiro à jour et ouvrez <strong>Claude Setup</strong> depuis le menu.</li><li>Vous voyez chaque commande exécutée et, à la fin, une liste qui indique ce qui est OK.</li><li>Vous avez changé d'avis ? <strong>Remove…</strong> enlève seulement ce que Claude Setup a installé.</li></ul><p>Il vous faut un compte sur claude.ai. Claude Desktop fonctionne avec un compte gratuit ; Claude Code demande un abonnement payant.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Chaque étape en images</a> (en anglais), même si vous préférez le faire à la main. Il n'est pas dans votre menu ? Installez-le avec <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "pt_BR": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word e PDF de uma só vez",
+          "summary": "<p><strong>Uma janela adiciona o Claude Desktop ao Kiro e dá ao Claude Code o que ele precisa para arquivos do Excel, Word, PowerPoint e PDF.</strong> Você marca o que quer.</p><ul><li>Atualize o Kiro e abra <strong>Claude Setup</strong> pelo menu.</li><li>Você vê cada comando executado e, no final, uma lista que mostra o que está OK.</li><li>Mudou de ideia? <strong>Remove…</strong> remove só o que o Claude Setup instalou.</li></ul><p>Você precisa de uma conta no claude.ai. O Claude Desktop funciona com uma conta gratuita; o Claude Code precisa de um plano pago.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Cada passo com imagens</a> (em inglês), também se você preferir fazer à mão. Não está no seu menu? Instale com <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "ru": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word и PDF за один раз",
+          "summary": "<p><strong>Одно окно добавляет в Kiro Claude Desktop и даёт Claude Code всё нужное для файлов Excel, Word, PowerPoint и PDF.</strong> Вы отмечаете то, что вам нужно.</p><ul><li>Обновите Kiro и откройте <strong>Claude Setup</strong> из меню.</li><li>Вы видите каждую выполняемую команду, а в конце — список, где указано, что OK.</li><li>Передумали? <strong>Remove…</strong> удаляет только то, что установил Claude Setup.</li></ul><p>Нужна учётная запись на claude.ai. Claude Desktop работает с бесплатной учётной записью; для Claude Code нужна платная подписка.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Каждый шаг с картинками</a> (на английском), в том числе если вы хотите сделать всё вручную. Нет в меню? Установите командой <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "hu": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word és PDF egy lépésben",
+          "summary": "<p><strong>Egyetlen ablak telepíti a Claude Desktopot a Kiróra, és megad a Claude Code-nak mindent, ami az Excel-, Word-, PowerPoint- és PDF-fájlokhoz kell.</strong> Te jelölöd be, mit szeretnél.</p><ul><li>Frissítsd a Kirót, és nyisd meg a menüből: <strong>Claude Setup</strong>.</li><li>Minden lefuttatott parancsot látsz, a végén pedig egy listát arról, mi OK.</li><li>Meggondoltad magad? A <strong>Remove…</strong> gomb csak azt távolítja el, amit a Claude Setup telepített.</li></ul><p>Szükséged van egy fiókra a claude.ai oldalon. A Claude Desktop ingyenes fiókkal is működik; a Claude Code-hoz fizetős előfizetés kell.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Minden lépés képekkel</a> (angolul), akkor is, ha inkább kézzel csinálnád. Nincs a menüdben? Telepítsd ezzel: <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "it": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word e PDF in un colpo solo",
+          "summary": "<p><strong>Una finestra aggiunge Claude Desktop a Kiro e dà a Claude Code ciò che serve per i file Excel, Word, PowerPoint e PDF.</strong> Spunti quello che vuoi.</p><ul><li>Aggiorna Kiro e apri <strong>Claude Setup</strong> dal menu.</li><li>Vedi ogni comando che esegue e, alla fine, un elenco che dice che cosa è OK.</li><li>Hai cambiato idea? <strong>Remove…</strong> toglie solo ciò che Claude Setup ha installato.</li></ul><p>Ti serve un account su claude.ai. Claude Desktop funziona con un account gratuito; Claude Code richiede un piano a pagamento.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Ogni passaggio con immagini</a> (in inglese), anche se preferisci farlo a mano. Non è nel tuo menu? Installalo con <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "tr": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word ve PDF tek seferde",
+          "summary": "<p><strong>Tek bir pencere Kiro'ya Claude Desktop'ı ekler ve Claude Code'a Excel, Word, PowerPoint ve PDF dosyaları için gerekenleri verir.</strong> Ne istediğinizi siz işaretlersiniz.</p><ul><li>Kiro'yu güncelleyin ve menüden <strong>Claude Setup</strong> uygulamasını açın.</li><li>Çalıştırdığı her komutu, sonunda da neyin OK olduğunu gösteren bir liste görürsünüz.</li><li>Fikrinizi mi değiştirdiniz? <strong>Remove…</strong> yalnızca Claude Setup'ın kurduklarını kaldırır.</li></ul><p>claude.ai üzerinde bir hesabınız olmalı. Claude Desktop ücretsiz hesapla çalışır; Claude Code için ücretli bir plan gerekir.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Her adım resimlerle</a> (İngilizce), elle yapmak isterseniz de. Menünüzde yok mu? Şununla kurun: <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "pl": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word i PDF za jednym razem",
+          "summary": "<p><strong>Jedno okno dodaje do Kiro Claude Desktop i daje Claude Code to, czego potrzebuje do plików Excel, Word, PowerPoint i PDF.</strong> Zaznaczasz to, co chcesz.</p><ul><li>Zaktualizuj Kiro i otwórz <strong>Claude Setup</strong> z menu.</li><li>Widzisz każde wykonywane polecenie, a na końcu listę, która pokazuje, co jest OK.</li><li>Zmieniasz zdanie? <strong>Remove…</strong> usuwa tylko to, co zainstalował Claude Setup.</li></ul><p>Potrzebujesz konta na claude.ai. Claude Desktop działa z darmowym kontem; Claude Code wymaga płatnego planu.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Każdy krok z obrazkami</a> (po angielsku), także jeśli wolisz zrobić to ręcznie. Nie ma go w menu? Zainstaluj go poleceniem <code>sudo pacman -S kiro-assistant</code>.</p>"
+        },
+        "ja": {
+          "title": "Claude Setup：Claude Desktop、Excel、Word、PDFを一度に",
+          "summary": "<p><strong>ひとつのウィンドウで、KiroにClaude Desktopを追加し、Claude CodeでExcel、Word、PowerPoint、PDFファイルを扱うために必要なものをそろえます。</strong> 必要なものにチェックを入れるだけです。</p><ul><li>Kiroをアップデートして、メニューから<strong>Claude Setup</strong>を開きます。</li><li>実行されるコマンドがすべて表示され、最後に何がOKかの一覧が出ます。</li><li>気が変わったら、<strong>Remove…</strong>でClaude Setupがインストールしたものだけを削除できます。</li></ul><p>claude.aiのアカウントが必要です。Claude Desktopは無料アカウントで使えます。Claude Codeには有料プランが必要です。</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">画像付きの全手順</a>（英語）には、手動で行う方法も載っています。メニューにない場合は、<code>sudo pacman -S kiro-assistant</code>でインストールしてください。</p>"
+        },
+        "zh_CN": {
+          "title": "Claude Setup：一次装好 Claude Desktop、Excel、Word 和 PDF 支持",
+          "summary": "<p><strong>一个窗口就能为 Kiro 添加 Claude Desktop，并让 Claude Code 具备处理 Excel、Word、PowerPoint 和 PDF 文件所需的一切。</strong> 想要什么，就勾选什么。</p><ul><li>更新 Kiro，然后从菜单打开 <strong>Claude Setup</strong>。</li><li>您会看到它运行的每一条命令，最后还有一份列表，说明哪些项目 OK。</li><li>改变主意了？<strong>Remove…</strong> 只会删除 Claude Setup 安装的内容。</li></ul><p>您需要一个 claude.ai 账户。Claude Desktop 可使用免费账户；Claude Code 需要付费方案。</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">每一步都有图片</a>（英文），也包括手动操作的方法。菜单里没有？请用 <code>sudo pacman -S kiro-assistant</code> 安装。</p>"
+        },
+        "ro": {
+          "title": "Claude Setup: Claude Desktop, Excel, Word și PDF dintr-o singură mișcare",
+          "summary": "<p><strong>O singură fereastră adaugă Claude Desktop în Kiro și îi dă lui Claude Code ce are nevoie pentru fișiere Excel, Word, PowerPoint și PDF.</strong> Bifezi ce vrei.</p><ul><li>Actualizează Kiro și deschide <strong>Claude Setup</strong> din meniu.</li><li>Vezi fiecare comandă pe care o rulează, iar la final o listă care spune ce este OK.</li><li>Te-ai răzgândit? <strong>Remove…</strong> elimină doar ce a instalat Claude Setup.</li></ul><p>Ai nevoie de un cont pe claude.ai. Claude Desktop merge cu un cont gratuit; Claude Code cere un abonament plătit.</p><p><a href=\"https://kiroproject.be/wiki/claude-on-kiro.html\">Fiecare pas cu imagini</a> (în engleză), chiar dacă preferi să o faci manual. Nu apare în meniu? Instalează-l cu <code>sudo pacman -S kiro-assistant</code>.</p>"
+        }
+      }
+    },
+    {
       "id": "2026-12-29-gaming-cemu-azahar",
       "title": "Gaming Tweak Tool: play Wii U and Nintendo 3DS games",
       "url": "https://kiroproject.be/gaming-tweak-tool.html",
