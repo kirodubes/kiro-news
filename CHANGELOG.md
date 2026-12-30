@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "KiroTux Ohmychadwm v27.01.02: your laptop shows its battery, and auto-lock works"** (Erik), for everybody (`big`), in 13 languages, written without Copilot (monthly
+  quota used up). New picture `laptop-battery.webp`: a real desktop on a drawn laptop, with the battery icon enlarged.
 - **News item "Your Windows uses BitLocker? Kiro fits next to it"** (Erik, written with `/kiro-promote`): tested with systemd-boot, GRUB and Limine, how to avoid typing the recovery key, and a link to the wiki.
   In 13 languages, written without Copilot (monthly quota used up), with the existing picture `windows-menu.webp`.
 - **News item "Claude on Windows 11: a budget and a letter in 35 seconds"** (Erik: "sell it"): the free ZIP on GitHub, for people who also have a Windows computer or know someone
@@ -12,7 +14,8 @@
   Later that day: the guide is translated, so the item no longer says it is in English, and each language links to its own page.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`, `CHANGELOG.md`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
+  `usr/share/kiro-news/images/laptop-battery.webp`, `CHANGELOG.md`
 
 ## 2026.12.29
 
