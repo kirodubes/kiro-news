@@ -3,11 +3,13 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "Claude on Windows 11: a budget and a letter in 35 seconds"** (Erik: "sell it"): the free ZIP on GitHub, for people who also have a Windows computer or know someone
+  who has. The 35 seconds are from our own test. In 13 languages, written without Copilot, new picture `claude-windows.webp`.
 - **News item "Claude Setup: Claude Desktop, Excel, Word and PDF in one go"** (Erik): the new window in Kiro Assistant, with a link to the wiki page "Claude on Kiro".
   In 13 languages, written without Copilot (monthly quota used up), new picture `claude-setup.webp`.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `CHANGELOG.md`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`, `CHANGELOG.md`
 
 ## 2026.12.29
 
