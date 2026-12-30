@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "Kiro-NixOS gets its own premium app: 230 looks, one click each"** (Erik): the new ISO v26.12.30 with the premium app for Xfce, and how people who
+  already have Kiro-NixOS add it. In 13 languages, written without Copilot. New picture `kiro-nixos-premium.webp`, a real computer, and the video KIROTUX 067.
 - **News item "KiroTux Ohmychadwm v27.01.03: every icon and font in place from the first start"** (Erik, written with `/kiro-promote`), marked `big`: the new ISO, which replaces
   v27.01.02 of the same morning. In 13 languages, written without Copilot. New picture `ohmychadwm-palms.webp`, taken on the new ISO itself, and the launch video KIROTUX 039.
 - **News item "Your wallpaper, ten moods: one click recolours your desktop"** (Erik, title 1, written with `/kiro-promote`): the colour styles of the Hyprland and Niri premium apps, ten on Noctalia
