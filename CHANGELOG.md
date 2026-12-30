@@ -3,6 +3,11 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "Your wallpaper, ten moods: one click recolours your desktop"** (Erik, title 1, written with `/kiro-promote`): the colour styles of the Hyprland and Niri premium apps, ten on Noctalia
+  and nine on Caelestia. New picture `palette-styles.webp`, a real Caelestia desktop. In 13 languages, written without Copilot.
+- **News item "In the next ISO: the installer looks out for your Windows"** (Erik, title 1): the disk list names Windows, and the installer asks before it is erased. It says clearly that today's ISOs
+  don't have it yet. New picture `installer-asks-windows.webp`, from our test on a real computer. In 13 languages.
+- **"Kiro next to Windows 11" (29 December):** one test added, Windows and KiroTux each on its own disk, and BitLocker is tested on a real computer too. In 13 languages.
 - **News item "69 light looks on KiroTux Cinnamon, and the bar matches every one"** (Erik, written with `/kiro-promote`): the new versions of the Cinnamon, XFCE, MATE and
   tiling premium apps. In 13 languages, written without Copilot, new picture `light-look-bar.webp` (a light look with the tray enlarged), video KIROTUX 053.
 - **News item "Your messages stay private on the lock screen"** (Erik, written with `/kiro-promote`): archlinux-logout 26.12-11, for the eleven X11 desktops. In 13 languages, written without
@@ -24,7 +29,7 @@
 - **Rule in CLAUDE.md** (Erik): every item gets its own picture, and a video when a public one fits.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/light-look-bar.webp`, `usr/share/kiro-news/images/private-lock-screen.webp`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/light-look-bar.webp`, `usr/share/kiro-news/images/palette-styles.webp`, `usr/share/kiro-news/images/installer-asks-windows.webp`, `usr/share/kiro-news/images/private-lock-screen.webp`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
   `usr/share/kiro-news/images/laptop-battery.webp`, `CLAUDE.md`, `CHANGELOG.md`
 
 ## 2026.12.29
