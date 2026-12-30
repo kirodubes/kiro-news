@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "Kiro-NixOS: 103 icon themes, and Arc in 56 colours"** (Erik), in 13 languages, written without Copilot (monthly quota used up), new picture `kiro-nixos-themes.webp`. It also says that Kiro and
+  KiroTux have the same themes already, and links to the six pictures on the website.
 - **News item "KiroTux tiling editions: 230 looks, one click each" (29 December):** one point added, on i3 you can now scroll to every theme, and the version it needs is 26.12-78. In 13 languages, written without Copilot.
 - **News item "KiroTux Ohmychadwm v27.01.02: your laptop shows its battery, and auto-lock works"** (Erik), for everybody (`big`), in 13 languages, written without Copilot (monthly
   quota used up). New picture `laptop-battery.webp`: a real desktop on a drawn laptop, with the battery icon enlarged.
@@ -15,7 +17,7 @@
   Later that day: the guide is translated, so the item no longer says it is in English, and each language links to its own page.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/kiro-nixos-themes.webp`, `usr/share/kiro-news/images/claude-setup.webp`, `usr/share/kiro-news/images/claude-windows.webp`,
   `usr/share/kiro-news/images/laptop-battery.webp`, `CHANGELOG.md`
 
 ## 2026.12.29
