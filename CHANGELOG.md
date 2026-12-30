@@ -3,6 +3,8 @@
 ## 2026.12.30
 
 ### What Changed
+- **News item "Your Windows uses BitLocker? Kiro fits next to it"** (Erik, written with `/kiro-promote`): tested with systemd-boot, GRUB and Limine, how to avoid typing the recovery key, and a link to the wiki.
+  In 13 languages, written without Copilot (monthly quota used up), with the existing picture `windows-menu.webp`.
 - **News item "Claude on Windows 11: a budget and a letter in 35 seconds"** (Erik: "sell it"): the free ZIP on GitHub, for people who also have a Windows computer or know someone
   who has. The 35 seconds are from our own test. In 13 languages, written without Copilot, new picture `claude-windows.webp`.
 - **News item "Claude Setup: Claude Desktop, Excel, Word and PDF in one go"** (Erik): the new window in Kiro Assistant, with a link to the wiki page "Claude on Kiro".
