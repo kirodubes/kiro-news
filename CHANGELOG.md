@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.31
+
+### What Changed
+- **News item "The new Kiro website: light or dark, you choose"** (Erik, title 1, written with `/kiro-promote`): the new kiroproject.be with a light and a dark look, 14 languages and more
+  pictures. In 13 languages; the links in every language go to the website in that language. New picture `new-website-light-dark.webp`, the home page in both looks.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/new-website-light-dark.webp`
+
 ## 2026.12.30
 
 ### What Changed
