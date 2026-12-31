@@ -3,6 +3,7 @@
 ## 2026.12.31
 
 ### What Changed
+- **News item: the new Kiro ISO v27.01.07**, "installed 65 times, 27 next to Windows", in 14 languages, with its own picture of the new Xfce menu.
 - **News item "Your own Kiro ISO, 1.9 GB leaner in one click"** (Erik, title 1, written with `/kiro-promote`): the new Lean choice in Kiro ISO Builder 26.12-04, and builds that let the
   desktop go first. In 13 languages. New picture `kiro-iso-builder-lean.webp`, the real app with Lean chosen.
 - **News item "The new Kiro website: light or dark, you choose"** (Erik, title 1, written with `/kiro-promote`): the new kiroproject.be with a light and a dark look, 14 languages and more
