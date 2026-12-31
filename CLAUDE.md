@@ -33,7 +33,8 @@ One feed (since 2026-12-25; Erik: "just text does not sell at all"):
 - A video that shows something new gets its own item; `/kirotux-news-digest` starts with a search for videos without one.
 - Two audiences, one item: `summary` is for everybody. A paragraph only for people without KiroTux (donation, "Get it on Ko-fi") gets
   `class="k"`; `extra` holds what only KiroTux systems read (Drive folder, `pacman -U`), also inside `i18n`; `kirotux_url` is their link.
-- Look at the page after a change: run `usr/bin/kiro-news show` with `KIRO_NEWS_CONFIG` on a copy of `sources.conf` that names this repo's feed.
+- **Erik approves every item in the browser** (2026-12-31: "new rule - show in browser for approval"): first the English item with its picture, before it is translated. `~/.bin/kiro-news-preview.sh` makes the page from this
+  repo's feed and opens it (`--no-open`: only the link). Run it after every change of the page too.
 
 Translations (since 2026-10-31):
 - **Every new Kiro feed item gets an `i18n` block** with all 13 languages (nl de es fr pt_BR ru hu it tr pl ja zh_CN
