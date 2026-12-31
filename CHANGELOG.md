@@ -3,11 +3,13 @@
 ## 2026.12.31
 
 ### What Changed
+- **News item "Your own Kiro ISO, 1.9 GB leaner in one click"** (Erik, title 1, written with `/kiro-promote`): the new Lean choice in Kiro ISO Builder 26.12-04, and builds that let the
+  desktop go first. In 13 languages. New picture `kiro-iso-builder-lean.webp`, the real app with Lean chosen.
 - **News item "The new Kiro website: light or dark, you choose"** (Erik, title 1, written with `/kiro-promote`): the new kiroproject.be with a light and a dark look, 14 languages and more
   pictures. In 13 languages; the links in every language go to the website in that language. New picture `new-website-light-dark.webp`, the home page in both looks.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/new-website-light-dark.webp`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/new-website-light-dark.webp`, `usr/share/kiro-news/images/kiro-iso-builder-lean.webp`
 
 ## 2026.12.30
 
