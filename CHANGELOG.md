@@ -3,6 +3,8 @@
 ## 2026.12.31
 
 ### What Changed
+- **News item "Pick any colour on your screen: it becomes your theme"** (Erik, title 1, written with `/kiro-promote`): Celestial Theme Forge and the new Celestial page on
+  kiroproject.be. In 13 languages. New picture `celestial-theme-forge.webp`, the app on the look Solar Flare.
 - **News item: the new Kiro ISO v27.01.07**, "installed 65 times, 27 next to Windows", in 14 languages, with its own picture of the new Xfce menu.
 - **News item "Your own Kiro ISO, 1.9 GB leaner in one click"** (Erik, title 1, written with `/kiro-promote`): the new Lean choice in Kiro ISO Builder 26.12-04, and builds that let the
   desktop go first. In 13 languages. New picture `kiro-iso-builder-lean.webp`, the real app with Lean chosen.
@@ -10,7 +12,7 @@
   pictures. In 13 languages; the links in every language go to the website in that language. New picture `new-website-light-dark.webp`, the home page in both looks.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/new-website-light-dark.webp`, `usr/share/kiro-news/images/kiro-iso-builder-lean.webp`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/celestial-theme-forge.webp`, `usr/share/kiro-news/images/new-website-light-dark.webp`, `usr/share/kiro-news/images/kiro-iso-builder-lean.webp`
 
 ## 2026.12.30
 
