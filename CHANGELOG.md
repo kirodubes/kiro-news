@@ -3,6 +3,7 @@
 ## 2027.01.01
 
 ### What Changed
+- **News item "230 looks for Cosmic, one click each"** (Erik's yes, written with `/kiro-promote`): the first KiroTux Cosmic release, in 14 languages. New picture `cosmic.webp`.
 - **News item "Choose how your desktop moves: 4 styles, one click each"** (Erik, title 1, written with `/kiro-promote`): the animation styles of Kirotux Hyprland Premium 27.01-01. In 13 languages.
   New picture `hyprland-animation-styles.webp`, the Animations section on the look Peacock.
 - **News item "5 GB back in 10 seconds: meet Kiro Lean"** (written with `/kiro-promote`): the new free app, with the video KIRO 263 and a link to its wiki page. In 13 languages. New picture
