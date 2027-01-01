@@ -1,5 +1,14 @@
 # Changelog
 
+## 2027.01.01
+
+### What Changed
+- **News item "400 new paintings for your desktop: pick your theme"** (Erik, title 1, written with `/kiro-promote`): Kiro Atelier wallpaper packs 5 to 8, each with its own theme. In 13
+  languages. New picture `atelier-four-themes.webp`, one painting from each pack.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/atelier-four-themes.webp`
+
 ## 2026.12.31
 
 ### What Changed
