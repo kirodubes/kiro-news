@@ -3,11 +3,13 @@
 ## 2027.01.01
 
 ### What Changed
+- **News item "5 GB back in 10 seconds: meet Kiro Lean"** (written with `/kiro-promote`): the new free app, with the video KIRO 263 and a link to its wiki page. In 13 languages. New picture
+  `kiro-lean.webp`, a frame of the video.
 - **News item "400 new paintings for your desktop: pick your theme"** (Erik, title 1, written with `/kiro-promote`): Kiro Atelier wallpaper packs 5 to 8, each with its own theme. In 13
   languages. New picture `atelier-four-themes.webp`, one painting from each pack.
 
 ### Files Modified
-- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/atelier-four-themes.webp`
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/atelier-four-themes.webp`, `usr/share/kiro-news/images/kiro-lean.webp`
 
 ## 2026.12.31
 
