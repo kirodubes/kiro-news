@@ -1,5 +1,14 @@
 # Changelog
 
+## 2027.01.02
+
+### What Changed
+- **News item "Typed gogle-chrome? Kiro asks if you meant google-chrome"** (Erik, title 1, written with `/kiro-promote`): the AUR check in kiro-system-files 27.01-06 shows the name you probably
+  meant. In 14 languages. New picture `aur-lookalike-names.webp`, the real output of the check for a package name that does not exist.
+
+### Files Modified
+- `usr/share/kiro-news/feed.json`, `usr/share/kiro-news/images/aur-lookalike-names.webp`
+
 ## 2027.01.01
 
 ### What Changed
